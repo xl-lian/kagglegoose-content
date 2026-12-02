@@ -70,18 +70,3 @@ jobs:
       - name: Retry Pages deployment
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
-      # Starts the private push backend on the commit that holds this catalog, so new-content
-      # alerts go out right after publishing. Skipped until PUSH_DISPATCH_TOKEN is set; the
-      # backend's own schedule catches up if this fails.
-      - name: Notify devices
-        if: github.event_name != 'push'
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ secrets.PUSH_DISPATCH_TOKEN }}
-          PUSH_REPOSITORY: ${{ vars.PUSH_REPOSITORY || 'xl-lian/kagglegoose-push' }}
-        run: |
-          if [[ -z "$GH_TOKEN" ]]; then
-            echo "PUSH_DISPATCH_TOKEN is not set; skipping."
-            exit 0
-          fi
-          gh workflow run notify.yml --repo "$PUSH_REPOSITORY" -f revision="$(git rev-parse HEAD)"
