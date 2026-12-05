@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T02:08:18Z",
+  "updated": "2026-12-05T16:39:40Z",
   "competitions": [
     {
       "id": "arc-prize-2026-arc-agi-2",
@@ -762,9 +762,9 @@
       "evidence": {
         "kind": "public",
         "rank": 29,
-        "teams": 3522,
+        "teams": 3519,
         "score": "11602.83535",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -815,9 +815,9 @@
       "evidence": {
         "kind": "public",
         "rank": 66,
-        "teams": 4638,
+        "teams": 4637,
         "score": "0.00044",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -848,10 +848,10 @@
       "published": "2023-02-02T14:51:07.413Z",
       "evidence": {
         "kind": "public",
-        "rank": 145,
-        "teams": 2290,
+        "rank": 146,
+        "teams": 2306,
         "score": "0.81669",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -903,9 +903,9 @@
       "evidence": {
         "kind": "public",
         "rank": 66,
-        "teams": 4638,
+        "teams": 4637,
         "score": "0.00044",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -938,9 +938,9 @@
       "evidence": {
         "kind": "public",
         "rank": 66,
-        "teams": 4638,
+        "teams": 4637,
         "score": "0.00044",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -973,9 +973,9 @@
       "evidence": {
         "kind": "public",
         "rank": 31,
-        "teams": 3522,
+        "teams": 3519,
         "score": "11671.53164",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1024,10 +1024,10 @@
       "published": "2023-07-21T08:08:13.443Z",
       "evidence": {
         "kind": "public",
-        "rank": 147,
-        "teams": 2290,
+        "rank": 149,
+        "teams": 2306,
         "score": "0.81622",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1085,10 +1085,10 @@
       "published": "2023-07-21T08:13:50.863Z",
       "evidence": {
         "kind": "public",
-        "rank": 145,
-        "teams": 2290,
+        "rank": 146,
+        "teams": 2306,
         "score": "0.81669",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1146,10 +1146,10 @@
       "published": "2023-07-21T08:21:17.393Z",
       "evidence": {
         "kind": "public",
-        "rank": 146,
-        "teams": 2290,
+        "rank": 148,
+        "teams": 2306,
         "score": "0.81646",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1207,9 +1207,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 1501,
+        "teams": 1523,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1242,10 +1242,10 @@
       "published": "2024-03-26T14:46:44.880Z",
       "evidence": {
         "kind": "public",
-        "rank": 145,
-        "teams": 2290,
+        "rank": 146,
+        "teams": 2306,
         "score": "0.81669",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1311,10 +1311,10 @@
       "published": "2024-06-12T06:46:18.243Z",
       "evidence": {
         "kind": "public",
-        "rank": 135,
-        "teams": 2290,
+        "rank": 136,
+        "teams": 2306,
         "score": "0.81903",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1368,7 +1368,7 @@
         "rank": 7,
         "teams": 84,
         "score": "0.97956",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1401,9 +1401,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 1501,
+        "teams": 1523,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1434,9 +1434,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 1501,
+        "teams": 1523,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1471,9 +1471,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 729,
+        "teams": 737,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1508,7 +1508,7 @@
         "rank": 6,
         "teams": 84,
         "score": "0.98084",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1543,7 +1543,7 @@
         "rank": 3,
         "teams": 84,
         "score": "0.98222",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1576,9 +1576,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 3522,
+        "teams": 3519,
         "score": "11911.65105",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1645,9 +1645,9 @@
       "evidence": {
         "kind": "public",
         "rank": 26,
-        "teams": 3522,
+        "teams": 3519,
         "score": "11572.97803",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1706,9 +1706,9 @@
       "evidence": {
         "kind": "public",
         "rank": 68,
-        "teams": 3522,
+        "teams": 3519,
         "score": "12329.79076",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1740,9 +1740,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 729,
+        "teams": 737,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1802,9 +1802,9 @@
       "evidence": {
         "kind": "public",
         "rank": 37,
-        "teams": 3522,
+        "teams": 3519,
         "score": "11849.04818",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1863,9 +1863,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 729,
+        "teams": 737,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1898,9 +1898,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 3522,
+        "teams": 3519,
         "score": "0",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1932,9 +1932,9 @@
       "evidence": {
         "kind": "public",
         "rank": 33,
-        "teams": 382,
+        "teams": 389,
         "score": "0.82756",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -1985,9 +1985,9 @@
       "evidence": {
         "kind": "public",
         "rank": 31,
-        "teams": 382,
+        "teams": 389,
         "score": "0.82728",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2038,9 +2038,9 @@
       "evidence": {
         "kind": "public",
         "rank": 27,
-        "teams": 382,
+        "teams": 389,
         "score": "0.82685",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2092,9 +2092,9 @@
       "evidence": {
         "kind": "public",
         "rank": 119,
-        "teams": 3522,
+        "teams": 3519,
         "score": "12675.54135",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2152,10 +2152,10 @@
       "published": "2026-11-27T04:39:45.817Z",
       "evidence": {
         "kind": "public",
-        "rank": 121,
-        "teams": 8127,
+        "rank": 124,
+        "teams": 8210,
         "score": "0.73",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2187,10 +2187,10 @@
       "published": "2026-11-27T10:08:47.333Z",
       "evidence": {
         "kind": "public",
-        "rank": 121,
-        "teams": 8127,
+        "rank": 124,
+        "teams": 8210,
         "score": "0.73",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2222,10 +2222,10 @@
       "published": "2026-11-27T10:34:38.707Z",
       "evidence": {
         "kind": "public",
-        "rank": 649,
-        "teams": 8127,
+        "rank": 676,
+        "teams": 8210,
         "score": "0.729",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2257,10 +2257,10 @@
       "published": "2026-11-27T12:02:13.010Z",
       "evidence": {
         "kind": "public",
-        "rank": 649,
-        "teams": 8127,
+        "rank": 676,
+        "teams": 8210,
         "score": "0.729",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2292,10 +2292,10 @@
       "published": "2026-11-27T14:06:14.110Z",
       "evidence": {
         "kind": "public",
-        "rank": 121,
-        "teams": 8127,
+        "rank": 124,
+        "teams": 8210,
         "score": "0.73",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2327,10 +2327,10 @@
       "published": "2026-11-27T16:38:53.307Z",
       "evidence": {
         "kind": "public",
-        "rank": 121,
-        "teams": 8127,
+        "rank": 124,
+        "teams": 8210,
         "score": "0.73",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2362,10 +2362,10 @@
       "published": "2026-11-27T17:06:58.703Z",
       "evidence": {
         "kind": "public",
-        "rank": 649,
-        "teams": 8127,
+        "rank": 676,
+        "teams": 8210,
         "score": "0.729",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2398,9 +2398,9 @@
       "evidence": {
         "kind": "public",
         "rank": 201,
-        "teams": 3522,
+        "teams": 3519,
         "score": "13312.15384",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2432,10 +2432,10 @@
       "published": "2026-11-28T03:07:59.127Z",
       "evidence": {
         "kind": "public",
-        "rank": 649,
-        "teams": 8127,
+        "rank": 676,
+        "teams": 8210,
         "score": "0.729",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2467,10 +2467,10 @@
       "published": "2026-11-28T05:10:27.433Z",
       "evidence": {
         "kind": "public",
-        "rank": 649,
-        "teams": 8127,
+        "rank": 676,
+        "teams": 8210,
         "score": "0.729",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2502,10 +2502,10 @@
       "published": "2026-11-28T09:40:07.980Z",
       "evidence": {
         "kind": "public",
-        "rank": 649,
-        "teams": 8127,
+        "rank": 676,
+        "teams": 8210,
         "score": "0.729",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2537,10 +2537,10 @@
       "published": "2026-11-29T03:03:58.503Z",
       "evidence": {
         "kind": "public",
-        "rank": 649,
-        "teams": 8127,
+        "rank": 676,
+        "teams": 8210,
         "score": "0.729",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2572,10 +2572,10 @@
       "published": "2026-11-29T04:21:26.977Z",
       "evidence": {
         "kind": "public",
-        "rank": 649,
-        "teams": 8127,
+        "rank": 676,
+        "teams": 8210,
         "score": "0.729",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2724,9 +2724,9 @@
       "evidence": {
         "kind": "public",
         "rank": 211,
-        "teams": 3522,
+        "teams": 3519,
         "score": "13387.46973",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2855,10 +2855,10 @@
       "published": "2026-11-29T23:31:21.303Z",
       "evidence": {
         "kind": "public",
-        "rank": 121,
-        "teams": 8127,
+        "rank": 124,
+        "teams": 8210,
         "score": "0.73",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -2890,10 +2890,10 @@
       "published": "2026-12-01T15:40:39.213Z",
       "evidence": {
         "kind": "public",
-        "rank": 649,
-        "teams": 8127,
+        "rank": 676,
+        "teams": 8210,
         "score": "0.729",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -3029,9 +3029,9 @@
       "evidence": {
         "kind": "public",
         "rank": 836,
-        "teams": 11071,
+        "teams": 11054,
         "score": "0.80143",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -3063,10 +3063,10 @@
       "published": "2026-12-01T22:12:58.957Z",
       "evidence": {
         "kind": "public",
-        "rank": 121,
-        "teams": 8127,
+        "rank": 124,
+        "teams": 8210,
         "score": "0.73",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -3098,10 +3098,10 @@
       "published": "2026-12-02T04:15:49.787Z",
       "evidence": {
         "kind": "public",
-        "rank": 121,
-        "teams": 8127,
+        "rank": 124,
+        "teams": 8210,
         "score": "0.73",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -3121,111 +3121,7 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "91a497e440606558cbcc4f8de9d0b8836817679498830c7cb5f2d04323dcd780"
-    },
-    {
-      "kernelID": 149250467,
-      "id": "k-377465452",
-      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "[LB 0.521++] CASMI+ Overlay + GLI",
-      "author": "Koushik Rudra",
-      "published": "2026-12-03T04:46:10.447Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 366,
-        "teams": 6825,
-        "score": "0.521",
-        "checked": "2026-12-05T02:08:18Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/koushikrudra/lb-0-521-casmi-overlay-gli?scriptVersionId=377465452"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
-        }
-      ],
-      "title": "[LB 0.521++] CASMI+ Overlay + GLI",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "56f7ef2a86b57ed67dde186fa11af127b367a510a8ebd208684233417ff19fe8",
-      "stale": false
-    },
-    {
-      "kernelID": 149366729,
-      "id": "k-377701049",
-      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "CASMI26 V70 gli521",
-      "author": "easonyanyan",
-      "published": "2026-12-03T14:54:20.087Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 366,
-        "teams": 6825,
-        "score": "0.521",
-        "checked": "2026-12-05T02:08:18Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/easonyanyan/casmi26-v70-gli521?scriptVersionId=377701049"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
-        }
-      ],
-      "title": "CASMI26 V70 gli521",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "56f7ef2a86b57ed67dde186fa11af127b367a510a8ebd208684233417ff19fe8",
-      "stale": false
-    },
-    {
-      "kernelID": 149391995,
-      "id": "k-377750127",
-      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "casmi26 0521 an2",
-      "author": "xuchentao",
-      "published": "2026-12-03T17:12:15.760Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 366,
-        "teams": 6825,
-        "score": "0.521",
-        "checked": "2026-12-05T02:08:18Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/xuchentao/casmi26-0521-an2?scriptVersionId=377750127"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
-        }
-      ],
-      "title": "casmi26 0521 an2",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "56f7ef2a86b57ed67dde186fa11af127b367a510a8ebd208684233417ff19fe8",
+      "fingerprint": "91a497e440606558cbcc4f8de9d0b8836817679498830c7cb5f2d04323dcd780",
       "stale": false
     },
     {
@@ -3237,10 +3133,10 @@
       "published": "2026-12-03T19:33:11.283Z",
       "evidence": {
         "kind": "public",
-        "rank": 146,
-        "teams": 6825,
+        "rank": 247,
+        "teams": 6883,
         "score": "0.522",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -3264,252 +3160,6 @@
       "stale": false
     },
     {
-      "kernelID": 149437449,
-      "id": "k-377833211",
-      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "CASMI26 LB[0.521] Isomer Fusion AS355",
-      "author": "torrreeesss",
-      "published": "2026-12-03T22:11:33.387Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 366,
-        "teams": 6825,
-        "score": "0.521",
-        "checked": "2026-12-05T02:08:18Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/torrreeesss/casmi26-lb-0-521-isomer-fusion-as355?scriptVersionId=377833211"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
-        }
-      ],
-      "title": "CASMI26 LB[0.521] Isomer Fusion AS355",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "7347921825a77e48f4501199db6a68238148a4968a7fe9481efbe2c0fd98a054",
-      "stale": false
-    },
-    {
-      "kernelID": 149392001,
-      "id": "k-377846500",
-      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "casmi26 0521 an2 as355",
-      "author": "xuchentao",
-      "published": "2026-12-03T23:11:04.180Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 366,
-        "teams": 6825,
-        "score": "0.521",
-        "checked": "2026-12-05T02:08:18Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/xuchentao/casmi26-0521-an2-as355?scriptVersionId=377846500"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
-        }
-      ],
-      "title": "casmi26 0521 an2 as355",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "37c675adc387549586de68c2534202b761eae0350cfc4943890670dff2fdbf9d",
-      "stale": false
-    },
-    {
-      "kernelID": 149456018,
-      "id": "k-377862598",
-      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "CASMI26 0.521 isomer fusion as355 verbatim",
-      "author": "Pan Yizhou",
-      "published": "2026-12-04T00:21:36.317Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 366,
-        "teams": 6825,
-        "score": "0.521",
-        "checked": "2026-12-05T02:08:18Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/panyizhouhahaha/casmi26-0-521-isomer-fusion-as355-verbatim?scriptVersionId=377862598"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
-        }
-      ],
-      "title": "CASMI26 0.521 isomer fusion as355 verbatim",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "7347921825a77e48f4501199db6a68238148a4968a7fe9481efbe2c0fd98a054",
-      "stale": false
-    },
-    {
-      "kernelID": 149462445,
-      "id": "k-377872949",
-      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "CASMI26 0.521 an2 as355",
-      "author": "Pan Yizhou",
-      "published": "2026-12-04T01:07:30.437Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 366,
-        "teams": 6825,
-        "score": "0.521",
-        "checked": "2026-12-05T02:08:18Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/panyizhouhahaha/casmi26-0-521-an2-as355?scriptVersionId=377872949"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
-        }
-      ],
-      "title": "CASMI26 0.521 an2 as355",
-      "summary": "成绩已核验，原文保留在索引中。",
-      "takeaway": "打开原文查看作者提交的资料。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "37c675adc387549586de68c2534202b761eae0350cfc4943890670dff2fdbf9d",
-      "llmReview": {
-        "lastAttempt": "2026-12-04T10:02:04Z",
-        "screenedBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        },
-        "reason": "该笔记本的核心方法（模拟代码、LightGBM 权重、候选生成等）均被 base64+lzma 压缩成不可读字节，属于不透明导入提交；仅有的可见代码是数据可视化和合成模拟，缺乏可追溯的建模/验证/推理细节。",
-        "status": "skipped"
-      },
-      "summaryEN": "The result is verified. The original source is indexed.",
-      "takeawayEN": "Open the original source for the author's material.",
-      "stale": false
-    },
-    {
-      "kernelID": 149462455,
-      "id": "k-377872964",
-      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "CASMI26 0.521 fclc min gap 0.02",
-      "author": "Pan Yizhou",
-      "published": "2026-12-04T01:07:34.240Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 366,
-        "teams": 6825,
-        "score": "0.521",
-        "checked": "2026-12-05T02:08:18Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/panyizhouhahaha/casmi26-0-521-fclc-min-gap-0-02?scriptVersionId=377872964"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
-        }
-      ],
-      "title": "从质谱到候选结构：类似物生成、双通道重排与首位保护",
-      "summary": "这场竞赛要求根据质谱推断复杂提取物中小分子的二维化学结构，并对候选结构排序。难点之一是部分目标不在 PubChem 中，单靠数据库检索无法找回正确结构。笔记本从存在前体质量偏移的谱库近邻生成类似物，再用类似物通道与虚拟衍生物通道的一致性为候选加分。首位修正则先检查谱库证据和分子式，避免在已有较强谱库匹配或证据不足时贸然改动首位。",
-      "takeaway": "把候选覆盖和首位改动分开：先用谱库近邻扩充候选，再用双通道一致性重排，并为首位修正设置明确的弃权条件。",
-      "steps": [
-        {
-          "title": "从存在质量偏移的谱库近邻生成类似物",
-          "titleEN": "Generate analogs from mass-shifted spectral library neighbors",
-          "body": "输入是待识别分子的质谱和带有已知结构的谱库近邻；近邻的前体质量差须对应已知生物转化，并且谱图需在修正余弦相似度下匹配。对每个这样的近邻，在结构的所有有效位点应用相应变换，例如羟基化或甲基化。用在留出的谱库分子上训练的 LightGBM 排序器给生成的类似物打分。当前代码将 `ANALOG_MODE` 设为 `dump`，`ANALOG_DUMP_K = 200`，即每个分子最多导出 200 个候选。",
-          "bodyEN": "The inputs are query spectra and spectral library neighbors with known structures; a neighbor must have a precursor mass difference consistent with a known biotransformation and match under modified cosine similarity. Apply the corresponding edit, such as hydroxylation or methylation, at every valid site on the neighbor structure. Score the generated analogs with a LightGBM ranker trained on held-out library molecules. The shown configuration sets `ANALOG_MODE` to `dump` and `ANALOG_DUMP_K = 200`, exporting up to 200 candidates per molecule.",
-          "reference": "Cell 33",
-          "why": "当正确结构不在检索库里时，谱库近邻仍可提供相似的起始结构；通过质量差对应的变换，可以提出原本检索不到的结构。",
-          "whyEN": "When the correct structure is absent from the retrieval database, a spectral neighbor can still provide a related starting structure. An edit consistent with the mass difference can propose a structure that retrieval alone would miss.",
-          "limit": "复现时不要把代码中的候选插入槽位误当成当前运行行为：这里配置的是导出模式。原文没有报告该通道单独带来的数值收益。",
-          "limitEN": "Do not mistake the insertion slots defined in the code for the behavior of this run: the shown mode exports candidates. The source does not quantify the analog channel's standalone benefit.",
-          "source": 0
-        },
-        {
-          "title": "给两个通道共同提出的候选加分",
-          "titleEN": "Boost candidates proposed by both channels",
-          "body": "输入是虚拟天然产物通道（VT）的一步衍生物及其得分，以及类似物通道的 LightGBM 预测分 `pred`；VT 自身按指纹匹配和生成路线先验打分。对两个通道都提出、且 `pred >= -1.0` 的 VT 候选，按 `AGREE_W * (1 + clip(pred, -3, 3) / 3)` 加分，其中 `AGREE_W = 0.5`。随后在 VT 原先收到的候选列表上，按 VT 自己的规则重新合并。只处理 VT 已介入的分子；直接谱库匹配的保护阈值为 `AGREE_DIRECT_TAU = 0.80`。",
-          "bodyEN": "The inputs are one-step derivatives and scores from the virtual natural products channel (VT), plus LightGBM predictions `pred` from the analog channel. VT scores derivatives using fingerprint fit and a route prior; for candidates proposed by both channels with `pred >= -1.0`, add `AGREE_W * (1 + clip(pred, -3, 3) / 3)`, where `AGREE_W = 0.5`. Then redo the merge on the candidate list originally supplied to VT, using VT's own merge rule. Only molecules already handled by VT are eligible, and direct library matches are protected using `AGREE_DIRECT_TAU = 0.80`.",
-          "reference": "Cell 35",
-          "why": "作者让两种生成依据互相印证：一个通道依据指纹与生成路线，另一个依据存在质量偏移的谱库近邻。加分只用于两边都支持的候选，而不是把类似物分数用于所有分子。",
-          "whyEN": "The author uses two different sources of candidate support: fingerprint fit and generation routes on one side, and mass-shifted spectral library neighbors on the other. The bonus rewards candidates backed by both, rather than applying analog scores to every molecule.",
-          "limit": "缺少 VT 列表文件时会跳过，该阶段出错时保留当前提交。原文没有报告关闭一致性加分的数值对照。",
-          "limitEN": "The stage is skipped if the VT list file is absent, and the current submission is retained on failure. The source does not report a numerical comparison with the agreement bonus disabled.",
-          "source": 0
-        },
-        {
-          "title": "在尝试修正首位前筛查谱库证据和分子式",
-          "titleEN": "Check library evidence and formula before attempting a leader correction",
-          "body": "FCLC 接收有序候选列表、ICE 和 GL 分数以及证据表；不足 2 个候选、证据表为空，或缺少 `library_max` 或 `metric_key` 时，不改动首位。代码将 `library_max` 转成数值并取最大值，若结果不是有限数或达到 `FCLC_LIB_MAX = 0.75`，则保留原首位。随后用 RDKit 计算候选分子式，只保留与原首位分子式相同的候选；若原首位没有有效分子式，或同式组不足 2 个候选，也不修正。",
-          "bodyEN": "FCLC takes an ordered candidate list, ICE and GL scores, and an evidence table; it leaves the leader unchanged if there are fewer than 2 candidates, the table is empty, or either `library_max` or `metric_key` is missing. It converts `library_max` to numeric values and takes the maximum, keeping the leader if that result is not finite or reaches `FCLC_LIB_MAX = 0.75`. It then uses RDKit to compute candidate formulas and restricts consideration to candidates with the leader's formula; it abstains if the leader has no valid formula or the matching group contains fewer than 2 candidates.",
-          "reference": "Cell 38",
-          "why": "这些门槛保护已有较强谱库支持的首位，也让后续首位比较限定在同分子式的候选之间。",
-          "whyEN": "These gates protect leaders with strong spectral library support and restrict any later comparison to candidates with the same molecular formula.",
-          "limit": "这只是可见代码中的前置筛查。片段在后续骨架检查处截断，不能据此复现完整换位规则，原文也没有单独验证这组门槛的收益。",
-          "limitEN": "This is only the preliminary screening visible in the code. The excerpt ends during a later skeleton check, so it does not establish the full replacement rule or independently validate the benefit of these gates.",
-          "source": 0
-        }
-      ],
-      "tags": [
-        "修正余弦相似度",
-        "LightGBM 排序",
-        "双通道一致性重排",
-        "FCLC"
-      ],
-      "fingerprint": "4b3a87d1faa1681e3c313f59a0995202d19b302b5e973d353fb043e68fa1ac84",
-      "llmReview": {
-        "lastAttempt": "2026-12-04T10:02:04Z",
-        "screenedBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        },
-        "reason": "该笔记虽大量使用压缩的不透明上游代码，但包含可检查的自研方法：analog 通道（基于质量偏移的谱邻居、已知生物转化编辑与 LightGBM 排序器）、VT×analog 一致性加权融合，以及 FCLC 前向共识领袖纠正（含明确定义的间隙阈值与打分规则），可追溯建模与排序决策。",
-        "status": "published",
-        "writtenBy": {
-          "provider": "openai",
-          "model": "gpt-6.2-sol"
-        }
-      },
-      "titleEN": "From Mass Spectra to Candidate Structures: Analog Generation, Two-Channel Reranking, and Leader Protection",
-      "summaryEN": "The competition asks participants to infer and rank candidate 2D structures for small molecules in complex extracts from mass spectra. One challenge is that some targets are absent from PubChem, so database retrieval alone cannot recover the correct structure. The notebook generates analogs from spectral library neighbors with shifted precursor masses, then rewards candidates proposed by both the analog and virtual derivative channels. Before attempting to replace the top candidate, a separate correction stage checks library evidence and molecular formula, protecting the leader when a strong library match exists or evidence is missing.",
-      "takeawayEN": "Separate candidate coverage from changes at the top of the ranking: expand the pool with spectral neighbors, rerank using agreement between channels, and give leader correction explicit conditions for abstaining.",
-      "exercise": {
-        "zh": "在一份按分子留出的带标签验证集上，固定 VT 列表、类似物候选和两路原始得分，只切换 `AGREE_ON`。分别记录启用和关闭时的平均精度均值（mAP）与首位变化数，再检查发生变化的分子中，双通道共同候选的名次是上升还是下降。",
-        "en": "On a labeled validation split held out by molecule, freeze the VT lists, analog candidates, and both channels' raw scores, and toggle only `AGREE_ON`. Record mean average precision (mAP) and the number of top-candidate changes for both settings, then inspect whether candidates supported by both channels moved up or down for molecules whose leader changed."
-      },
-      "findings": [],
-      "stale": false
-    },
-    {
       "kernelID": 149416428,
       "id": "k-377878773",
       "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
@@ -3518,10 +3168,10 @@
       "published": "2026-12-04T01:32:51.973Z",
       "evidence": {
         "kind": "public",
-        "rank": 146,
-        "teams": 6825,
+        "rank": 247,
+        "teams": 6883,
         "score": "0.522",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -3564,10 +3214,10 @@
       "published": "2026-12-04T02:22:07.740Z",
       "evidence": {
         "kind": "public",
-        "rank": 649,
-        "teams": 8127,
+        "rank": 676,
+        "teams": 8210,
         "score": "0.729",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -3602,30 +3252,30 @@
       "stale": false
     },
     {
-      "kernelID": 149492891,
-      "id": "k-377926621",
+      "kernelID": 149547024,
+      "id": "k-378029156",
       "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "casmi26 exp406 0521 as355 base",
-      "author": "ADITYA RAJ",
-      "published": "2026-12-04T04:35:47.083Z",
+      "originalTitle": "casmi26-v218",
+      "author": "jiyuhao1213",
+      "published": "2026-12-04T10:00:40.017Z",
       "evidence": {
         "kind": "public",
-        "rank": 366,
-        "teams": 6825,
-        "score": "0.521",
-        "checked": "2026-12-05T02:08:18Z"
+        "rank": 247,
+        "teams": 6883,
+        "score": "0.522",
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
           "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/adityaraj0612/casmi26-exp406-0521-as355-base?scriptVersionId=377926621"
+          "url": "https://www.kaggle.com/code/jiyuhao1213/casmi26-v218?scriptVersionId=378029156"
         },
         {
           "title": "公开排行榜",
           "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
         }
       ],
-      "title": "casmi26 exp406 0521 as355 base",
+      "title": "casmi26-v218",
       "summary": "本版本已通过公开榜成绩核验。",
       "takeaway": "打开固定版本，对照输入、特征和提交代码。",
       "steps": [],
@@ -3633,33 +3283,33 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "7347921825a77e48f4501199db6a68238148a4968a7fe9481efbe2c0fd98a054"
+      "fingerprint": "bd47e37492dc67e603a8639438ee697bfec89c7ce694d11ae013ca83c8cd588d"
     },
     {
-      "kernelID": 149492960,
-      "id": "k-377926749",
+      "kernelID": 149547047,
+      "id": "k-378029211",
       "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "casmi26 exp410 0521 fclc4 sdr",
-      "author": "HANZALA TAFZEEL",
-      "published": "2026-12-04T04:36:13.083Z",
+      "originalTitle": "casmi26-v219",
+      "author": "jiyuhao1213",
+      "published": "2026-12-04T10:00:51.890Z",
       "evidence": {
         "kind": "public",
-        "rank": 366,
-        "teams": 6825,
-        "score": "0.521",
-        "checked": "2026-12-05T02:08:18Z"
+        "rank": 247,
+        "teams": 6883,
+        "score": "0.522",
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
           "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/hanzalatafzeel23/casmi26-exp410-0521-fclc4-sdr?scriptVersionId=377926749"
+          "url": "https://www.kaggle.com/code/jiyuhao1213/casmi26-v219?scriptVersionId=378029211"
         },
         {
           "title": "公开排行榜",
           "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
         }
       ],
-      "title": "casmi26 exp410 0521 fclc4 sdr",
+      "title": "casmi26-v219",
       "summary": "本版本已通过公开榜成绩核验。",
       "takeaway": "打开固定版本，对照输入、特征和提交代码。",
       "steps": [],
@@ -3667,33 +3317,33 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "980e0e901dd52de954c9c936d97a1a5d0f66cdb698fd7f0c94853fe8c3c62bf4"
+      "fingerprint": "01dad1658399ad8d0d0707119cde233c3b71ae582f349612d8e063122e6a24d8"
     },
     {
-      "kernelID": 149502319,
-      "id": "k-377943682",
+      "kernelID": 149547275,
+      "id": "k-378079619",
       "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "casmi26 exp414 0521 an2 fclc sdr",
-      "author": "ADITYA RAJ",
-      "published": "2026-12-04T05:34:24.527Z",
+      "originalTitle": "casmi26-v217",
+      "author": "jiyuhao1213",
+      "published": "2026-12-04T12:37:44.953Z",
       "evidence": {
         "kind": "public",
-        "rank": 366,
-        "teams": 6825,
-        "score": "0.521",
-        "checked": "2026-12-05T02:08:18Z"
+        "rank": 247,
+        "teams": 6883,
+        "score": "0.522",
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
           "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/adityaraj0612/casmi26-exp414-0521-an2-fclc-sdr?scriptVersionId=377943682"
+          "url": "https://www.kaggle.com/code/jiyuhao1213/casmi26-v217?scriptVersionId=378079619"
         },
         {
           "title": "公开排行榜",
           "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
         }
       ],
-      "title": "casmi26 exp414 0521 an2 fclc sdr",
+      "title": "casmi26-v217",
       "summary": "本版本已通过公开榜成绩核验。",
       "takeaway": "打开固定版本，对照输入、特征和提交代码。",
       "steps": [],
@@ -3701,33 +3351,33 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "37680830a54441353bb87c35ba3ae431d9699b043748bde0cf03418224712969"
+      "fingerprint": "77c9fd2a50ba420d6a9aa2a0477df889e52440c4984b3c0626b8be81ad646dc9"
     },
     {
-      "kernelID": 149502337,
-      "id": "k-377943714",
+      "kernelID": 149547173,
+      "id": "k-378105901",
       "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "casmi26 exp415 0521 an2 fclc",
-      "author": "HANZALA TAFZEEL",
-      "published": "2026-12-04T05:34:30.183Z",
+      "originalTitle": "casmi26-v221",
+      "author": "jiyuhao1213",
+      "published": "2026-12-04T13:56:52.013Z",
       "evidence": {
         "kind": "public",
-        "rank": 366,
-        "teams": 6825,
-        "score": "0.521",
-        "checked": "2026-12-05T02:08:18Z"
+        "rank": 247,
+        "teams": 6883,
+        "score": "0.522",
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
           "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/hanzalatafzeel23/casmi26-exp415-0521-an2-fclc?scriptVersionId=377943714"
+          "url": "https://www.kaggle.com/code/jiyuhao1213/casmi26-v221?scriptVersionId=378105901"
         },
         {
           "title": "公开排行榜",
           "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
         }
       ],
-      "title": "casmi26 exp415 0521 an2 fclc",
+      "title": "casmi26-v221",
       "summary": "本版本已通过公开榜成绩核验。",
       "takeaway": "打开固定版本，对照输入、特征和提交代码。",
       "steps": [],
@@ -3735,109 +3385,7 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "fff579b66766e33763c838688433a95013bed6bed5f846de5433327603032af3"
-    },
-    {
-      "kernelID": 149511304,
-      "id": "k-377960707",
-      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "casmi26 exp417 0521 fclc noe1 sdr",
-      "author": "HANZALA TAFZEEL",
-      "published": "2026-12-04T06:30:44.197Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 366,
-        "teams": 6825,
-        "score": "0.521",
-        "checked": "2026-12-05T02:08:18Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/hanzalatafzeel23/casmi26-exp417-0521-fclc-noe1-sdr?scriptVersionId=377960707"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
-        }
-      ],
-      "title": "casmi26 exp417 0521 fclc noe1 sdr",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "3a23ad6234d1311233fb4b57da1890369fa2cf22e025d80de7fb6cc7c4e7a8e4"
-    },
-    {
-      "kernelID": 149516958,
-      "id": "k-377971925",
-      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "CASMI26 — 0.521 baseline + Analog Candidate Rescue",
-      "author": "torrreeesss",
-      "published": "2026-12-04T07:06:39.470Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 366,
-        "teams": 6825,
-        "score": "0.521",
-        "checked": "2026-12-05T02:08:18Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/torrreeesss/casmi26-0-521-baseline-analog-candidate-rescue?scriptVersionId=377971925"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
-        }
-      ],
-      "title": "CASMI26 — 0.521 baseline + Analog Candidate Rescue",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "5dbe91448997a93818c72d4bffb623064d3b13d160a075e93b2853e326721b0d"
-    },
-    {
-      "kernelID": 149589515,
-      "id": "k-378112804",
-      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "Enveda CASMI26 E013 Frontier 0.521 (fork)",
-      "author": "GoToBakery",
-      "published": "2026-12-04T14:17:20.200Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 366,
-        "teams": 6825,
-        "score": "0.521",
-        "checked": "2026-12-05T02:08:18Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/mgoto51004/enveda-casmi26-e013-frontier-0-521-fork?scriptVersionId=378112804"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
-        }
-      ],
-      "title": "Enveda CASMI26 E013 Frontier 0.521 (fork)",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "d938478a6952849f081ac15e0d1531f541e15928e297076b4a1745442a833f36"
+      "fingerprint": "e92515421c7da7b4c77ec33d1b1ed42d424947e568854631d19236ce3e9c1d0f"
     },
     {
       "kernelID": 149590076,
@@ -3848,10 +3396,10 @@
       "published": "2026-12-04T14:20:49.567Z",
       "evidence": {
         "kind": "public",
-        "rank": 121,
-        "teams": 8127,
+        "rank": 124,
+        "teams": 8210,
         "score": "0.73",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -3871,33 +3419,34 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "78e43952837a2908a5734e45ace50959da11cd18b269ce945288aa80558a0dc8"
+      "fingerprint": "78e43952837a2908a5734e45ace50959da11cd18b269ce945288aa80558a0dc8",
+      "stale": false
     },
     {
-      "kernelID": 149600534,
-      "id": "k-378135042",
+      "kernelID": 149597266,
+      "id": "k-378128085",
       "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
-      "originalTitle": "🐈‍⬛🧪 IonWraith II | Leader-Locked Isomer Fusion",
-      "author": "Krizsó Gergely",
-      "published": "2026-12-04T15:22:01.950Z",
+      "originalTitle": "CASMI26 V71 v215",
+      "author": "easonyanyan",
+      "published": "2026-12-04T15:02:05.977Z",
       "evidence": {
         "kind": "public",
-        "rank": 146,
-        "teams": 6825,
+        "rank": 247,
+        "teams": 6883,
         "score": "0.522",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
           "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/lucifer19/ionwraith-ii-leader-locked-isomer-fusion?scriptVersionId=378135042"
+          "url": "https://www.kaggle.com/code/easonyanyan/casmi26-v71-v215?scriptVersionId=378128085"
         },
         {
           "title": "公开排行榜",
           "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
         }
       ],
-      "title": "🐈‍⬛🧪 IonWraith II | Leader-Locked Isomer Fusion",
+      "title": "CASMI26 V71 v215",
       "summary": "本版本已通过公开榜成绩核验。",
       "takeaway": "打开固定版本，对照输入、特征和提交代码。",
       "steps": [],
@@ -3905,7 +3454,109 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "4ab5890ca3800c6296c95f344c77351aab1abf958099fe80309c8a7a51db2051"
+      "fingerprint": "f4122869af5e035b1cfcdf79cead9e744f1cdb4b41fc31bedbec770e2173aaa8"
+    },
+    {
+      "kernelID": 149580899,
+      "id": "k-378143076",
+      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
+      "originalTitle": "CASMI26 v219 verbatim",
+      "author": "Pan Yizhou",
+      "published": "2026-12-04T15:45:56.827Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 247,
+        "teams": 6883,
+        "score": "0.522",
+        "checked": "2026-12-05T16:39:40Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/panyizhouhahaha/casmi26-v219-verbatim?scriptVersionId=378143076"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
+        }
+      ],
+      "title": "CASMI26 v219 verbatim",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "01dad1658399ad8d0d0707119cde233c3b71ae582f349612d8e063122e6a24d8"
+    },
+    {
+      "kernelID": 149604294,
+      "id": "k-378158185",
+      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
+      "originalTitle": "CASMI26 0.521 fuse75 as355",
+      "author": "Pan Yizhou",
+      "published": "2026-12-04T16:33:18.780Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 158,
+        "teams": 6883,
+        "score": "0.523",
+        "checked": "2026-12-05T16:39:40Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/panyizhouhahaha/casmi26-0-521-fuse75-as355?scriptVersionId=378158185"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
+        }
+      ],
+      "title": "CASMI26 0.521 fuse75 as355",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "cd73da8c5e0639e9e209dc541b01aeacdcbe4fa32a00bdabc630c88d9de8dee0"
+    },
+    {
+      "kernelID": 149615425,
+      "id": "k-378165056",
+      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
+      "originalTitle": "casmi26 v215 repro 1204",
+      "author": "DovyDigital",
+      "published": "2026-12-04T16:54:33.213Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 247,
+        "teams": 6883,
+        "score": "0.522",
+        "checked": "2026-12-05T16:39:40Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/dovydigital/casmi26-v215-repro-1204?scriptVersionId=378165056"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
+        }
+      ],
+      "title": "casmi26 v215 repro 1204",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "f4122869af5e035b1cfcdf79cead9e744f1cdb4b41fc31bedbec770e2173aaa8"
     },
     {
       "kernelID": 149615442,
@@ -3916,10 +3567,10 @@
       "published": "2026-12-04T16:54:36.087Z",
       "evidence": {
         "kind": "public",
-        "rank": 146,
-        "teams": 6825,
+        "rank": 247,
+        "teams": 6883,
         "score": "0.522",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -3939,151 +3590,597 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "d2b5c8b335c1c2dbee2120331708d57126000970fcdd8534687d8880255c7fbf"
+      "fingerprint": "d2b5c8b335c1c2dbee2120331708d57126000970fcdd8534687d8880255c7fbf",
+      "stale": false
     },
     {
-      "kernelID": 149616502,
-      "id": "k-378167304",
-      "competitionID": "squares-in-squares",
-      "originalTitle": "SQUARE IN SQUARES | 22.0821364675",
-      "author": "Kaliden Aiarys",
-      "published": "2026-12-04T17:01:20.450Z",
+      "kernelID": 149633419,
+      "id": "k-378197995",
+      "competitionID": "name-that-llm",
+      "originalTitle": "ntl k3off gpt sibling correction off",
+      "author": "Ieva Fil",
+      "published": "2026-12-04T18:45:10.680Z",
       "evidence": {
         "kind": "public",
-        "rank": 223,
-        "teams": 2786,
-        "score": "22.0821364675",
-        "checked": "2026-12-05T02:08:18Z"
+        "rank": 676,
+        "teams": 8210,
+        "score": "0.729",
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
           "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/kalidenaiarys/square-in-squares-22-0821364675?scriptVersionId=378167304"
+          "url": "https://www.kaggle.com/code/ievafil/ntl-k3off-gpt-sibling-correction-off?scriptVersionId=378197995"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "ntl k3off gpt sibling correction off",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "94a5b6d0495843f5abf457ca1ec666beea23c9904cb238cb56727bc809de94a8"
+    },
+    {
+      "kernelID": 149634171,
+      "id": "k-378199410",
+      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
+      "originalTitle": "casmi26-v215",
+      "author": "Names231",
+      "published": "2026-12-04T18:50:13.127Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 247,
+        "teams": 6883,
+        "score": "0.522",
+        "checked": "2026-12-05T16:39:40Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/names231/casmi26-v215?scriptVersionId=378199410"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
+        }
+      ],
+      "title": "casmi26-v215",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "f4122869af5e035b1cfcdf79cead9e744f1cdb4b41fc31bedbec770e2173aaa8"
+    },
+    {
+      "kernelID": 149634989,
+      "id": "k-378200722",
+      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
+      "originalTitle": "casmi26 exp429 v215 b3000",
+      "author": "ADITYA RAJ",
+      "published": "2026-12-04T18:55:07.670Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 247,
+        "teams": 6883,
+        "score": "0.522",
+        "checked": "2026-12-05T16:39:40Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/adityaraj0612/casmi26-exp429-v215-b3000?scriptVersionId=378200722"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
+        }
+      ],
+      "title": "casmi26 exp429 v215 b3000",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "9f4420e09f68d2917703c09e6a1c234db83ac4b9fee74d292270676e2275479f"
+    },
+    {
+      "kernelID": 149675106,
+      "id": "k-378272007",
+      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
+      "originalTitle": "casmi26-v223",
+      "author": "jiyuhao1213",
+      "published": "2026-12-05T00:06:37.780Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 247,
+        "teams": 6883,
+        "score": "0.522",
+        "checked": "2026-12-05T16:39:40Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/jiyuhao1213/casmi26-v223?scriptVersionId=378272007"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
+        }
+      ],
+      "title": "casmi26-v223",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "53d60b7b437c9128da82eadb75db4f11d320360d0863f79dd2bf40856390ab0e"
+    },
+    {
+      "kernelID": 149701060,
+      "id": "k-378318272",
+      "competitionID": "name-that-llm",
+      "originalTitle": "ntl m12",
+      "author": "Soren",
+      "published": "2026-12-05T03:23:52.677Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 124,
+        "teams": 8210,
+        "score": "0.73",
+        "checked": "2026-12-05T16:39:40Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/huanansu/ntl-m12?scriptVersionId=378318272"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "ntl m12",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "fc57f1ae12f16264d9d747150855c968462e0e7c4cb67ed2b44a6098bae54eed"
+    },
+    {
+      "kernelID": 149705619,
+      "id": "k-378326824",
+      "competitionID": "name-that-llm",
+      "originalTitle": "ntl nomask",
+      "author": "Soren",
+      "published": "2026-12-05T03:58:30.367Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 676,
+        "teams": 8210,
+        "score": "0.729",
+        "checked": "2026-12-05T16:39:40Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/huanansu/ntl-nomask?scriptVersionId=378326824"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "ntl nomask",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "cedc3544c8d507b1cceea7c374bcca4b6ddeb85ff111f1f846ee7067f507cc32"
+    },
+    {
+      "kernelID": 149713423,
+      "id": "k-378341493",
+      "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
+      "originalTitle": "casmi26 isomer fusion 522 fork",
+      "author": "AiDeeSiS",
+      "published": "2026-12-05T04:54:41.260Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 247,
+        "teams": 6883,
+        "score": "0.522",
+        "checked": "2026-12-05T16:39:40Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/aideesis/casmi26-isomer-fusion-522-fork?scriptVersionId=378341493"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/leaderboard"
+        }
+      ],
+      "title": "casmi26 isomer fusion 522 fork",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "88d44d2be890d8745c1614dd4446aab61afe3e9703cee6fae6999fcce9d27252"
+    },
+    {
+      "kernelID": 149724997,
+      "id": "k-378364953",
+      "competitionID": "generalist-gaming-agent",
+      "originalTitle": "GGA LB[0.381] + faster turns",
+      "author": "Kydyrbek Kozykorpesh",
+      "published": "2026-12-05T06:15:48.530Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 56,
+        "teams": 1710,
+        "score": "0.381",
+        "checked": "2026-12-05T16:39:40Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/kozykappa/gga-lb-0-381-faster-turns?scriptVersionId=378364953"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/generalist-gaming-agent/leaderboard"
+        }
+      ],
+      "title": "GGA LB[0.381] + faster turns",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "60b25492c307aefeb56d419dfe757728b3108f32b9d9a0a6f1b06cfe4f8135de"
+    },
+    {
+      "kernelID": 149733870,
+      "id": "k-378382002",
+      "competitionID": "google-verifiable-quantum-circuit-compilation",
+      "originalTitle": "QCC Dec5 Exact Loader Synthesis",
+      "author": "RanJeet Gupta",
+      "published": "2026-12-05T07:09:05.233Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 156,
+        "teams": 4265,
+        "score": "33.62344",
+        "checked": "2026-12-05T16:39:40Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/ranjeet258/qcc-dec5-exact-loader-synthesis?scriptVersionId=378382002"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
+        }
+      ],
+      "title": "QCC Dec5 Exact Loader Synthesis",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "e89e9d4de6cb7ca46b0bc2f6175c90cd6a40e3db8a47ffac8529027a17725b16"
+    },
+    {
+      "kernelID": 149799214,
+      "id": "k-378511110",
+      "competitionID": "squares-in-squares",
+      "originalTitle": "Squares Certified Hopper106 Dec05",
+      "author": "Penguin",
+      "published": "2026-12-05T13:30:47.837Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 179,
+        "teams": 2809,
+        "score": "22.0816458097",
+        "checked": "2026-12-05T16:39:40Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/penguin069/squares-certified-hopper106-dec05?scriptVersionId=378511110"
         },
         {
           "title": "公开排行榜",
           "url": "https://www.kaggle.com/competitions/squares-in-squares/leaderboard"
         }
       ],
-      "title": "用接触分支线性规划压缩正方形排布",
-      "summary": "任务是把指定数量的单位正方形放进尽可能小的外接正方形，允许平移和旋转。紧密排布中，微小的位移或转角就可能让原本分离的方块发生重叠，而方块对齐时，决定投影边界的角点也可能切换。笔记本从已有排布出发，用分离轴选择接触分支，再在信赖域内联合优化中心、角度和外接边长。候选解只有在序列化为十进制字符串后通过原版 V20 区间算术评估、且分数确实下降，才会被保留。",
-      "takeaway": "把线性规划当成局部候选生成器，把官方评估器当成验收关卡：优化器给出的边长下降，不等于导出后的排布可行且得分更低。",
+      "title": "Squares Certified Hopper106 Dec05",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "1ae2081defce79dbf93cd73f0283ba86142006ee6c06feb35e4d8878184f10b9"
+    },
+    {
+      "kernelID": 149823819,
+      "id": "k-378560302",
+      "competitionID": "squares-in-squares",
+      "originalTitle": "Squares in Squares | Contact Audit & Joint-SLP",
+      "author": "qiuqiu",
+      "published": "2026-12-05T15:44:00.133Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 181,
+        "teams": 2809,
+        "score": "22.0816458099",
+        "checked": "2026-12-05T16:39:40Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/qiuqiuh/squares-in-squares-contact-audit-joint-slp?scriptVersionId=378560302"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/squares-in-squares/leaderboard"
+        }
+      ],
+      "title": "单位正方形装箱：接触刚性审计、联合线性规划与精确验算",
+      "summary": "任务是把指定数量的单位正方形无重叠地放入尽可能小的正方形容器。难点在于，紧密布局中的接触会限制平移和转动，而浮点数舍入甚至可能让已经通过验算的布局产生微小重叠。笔记本先用接触图诊断刚体合并造成的锁定，再用联合序列线性规划同时考察中心位置和角度的微调。优化与验算分开：线性规划判断是否存在一阶缩边方向，最终提交的十进制坐标则交给官方高精度评估器检查。",
+      "takeaway": "把 LP 的预测与提交的可行性分开判断：负的边长改变量只是局部下降信号，最终应验算实际导出的十进制坐标。对未改动的题目，直接保留已验算的原始字符串。",
       "steps": [
         {
-          "title": "读取完整基线并保留坐标原文",
-          "titleEN": "Load the complete baseline without changing coordinate strings",
-          "body": "输入是一份完整排布 CSV，代码按题目规模 `n` 和方块编号 `square_id` 组织记录。读取时检查表头、编号范围和 `id` 映射，并确认 `n` 从 1 到 1000 的每题都包含完整且不重复的方块编号。`x`、`y` 和 `angle` 保留为原始字符串，不在读取时转成浮点数。",
-          "bodyEN": "The input is a complete layout CSV, grouped by puzzle size `n` and square index `square_id`. The reader checks the header, index ranges, and `id` mapping, then verifies that every puzzle from `n=1` to `n=1000` has a complete set of unique square indices. It preserves `x`, `y`, and `angle` as original strings rather than converting them to floating point at load time.",
-          "reference": "Cell 7",
-          "why": "先确认基线完整，再保留评估器实际读取的十进制坐标，避免读入时的舍入改变排布。",
-          "whyEN": "This verifies that the baseline is complete and preserves the decimal coordinates the evaluator will actually read, avoiding geometry changes caused by rounding on input.",
-          "limit": "这些读取检查只验证数据结构，不证明几何可行性，也不证明文件与固定版本一致。",
-          "limitEN": "These reader checks validate the data structure, not geometric feasibility or identity with the pinned version.",
+          "title": "用接触目录诊断倾斜带锁定",
+          "titleEN": "Diagnose tilted-band locking from the contact catalog",
+          "body": "从预计算的目录 `cat` 中筛选 `is_grid == 0` 且 `n_tilted > 0` 的布局。将 `locked_tilted_squares` 除以 `np.maximum(n_tilted, 1)`，计算倾斜方块的锁定比例；图中将属于大小大于 2 的刚体的倾斜方块计为锁定。再计算面积占比 `n / L_certified**2` 和接触配位数 `2.0 * contacts_lt_1e6 / n`，后者只统计间隙小于 `1e-6` 的接触。",
+          "bodyEN": "Filter the precomputed `cat` catalog to layouts with `is_grid == 0` and `n_tilted > 0`. Divide `locked_tilted_squares` by `np.maximum(n_tilted, 1)` to get the locked fraction of tilted squares; the plot counts a tilted square as locked if it belongs to a rigid body of size greater than 2. Also compute the area fraction `n / L_certified**2` and the contact coordination number `2.0 * contacts_lt_1e6 / n`, which counts only contacts with gaps below `1e-6`.",
+          "reference": "Cell 6",
+          "why": "刚体合并能减小局部 LP 的规模，但也可能让倾斜带内部的方块无法相对移动；这个审计量化了被限制的方块有多少。",
+          "whyEN": "Welding keeps the local LP small but can prevent squares inside a tilted band from moving relative to one another. The audit quantifies how many squares are constrained this way.",
+          "limit": "代码使用已经算好的接触特征，并不重建接触图。配位数阈值 `1e-6` 与刚体合并阈值 `1e-3` 不同；锁定统计也不能证明解除合并后就能缩短边长。",
+          "limitEN": "The code uses precomputed contact features rather than rebuilding the graph. The `1e-6` coordination cutoff differs from the `1e-3` welding cutoff, and the lock counts do not show that unwelding would reduce the side length.",
           "source": 0
         },
         {
-          "title": "选择分离轴并求解信赖域线性规划",
-          "titleEN": "Choose separating axes and solve a trust-region LP",
-          "body": "输入是现有排布，先用 k-d 树把候选方块对限制在中心相近的范围。每对方块从分离轴定理给出的四条候选轴中选一条，接近并列时用带种子的分支探索尝试其他选择。对选定的轴约束所有可能成为投影极值的角点，包括两块方块对齐时的角点切换。稀疏线性规划在有界信赖域内求解各中心、角度和外接边长的改变量，在墙面和分离约束的线性近似下最小化边长。候选几何先经双精度筛查，再将中心位置微量向外扩张，以修复残余数值误差。",
-          "bodyEN": "Starting from an existing layout, a k-d tree restricts candidate pairs to squares with nearby centers. For each pair, the solver selects one of the four axes supplied by the separating axis theorem and uses seeded branch exploration near ties. On the selected axis, it constrains every corner that could define a projection extreme, including at the switch when two squares align. A sparse LP solves for changes to the centers, angles, and enclosing side within a bounded trust region, minimizing the side under linearized wall and separation constraints. Candidate geometries are screened in double precision, then the center positions are dilated slightly to repair residual numerical error.",
-          "reference": "Cell 8",
-          "why": "接近并列时探索不同分离轴，可以尝试不同的局部移动方向；信赖域则限制线性近似的误差。",
-          "whyEN": "Exploring different separating axes near ties lets the solver try different local moves, while the trust region limits linearization error.",
-          "limit": "线性规划和双精度筛查不能代替最终认证。原文没有单独量化分支探索、信赖域或中心扩张各自的收益。",
-          "limitEN": "The LP and double-precision screen do not replace final certification. The source does not separately quantify the benefit of branch exploration, the trust region, or center dilation.",
+          "title": "把候选布局转换为求解器坐标",
+          "titleEN": "Put the candidate packing in solver coordinates",
+          "body": "输入每个单位正方形的中心 `(x, y)` 和弧度角 `a`，将它们转换为 `float64`，并把角度对 `math.pi / 2.0` 取模。用 `0.5 * (abs(cos(a)) + abs(sin(a)))` 计算各方块的轴对齐半宽。分别从两个坐标方向减去对应的最小外缘位置，再取水平跨度和垂直跨度中的较大者作为容器边长。",
+          "bodyEN": "Take each unit square's center `(x, y)` and angle `a` in radians, convert them to `float64`, and wrap the angles modulo `math.pi / 2.0`. Compute each square's axis-aligned half-extent with `0.5 * (abs(cos(a)) + abs(sin(a)))`. Subtract the minimum outer edge along each coordinate axis, then use the larger of the horizontal and vertical spans as the container side length.",
+          "reference": "Cell 12",
+          "why": "正方形具有四分之一转对称性；规范化给 LP 提供统一的角度范围和容器原点。",
+          "whyEN": "A square has quarter-turn symmetry. Normalization gives the LP a consistent angle range and container origin.",
+          "limit": "这是求解器预处理，不是安全的导出操作。对已验算的坐标做浮点减法或角度取模之后，必须重新检查可行性。",
+          "limitEN": "This is solver preprocessing, not a safe export operation. Applying floating-point subtraction or angle wrapping to verified coordinates requires a fresh feasibility check.",
           "source": 0
         },
         {
-          "title": "逐题复核回放改动并累加分数收益",
-          "titleEN": "Recheck each replayed change and sum its score gain",
-          "body": "输入是内嵌回放中的原排布和对应候选排布，对两者分别调用 `verdict`。代码要求两者状态均为 `ok`，用 `Decimal` 检查候选边长更短，并核对前后边长与回放记录完全一致。随后以旧分数减新分数，确认差值为正，再用 `math.fsum` 汇总收益。用上游分数减去这笔收益，得到全量回放分数的投影。",
-          "bodyEN": "The inputs are the original and candidate layouts from the embedded replay, and `verdict` is called on both. The code requires both statuses to be `ok`, uses `Decimal` to check that the candidate side is shorter, and checks that both side lengths exactly match the replay records. It subtracts the new score from the old score, requires a positive difference, and sums the gains with `math.fsum`. Subtracting that gain from the upstream score gives the projected full replay score.",
-          "reference": "Cell 11",
-          "why": "用官方评估结果区分真正可行的改进与浮点几何中的表面改进，并按竞赛分数而非边长差累计收益。",
-          "whyEN": "Official evaluation distinguishes feasible improvements from apparent gains in floating-point geometry and allows gains to be summed in competition score units rather than raw side-length differences.",
-          "limit": "这里复核的是改动题目，不是对完整排布集重新计分。",
-          "limitEN": "This rechecks the changed puzzles; it does not rescore the complete portfolio.",
+          "title": "筛选近邻并选定分离轴",
+          "titleEN": "Filter neighboring pairs and select a separating axis",
+          "body": "用方块中心建立 `cKDTree`，查询半径 `1.42 + 2.0 * trust` 内的方块对；函数默认 `trust = 0.005`、`gate = 0.08`。对每一对方块，把中心差投影到两个方块各自的两条局部轴上，并选择绝对投影最大的轴。用 `R = 0.5 + 0.5 * (abs(cd) + abs(sd))` 计算分离所需的投影距离，其中 `cd` 和 `sd` 是相对角度的余弦和正弦；若最大绝对投影减去 `R` 大于 `gate`，便跳过该对。",
+          "bodyEN": "Build a `cKDTree` on square centers and query pairs within `1.42 + 2.0 * trust`; the function defaults are `trust = 0.005` and `gate = 0.08`. For each pair, project the center difference onto both local axes of each square and select the axis with the largest absolute projection. Compute the required projected separation as `R = 0.5 + 0.5 * (abs(cd) + abs(sd))`, where `cd` and `sd` are the cosine and sine of the relative angle; skip the pair if the largest absolute projection minus `R` exceeds `gate`.",
+          "reference": "Cell 12",
+          "why": "近邻筛选让 LP 集中处理可能限制局部移动的方块对，选定当前分离轴后就可以构造局部线性约束。",
+          "whyEN": "Neighbor filtering focuses the LP on pairs likely to constrain local motion, and choosing the current separating axis makes it possible to construct a local linear constraint.",
+          "limit": "LP 在当前布局上选轴，不会搜索候选布局中的所有轴切换。原文没有单独验证筛选半径或 `gate` 对结果的影响。",
+          "limitEN": "The LP selects the axis at the current layout; it does not search all axis changes in candidate layouts. The source does not isolate the effects of the query radius or `gate`.",
           "source": 0
         },
         {
-          "title": "回读校验后导出完整文件",
-          "titleEN": "Read back and verify the complete export",
-          "body": "输入是应用合格替换后的完整排布集，代码先断言总计有 `500500` 行，再写入 `submission.pending`。回读临时 CSV 后，逐题核对坐标与角度字符串是否与内存中的记录一致。对于固定基线，临时文件原子替换为 `submission.csv`；启用 `FULL_AUDIT` 时，再对完整文件运行评估。对于非固定基线，代码会对临时文件运行全量评估；评估时将 `x`、`y` 和 `angle` 作为字符串读入。",
-          "bodyEN": "The input is the complete portfolio after accepted replacements; the code asserts that it contains `500500` rows and writes `submission.pending`. It reads the temporary CSV back and checks each puzzle's coordinate and angle strings against the in-memory records. For a pinned baseline, the temporary file atomically replaces `submission.csv`, and the full file is evaluated if `FULL_AUDIT` is enabled. For an unpinned baseline, the code runs the full evaluator on the temporary file, reading `x`, `y`, and `angle` as strings.",
-          "reference": "Cell 15",
-          "why": "回读检查可发现导出过程是否改写了坐标，原子替换则避免把只写了一部分的文件当成成品。",
-          "whyEN": "The read-back check detects changes to coordinates during export, while atomic replacement prevents a partially written file from being mistaken for the finished artifact.",
-          "limit": "字符串回读不是几何审计。固定基线关闭全量审计时，整体分数仍是投影。",
-          "limitEN": "Reading the strings back is not a geometric audit. For the pinned baseline, the overall score remains a projection when the full audit is disabled.",
+          "title": "在绝对值拐点保留两个符号分支",
+          "titleEN": "Keep both sign branches near absolute-value kinks",
+          "body": "以筛出的方块对、选中轴及其投影为输入。当 `abs(cd) < 1e-7` 或 `abs(sd) < 1e-7` 时，对相应项保留 `(1.0, -1.0)` 两个符号；否则只用当前符号。遍历符号组合，为每种组合构造不加额外间隙的线性分离约束，每行包含两个方块的中心和角度增量。容器的四面墙也采用对应的符号分支处理半宽的绝对值项。",
+          "bodyEN": "Take the retained pairs, selected axes, and projections as input. When `abs(cd) < 1e-7` or `abs(sd) < 1e-7`, keep both signs `(1.0, -1.0)` for that term; otherwise use its current sign. Enumerate the sign combinations and build a linear separation row with no added clearance for each combination, including center and angle increments for both squares. Apply the same sign-branch treatment to the absolute-value half-extent terms at all four container walls.",
+          "reference": "Cell 12",
+          "why": "绝对值在零点没有唯一导数；保留两个符号分支使 LP 不必在拐点附近任选一侧。",
+          "whyEN": "An absolute value has no unique derivative at zero. Keeping both sign branches avoids choosing one side arbitrarily near a kink.",
+          "limit": "这些约束仍是一阶近似，不能代替更新布局后的非线性可行性检查。原文也未报告仅改变拐点处理方式的消融。",
+          "limitEN": "These constraints are still first-order approximations and cannot replace a nonlinear feasibility check of an updated packing. The source reports no ablation that changes only the kink treatment.",
+          "source": 0
+        },
+        {
+          "title": "用 HiGHS 检查一阶缩边方向",
+          "titleEN": "Use HiGHS to check for a first-order shrinking direction",
+          "body": "将分离约束和墙面约束拼成稀疏 LP，目标是最小化最后一个变量，即容器边长改变量。给 `3 * n` 个中心及角度增量设定 `(-trust, trust)` 界，给边长改变量设定 `(-0.05, 0.05)` 界，以 `method=\"highs\"` 和 `time_limit = 2.0` 求解。演示从归档读取新纪录布局，用 `trust=1e-4` 检查一阶方向。它把当前中心和角度用 `repr(float(...))` 序列化，再调用 `om.evaluate_single_puzzle` 独立验算。",
+          "bodyEN": "Assemble the separation and wall constraints into a sparse LP whose objective minimizes the final variable, the change in container side length. Bound the `3 * n` center and angle increments by `(-trust, trust)` and the side-length change by `(-0.05, 0.05)`, then solve with `method=\"highs\"` and `time_limit = 2.0`. The demo loads the new record layouts from the archive and checks for a first-order direction with `trust=1e-4`. It serializes the current centers and angles with `repr(float(...))` and independently checks them using `om.evaluate_single_puzzle`.",
+          "reference": "Cell 12",
+          "why": "作者用边长改变量诊断当前布局能否一阶下降，并将这个诊断与当前布局是否通过官方验算分开。",
+          "whyEN": "The side-length change diagnoses whether there is a first-order descent direction, separately from whether the current layout passes official verification.",
+          "limit": "演示没有应用 LP 增量，也没有展示精确二分间隙收缩的实现。求解失败时函数也返回 `0.0`，所以解释结果前应检查 `res.success`；即便求解成功，没有一阶下降方向也不代表全局最优。",
+          "limitEN": "The demo does not apply the LP increments or show the implementation of exact binary margin contraction. The function also returns `0.0` on solver failure, so check `res.success` before interpreting the result; even a successful solve with no first-order descent does not establish global optimality.",
+          "source": 0
+        },
+        {
+          "title": "保留已验算的十进制文本并抽查导出",
+          "titleEN": "Preserve verified decimal strings and spot-check the export",
+          "body": "导出单元直接复制已验算的 `submission.csv`，用 `dtype=str` 读回复核，避免重算坐标。代码断言行数为 `500_500`、列名依次为 `id`、`n`、`square_id`、`x`、`y`、`angle`，且没有缺失值。随后对 `[5, 18, 234, 698, 877, 927, 1000]` 逐题调用官方评估器，并要求返回 `\"ok\"`。",
+          "bodyEN": "The export cell copies the verified `submission.csv` directly and reads it back with `dtype=str`, avoiding any coordinate recomputation. The code asserts that there are `500_500` rows, that the columns are `id`, `n`, `square_id`, `x`, `y`, and `angle` in that order, and that no values are missing. It then runs the official evaluator on each puzzle in `[5, 18, 234, 698, 877, 927, 1000]` and requires an `\"ok\"` result.",
+          "reference": "Cell 14",
+          "why": "紧接触布局对舍入敏感。保留原始十进制文本可以避免在导出时扰动那些本来没有修改的题目。",
+          "whyEN": "Tight-contact layouts are sensitive to rounding. Keeping the original decimal strings avoids perturbing puzzles that were never modified.",
+          "limit": "此单元对复制出的文件做结构检查和七题抽查，不是逐题重新验算；自行替换的题目仍需用最终导出的字符串单独验算。",
+          "limitEN": "This cell checks the exported file's structure and spot-checks seven puzzles; it does not reverify every puzzle. Any puzzles you replace still need to be checked using their final exported strings.",
           "source": 0
         }
       ],
       "tags": [
-        "接触分支线性规划",
-        "信赖域",
-        "分离轴定理",
-        "k-d 树",
-        "区间算术"
+        "Contact-Graph Audit",
+        "Separating Axis Theorem",
+        "Sequential Linear Programming",
+        "HiGHS",
+        "mpmath Certification"
       ],
-      "fingerprint": "bca190f7dafc3e0fedaa9ae36e8834acb2460b60d989160b402bc49a231fad53",
+      "fingerprint": "21b471a1f2bc998efbc1b8a3bca94e1edfdfa0ae91f479cc888c0824c8a2fde3",
       "llmReview": {
-        "lastAttempt": "2026-12-05T02:08:18Z",
+        "lastAttempt": "2026-12-05T16:39:40Z",
         "screenedBy": {
           "provider": "deepseek",
           "model": "deepseek-v4-flash"
         },
-        "reason": "该笔记本实现了可复用的接触分支稀疏信赖域线性规划优化器：用k-d树和分离轴定理选取接触轴，将中心/角度/容器边长作为变量做线性化约束优化，并用官方V20度量对十进制字符串逐例认证改进。包含明确的建模、验证与接受/拒绝决策流程，步骤可追溯。",
+        "reason": "该笔记本公开了可复用的技术方法：自由角度联合(x,y,θ)序列线性规划抛光器（含HiGHS LP的kink-splitting构造）、精确SAT最小间隙核验、以及基于mpmath的官方认证与float64重归一化陷阱的验证策略；这些细节可让读者追溯建模、优化、验证与推理决策，且不属于结果公告或黑箱提交。",
         "status": "published",
         "writtenBy": {
           "provider": "openai",
           "model": "gpt-6.2-sol"
         }
       },
-      "titleEN": "Tightening Square Packings with Contact-Branch Linear Programming",
-      "summaryEN": "The task is to place a specified number of unit squares inside the smallest possible enclosing square, allowing translation and rotation. In a tight packing, tiny shifts or rotations can create overlaps, and the corner defining a projection boundary can change when squares align. The notebook starts from existing layouts, uses separating axes to choose contact branches, and jointly optimizes centers, angles, and the enclosing side within a trust region. A candidate is retained only if its serialized decimal strings pass the original V20 interval-arithmetic evaluator and its score decreases.",
-      "takeawayEN": "Use the LP to generate local candidates and the official evaluator to decide what to keep: a shorter side in the optimizer does not guarantee a feasible, lower-scoring exported layout.",
+      "titleEN": "Unit-Square Packing: Contact Rigidity Audits, Joint Linear Programming, and Exact Verification",
+      "summaryEN": "The task is to fit a specified number of non-overlapping unit squares into the smallest possible square container. In dense layouts, contacts restrict translation and rotation, and floating-point rounding can introduce tiny overlaps even in a previously verified packing. The notebook first uses contact graphs to diagnose locking caused by rigid-body welding, then uses joint sequential linear programming to consider small changes in both center positions and angles. Optimization and verification are separate: the LP checks for a first-order direction that shrinks the box, while the official high-precision evaluator checks the decimal coordinates actually submitted.",
+      "takeawayEN": "Keep the LP prediction separate from submission feasibility: a negative side-length change is only a local descent signal. Verify the decimal coordinates actually exported, and preserve the original verified strings for unchanged puzzles.",
       "exercise": {
-        "zh": "选一个内嵌回放题目，用原版 V20 复核原排布和改进排布。再复制改进排布，把 `x`、`y`、`angle` 按你预先选定的较少有效位数重新序列化，并用同一评估器复核。记录两种精度下的可行状态、边长和相对原排布的分数变化，观察原有收益是否保留；不要修改原文件。",
-        "en": "Pick one embedded replay puzzle and check both its original and improved layouts with the original V20 evaluator. Then make a copy of the improved layout, reserialize `x`, `y`, and `angle` at a lower significant-digit count chosen in advance, and check it with the same evaluator. Record feasibility, side length, and score change relative to the original at both precisions to see whether the gain survives; leave the original file unchanged."
+        "zh": "在提交文件的副本上做一次配对实验：选 `n = 234` 和 `n = 698`，先以字符串读入原始行并用 `official_metric.py` 验算；再将同一批行转为 `float64`，执行 `normalize_xy`，用 `repr(float(...))` 重新生成坐标字符串后复验。逐题记录两版的 `why` 和 `L`，并检查哪些坐标字符串发生了变化。即使两题都通过，也只把它当作这两个样本的结果，不要覆盖原文件。",
+        "en": "Run a paired experiment on a copy of the submission. For `n = 234` and `n = 698`, first read the original rows as strings and check them with `official_metric.py`. Then convert those same rows to `float64`, run `normalize_xy`, regenerate the coordinate strings with `repr(float(...))`, and check them again. Record `why` and `L` for both versions of each puzzle and inspect which coordinate strings changed. If both pass, treat that result as specific to these two examples, and do not overwrite the original file."
       },
       "findings": [
         {
-          "claim": "相对固定 V74 基线，7/7 个内嵌排布通过认证并取得改进，合计节省竞赛分数 4.036e-08。全量分数由基线的 22.08213650793282 投影为 22.08213646757289。",
-          "claimEN": "Against the pinned V74 baseline, 7/7 embedded layouts showed certified improvements, saving 4.036e-08 in competition score. The full score was projected to fall from the baseline's 22.08213650793282 to 22.08213646757289.",
-          "setup": "以同一个 V74 排布集为起点，只替换七个内嵌排布，其余题目不变；改动前后均使用未修改的 V20 评估器。",
-          "setupEN": "The comparison starts from the same V74 portfolio and replaces only the seven embedded layouts, leaving all other puzzles unchanged. The changed layouts are evaluated before and after with the unmodified V20 evaluator.",
+          "claim": "三个示例中，刚体合并分别锁定了 `n = 997` 的 `234/331`、`n = 786` 的 `142/263` 和 `n = 602` 的 `104/185` 个倾斜方块。",
+          "claimEN": "In three examples, rigid-body welding locked `234/331` tilted squares for `n = 997`, `142/263` for `n = 786`, and `104/185` for `n = 602`.",
+          "setup": "对每个已有布局，比较同一接触审计口径下的锁定倾斜方块数和倾斜方块总数；没有重新优化布局。",
+          "setupEN": "For each existing layout, compare the number of locked tilted squares with the total tilted-square count under the same contact-audit definition, without reoptimizing the layout.",
           "reference": "Cell 1",
           "source": 0,
-          "caveat": "实测范围仅限这七个布局；全量数值是基于报告的上游分数和实测收益得到的投影。",
-          "caveatEN": "Only the seven layouts were measured in this comparison; the full value is a projection based on the reported upstream score and the measured gain.",
+          "caveat": "这三个是所列示例，不是随机样本，也不是解除合并前后边长的对照。",
+          "caveatEN": "These are selected examples, not a random sample or a before-and-after comparison of side lengths with and without welding.",
           "chart": {
             "kind": "bar",
-            "unit": "V20 score",
-            "better": "lower",
+            "unit": "倾斜方块数 / tilted-square count",
+            "better": "none",
             "labels": [
               {
-                "zh": "V74 基线",
-                "en": "V74 baseline"
+                "zh": "n = 997",
+                "en": "n = 997"
               },
               {
-                "zh": "接触分支 LP 回放投影",
-                "en": "Contact-branch LP replay projection"
+                "zh": "n = 786",
+                "en": "n = 786"
+              },
+              {
+                "zh": "n = 602",
+                "en": "n = 602"
               }
             ],
             "series": [
               {
                 "name": {
-                  "zh": "全量竞赛分数",
-                  "en": "Full competition score"
+                  "zh": "锁定",
+                  "en": "Locked"
                 },
                 "values": [
                   {
-                    "text": "22.08213650793282",
-                    "value": 22.08213650793282
+                    "text": "234",
+                    "value": 234.0
                   },
                   {
-                    "text": "22.08213646757289",
-                    "value": 22.08213646757289
+                    "text": "142",
+                    "value": 142.0
+                  },
+                  {
+                    "text": "104",
+                    "value": 104.0
+                  }
+                ]
+              },
+              {
+                "name": {
+                  "zh": "总数",
+                  "en": "Total"
+                },
+                "values": [
+                  {
+                    "text": "331",
+                    "value": 331.0
+                  },
+                  {
+                    "text": "263",
+                    "value": 263.0
+                  },
+                  {
+                    "text": "185",
+                    "value": 185.0
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "claim": "将原本 `100%` 有效的提交转成 `float64`、逐题重新归一化并导出后，有 `393 / 1,000` 道题未通过官方验算。",
+          "claimEN": "After a `100%` valid submission was converted to `float64`, renormalized puzzle by puzzle, and re-exported, `393 / 1,000` puzzles failed official verification.",
+          "setup": "对同一批布局使用同一官方评估器，比较原始有效提交和经过浮点归一化、以 `repr(float)` 重新导出的版本。",
+          "setupEN": "Use the same official evaluator on the same packings, comparing the original valid submission with the version that underwent floating-point normalization and was re-exported with `repr(float)`.",
+          "reference": "Cell 13",
+          "source": 0,
+          "caveat": "这是对一份提交中全部 `1,000` 道题的检查；报告未分开测试坐标平移、角度取模和重新序列化各自的影响。",
+          "caveatEN": "The test covered all `1,000` puzzles in one submission. It did not isolate the effects of coordinate translation, angle wrapping, and reserialization."
+        },
+        {
+          "claim": "联合 SLP 与精确二分间隙收缩合用后，报告的总分从 `22.0816458100` 降到 `22.0816458099`，共有 4 道题获得经认证的改进。",
+          "claimEN": "The combined joint SLP and exact binary margin contraction pipeline lowered the reported total score from `22.0816458100` to `22.0816458099`, with certified improvements on 4 puzzles.",
+          "setup": "比较同一组题目上基线布局和替换四题后的提交，使用同一官方评分口径；新提交经 `float64` 的 `repr` 往返后有 `1,000 / 1,000` 道题通过官方检查。",
+          "setupEN": "Compare the baseline layouts with the submission after replacing four packings, using the same official scoring rule on the same puzzle set. After a `float64` `repr` round trip, `1,000 / 1,000` puzzles in the new submission passed the official check.",
+          "reference": "Cell 1",
+          "source": 0,
+          "caveat": "只报告了组合流程的结果，无法从该对照分离联合 SLP 与间隙收缩各自的贡献。",
+          "caveatEN": "Only the combined pipeline is reported, so the comparison does not isolate the contributions of joint SLP and margin contraction.",
+          "chart": {
+            "kind": "bar",
+            "unit": "总分 / total score",
+            "better": "lower",
+            "labels": [
+              {
+                "zh": "基线布局",
+                "en": "Baseline packings"
+              },
+              {
+                "zh": "替换四题后",
+                "en": "After four replacements"
+              }
+            ],
+            "series": [
+              {
+                "name": {
+                  "zh": "总分",
+                  "en": "Total score"
+                },
+                "values": [
+                  {
+                    "text": "22.0816458100",
+                    "value": 22.08164581
+                  },
+                  {
+                    "text": "22.0816458099",
+                    "value": 22.0816458099
                   }
                 ]
               }
@@ -4102,9 +4199,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 11071,
+        "teams": 11054,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4135,9 +4232,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 1501,
+        "teams": 1523,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4170,9 +4267,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 1501,
+        "teams": 1523,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4209,7 +4306,7 @@
         "rank": 6,
         "teams": 84,
         "score": "0.98035",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4242,9 +4339,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 729,
+        "teams": 737,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4275,9 +4372,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 1504,
+        "teams": 1523,
         "score": "1",
-        "checked": "2026-12-04T10:02:04Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4298,7 +4395,7 @@
       "steps": [],
       "fingerprint": "7425b1d48908f9794771b87e3ec865a128c8a1d7d372c7057a5139db256d12a0",
       "awaitingExplanation": true,
-      "stale": true,
+      "stale": false,
       "kernelID": 11722614,
       "originalTitle": "Score 1.00 in Digit-Recognizer "
     },
@@ -4310,9 +4407,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 1504,
+        "teams": 1523,
         "score": "1",
-        "checked": "2026-12-04T10:02:04Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4333,7 +4430,7 @@
       "steps": [],
       "fingerprint": "eb3ebe785487825be65dba8da98f5e6d7a88bc526db3b0220578e2f90d8dabb5",
       "awaitingExplanation": true,
-      "stale": true,
+      "stale": false,
       "kernelID": 11792160,
       "originalTitle": "Digit recognizer-v2.0"
     },
@@ -4347,9 +4444,9 @@
       "evidence": {
         "kind": "public",
         "rank": 66,
-        "teams": 4638,
+        "teams": 4637,
         "score": "0.00044",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4380,9 +4477,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 1504,
+        "teams": 1523,
         "score": "1",
-        "checked": "2026-12-04T10:02:04Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4403,7 +4500,7 @@
       "steps": [],
       "fingerprint": "d461ce662c1353325eb762997cad07a8837fe72e6e54d5d6af56b6fa89e20022",
       "awaitingExplanation": true,
-      "stale": true,
+      "stale": false,
       "kernelID": 15162783,
       "originalTitle": "Digit recognizer-v3.0"
     },
@@ -4417,9 +4514,9 @@
       "evidence": {
         "kind": "public",
         "rank": 66,
-        "teams": 4638,
+        "teams": 4637,
         "score": "0.00044",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4450,9 +4547,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 11071,
+        "teams": 11054,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4487,9 +4584,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 729,
+        "teams": 737,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4522,9 +4619,9 @@
       "evidence": {
         "kind": "public",
         "rank": 66,
-        "teams": 4638,
+        "teams": 4637,
         "score": "0.00044",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4555,9 +4652,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 11071,
+        "teams": 11054,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4592,9 +4689,9 @@
       "evidence": {
         "kind": "public",
         "rank": 66,
-        "teams": 4638,
+        "teams": 4637,
         "score": "0.00044",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4627,9 +4724,9 @@
       "evidence": {
         "kind": "public",
         "rank": 66,
-        "teams": 4638,
+        "teams": 4637,
         "score": "0.00044",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4662,9 +4759,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 11071,
+        "teams": 11054,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4715,9 +4812,9 @@
       "evidence": {
         "kind": "public",
         "rank": 66,
-        "teams": 4638,
+        "teams": 4637,
         "score": "0.00044",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4748,9 +4845,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 11071,
+        "teams": 11054,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4785,9 +4882,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 11071,
+        "teams": 11054,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4838,9 +4935,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 11071,
+        "teams": 11054,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4871,9 +4968,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 11071,
+        "teams": 11054,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4908,9 +5005,9 @@
       "evidence": {
         "kind": "public",
         "rank": 66,
-        "teams": 4638,
+        "teams": 4637,
         "score": "0.00044",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4943,9 +5040,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 729,
+        "teams": 737,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4976,9 +5073,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 1504,
+        "teams": 1523,
         "score": "1",
-        "checked": "2026-12-04T10:02:04Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -4999,7 +5096,7 @@
       "steps": [],
       "fingerprint": "2eb42b4cd7611ebf85bf157a1bb69eb3c1cc82738501d3f1293c8a45bf01f4f6",
       "awaitingExplanation": true,
-      "stale": true,
+      "stale": false,
       "kernelID": 22273298,
       "originalTitle": "notebookd81a9539b5"
     },
@@ -5011,9 +5108,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 11071,
+        "teams": 11054,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -5046,9 +5143,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 11071,
+        "teams": 11054,
         "score": "1",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -5081,9 +5178,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10918,
+        "teams": 11054,
         "score": "1",
-        "checked": "2026-11-30T20:35:46Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -5104,7 +5201,7 @@
       "steps": [],
       "fingerprint": "161b17174a8c75cb1bad7b5bc2e871bd342cd2e9c38a2005c7e87b78391b7e5a",
       "awaitingExplanation": true,
-      "stale": true,
+      "stale": false,
       "kernelID": 24208582,
       "originalTitle": "※ Titanic - Real 1.0"
     },
@@ -5117,9 +5214,9 @@
       "evidence": {
         "kind": "public",
         "rank": 66,
-        "teams": 4638,
+        "teams": 4637,
         "score": "0.00044",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -7016,7 +7113,7 @@
         "rank": 3,
         "teams": 10148,
         "score": "5580.3",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -7099,7 +7196,7 @@
         "rank": 2,
         "teams": 6299,
         "score": "0.960",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -7136,7 +7233,7 @@
         "rank": 1,
         "teams": 6299,
         "score": "0.960",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -7409,7 +7506,7 @@
         "rank": 3,
         "teams": 6299,
         "score": "0.959",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -7663,7 +7760,7 @@
         "rank": 1,
         "teams": 10148,
         "score": "5890.3",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -7733,7 +7830,7 @@
         "rank": 2,
         "teams": 10148,
         "score": "5823.4",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -7770,7 +7867,7 @@
         "rank": 1,
         "teams": 3734,
         "score": "0.96318",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -7840,7 +7937,7 @@
         "rank": 3,
         "teams": 3543,
         "score": "87.22",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -7860,7 +7957,8 @@
       ],
       "steps": [],
       "awaitingExplanation": true,
-      "fingerprint": "3dd6cc2d10c3b4a4eedd11ef8e9b64ced61a1ab084a2b307328d7f87dc960752"
+      "fingerprint": "3dd6cc2d10c3b4a4eedd11ef8e9b64ced61a1ab084a2b307328d7f87dc960752",
+      "stale": false
     },
     {
       "id": "w-125088",
@@ -7873,7 +7971,7 @@
         "rank": 1,
         "teams": 3543,
         "score": "91.25",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -7885,15 +7983,220 @@
           "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/leaderboard"
         }
       ],
-      "title": "[ARC-AGI-2] Public 2nd Place: Engineering Reasoning Agents",
-      "summary": "获奖队伍已公开赛后复盘，最终名次已与队伍记录核对。",
-      "takeaway": "先阅读作者的验证设计与模型选择，再对照最终成绩。",
+      "title": "用双求解器和可执行复核器解 ARC-AGI-2",
+      "summary": "ARC-AGI-2 要求从少量示例网格推断变换规则，并将其应用到新的测试网格。难点是不同规则可能都能解释已见示例，而理解某个测试案例也不等于能写出可靠的通用程序。该方案让两个求解器独立编写和测试 Python 程序，再由能运行和修改代码的复核器比较两种解释并生成最终网格。为在四张 L4 上并行运行长会话，方案还结合了专家剪枝、量化、蒸馏和主机内存缓存。",
+      "takeaway": "先让求解器独立提出可执行的规则，再让复核器比较程序和输出。原文的本地对照支持第二个求解器和首次复核，但不支持把增加候选数量当作必然有效的改进。",
       "tags": [
-        "Writeup"
+        "独立求解器",
+        "可执行复核",
+        "gEAN 专家剪枝",
+        "量化感知蒸馏",
+        "会话感知缓存"
       ],
-      "steps": [],
-      "awaitingExplanation": true,
-      "fingerprint": "a9598f802e092b043fb3a13de4fc356c74fde64a4c9148964e906824c7ce2fda"
+      "steps": [
+        {
+          "title": "把规则猜想写成可执行程序",
+          "titleEN": "Turn a Rule Hypothesis into an Executable Program",
+          "body": "求解器同时接收数值网格和渲染图像，并获得工作区与代码执行工具。它先提出规则，再将规则实现为 Python 变换程序。它用程序运行训练示例，若生成的网格与示例输出不一致，就修订程序。",
+          "bodyEN": "The solver receives both numerical grids and rendered images, along with a workspace and code execution tools. It proposes a rule and implements it as a Python transformation. It runs the program on the training examples and revises it if the generated grids do not match the example outputs.",
+          "reference": "## 1. Independent solvers and an execution-capable refiner",
+          "why": "执行代码能检验具体猜想，而不必只依赖模型对规则的文字解释。",
+          "whyEN": "Executing code tests a concrete hypothesis instead of relying only on the model's verbal explanation.",
+          "limit": "通过训练示例不代表规则能泛化到测试网格；原文没有单独量化执行检查的收益。",
+          "limitEN": "Passing the training examples does not establish generalization to the test grids; the writeup does not quantify the benefit of execution checks in isolation.",
+          "source": 0
+        },
+        {
+          "title": "独立求解，再交叉复核",
+          "titleEN": "Solve Independently, Then Review Both Attempts",
+          "body": "每道题安排两个求解器，在独立工作区中处理同一任务，初始求解时互不查看对方的推理。每个求解器交付变换程序和候选测试输出。复核器随后检查两个工作区，对比规则解释，并可运行和修改程序，也可直接写出最终网格。",
+          "bodyEN": "Two solvers tackle the same task in separate workspaces without seeing each other's reasoning during the initial solve. Each solver produces a transformation program and candidate test outputs. The refiner then inspects both workspaces, compares the interpretations, and can run or edit the programs or write the final grids directly.",
+          "reference": "## 1. Independent solvers and an execution-capable refiner",
+          "why": "独立求解可以探索不同的初始解释；直接写网格则让复核器在理解某个测试案例、却未能可靠编码完整规则时仍可提交结果。",
+          "whyEN": "Independent solvers can explore different initial interpretations. Direct grid output lets the refiner provide a result when it understands a test case but cannot reliably encode the full rule.",
+          "limit": "不要在初始阶段共享草稿，否则就不再是原文所述的独立求解。原文没有单独验证允许直接输出网格的收益。",
+          "limitEN": "Do not share drafts during the initial stage, or the solvers will no longer be independent as described. The writeup does not isolate the benefit of allowing direct grid output.",
+          "source": 0
+        },
+        {
+          "title": "按任务就绪状态调度，并区分两类令牌上限",
+          "titleEN": "Schedule by Task Readiness and Separate the Two Token Limits",
+          "body": "单道题的前置工作一就绪，调度器就启动复核，不等所有题完成求解阶段。典型求解器有 200k 生成令牌预算（含推理），另有 32k 收尾额度。若剩余时间足以安排复核，第一个求解器可有条件地延长运行，复核器则使用更小的预算。最终配置的上下文上限为 150k，在约 100k 令牌时压缩上下文。",
+          "bodyEN": "The scheduler starts refinement as soon as a task's prerequisites are ready, without waiting for every task to finish the solver stage. A typical solver has a 200k generated-token budget, including reasoning, plus a separate 32k wrap-up allowance. The first solver can receive a conditional extension if enough time remains for refinement, while refiners use a smaller budget. The final configuration uses a 150k context limit and compacts around 100k tokens.",
+          "reference": "## 1. Independent solvers and an execution-capable refiner",
+          "why": "按题启动复核可利用空闲推理容量，同时让难题继续运行；上下文压缩允许会话在生成预算内继续工作。",
+          "whyEN": "Starting refinement per task uses available inference capacity while harder tasks continue; context compaction lets sessions keep working within their generation budgets.",
+          "limit": "上下文上限不是累计生成预算。后续探索的额外求解器和追加复核不应混入主配置；原文未单独报告这种调度的收益。",
+          "limitEN": "The context limit is not the cumulative generation budget. Extra solvers and additional refinement explored later should not be treated as part of the main configuration; the writeup does not isolate the scheduling benefit.",
+          "source": 0
+        },
+        {
+          "title": "用校准轨迹为路由专家打分",
+          "titleEN": "Score Routed Experts on Calibration Trajectories",
+          "body": "使用 ARC-AGI-2 和 ARC-AGI-3 的轨迹校准 MoE。gEAN 在轨迹上汇总路由权重与专家输出范数的乘积，而不是只对专家被选中的情况求平均。每个 MoE 层从 512 个路由专家中保留 320 个。",
+          "bodyEN": "The MoE model is calibrated using trajectories from ARC-AGI-2 and ARC-AGI-3. gEAN aggregates router weights multiplied by expert-output norms across the trajectories rather than averaging only over cases where an expert was selected. Each MoE layer retains 320 of its 512 routed experts.",
+          "reference": "## 2. Fitting Qwen3.8-Flash-Next on four L4s",
+          "why": "剪枝有助于为长上下文并发留出硬件空间；这种聚合方式保留了专家贡献频率的信息。",
+          "whyEN": "Pruning helps make room for concurrent long-context sessions, and this aggregation preserves information about how often each expert contributes.",
+          "limit": "校准目标衡量剪枝对模型输出的影响，不是 ARC 准确率；原文未单独量化这一步对解题准确率的影响。",
+          "limitEN": "The calibration objective measures the effect of pruning on model outputs, not ARC accuracy; the writeup does not isolate the effect of this step on task accuracy.",
+          "source": 0
+        },
+        {
+          "title": "在压缩模型自己的轨迹上做量化感知蒸馏",
+          "titleEN": "Distill on the Compressed Model's Own Trajectories",
+          "body": "剪枝和量化后，以原始 FP8 模型为教师，使用压缩学生模型通过自身智能体框架生成的轨迹。训练目标是反向 KL，使用教师的 top-32 logits 和其余概率质量。训练固定量化权重编码，只调整可训练的缩放系数和选定的模型参数。轨迹集合约含 1.15B 个令牌，报告的训练只使用其中一部分。",
+          "bodyEN": "After pruning and quantization, the original FP8 model serves as teacher on trajectories generated by the compressed student's own agent harness. The objective is reverse KL, using the teacher's top-32 logits plus the remaining probability mass. The quantized weight codes stay fixed while trainable scales and selected model parameters adapt. The trajectory collection contains about 1.15B tokens, only part of which was used in the reported training run.",
+          "reference": "## 2. Fitting Qwen3.8-Flash-Next on four L4s",
+          "why": "在固定量化权重编码的前提下，用教师信号让学生在实际运行时会产生的轨迹上适应压缩后的模型。",
+          "whyEN": "Teacher supervision lets the student adapt after compression on trajectories it actually encounters, while keeping the quantized weight codes fixed.",
+          "limit": "不能把轨迹集合的规模当作实际训练用量；原文只给出了同日的本地对照。",
+          "limitEN": "The collection size is not the amount actually used in training; the writeup reports only a same-day local comparison.",
+          "source": 0
+        },
+        {
+          "title": "用主机内存承载长上下文历史",
+          "titleEN": "Store Long-Context History in Host Memory",
+          "body": "修改版 SGLang 在四张 GPU 上做注意力并行，使用两个注意力数据并行组与四路专家并行，每张 GPU 放置 80 个保留的路由专家。稀疏注意力历史以 NVFP4 保存在主机内存，GPU 仅保留较小的热数据集合。选定运行在两个数据并行组内合计配置约 10.3 million 个令牌槽位，并支持 128 个并发会话。会话感知缓存还会跨工具调用保留循环状态。",
+          "bodyEN": "The modified SGLang runtime parallelizes attention across four GPUs, with two attention data-parallel groups and four-way expert parallelism, placing 80 retained routed experts on each GPU. Sparse-attention history is stored in host memory in NVFP4, with a smaller hot set kept on the GPU. The selected run used about 10.3 million token slots across both data-parallel groups and supported 128 concurrent sessions. Session-aware caching also preserves recurrent state across tool calls.",
+          "reference": "## 3. Serving many long-running agents",
+          "why": "权重能放下后，长上下文成为主要内存压力；保留会话状态还能减少工具调用结束后恢复推理时的重复预填充。",
+          "whyEN": "Once the weights fit, long contexts become the main memory pressure; retaining session state also reduces repeated prefill when inference resumes after a tool call.",
+          "limit": "令牌槽位是两个组的合计，不是单组容量。原文没有单独量化这项缓存设计的吞吐收益。",
+          "limitEN": "The token-slot count is the total across both groups, not the capacity of one group. The writeup does not isolate the throughput benefit of this cache design.",
+          "source": 0
+        }
+      ],
+      "fingerprint": "a9598f802e092b043fb3a13de4fc356c74fde64a4c9148964e906824c7ce2fda",
+      "stale": false,
+      "llmReview": {
+        "lastAttempt": "2026-12-05T16:39:40Z",
+        "screenedBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        },
+        "reason": "该文详细描述了可复现的工程方法：两个独立求解器各自生成并执行变换程序、由可执行代码的 refiner 检查两份工作区并直接输出网格；还给出上下文/生成预算、截止时间处理、量化蒸馏与SGLang服务等推理与优化细节，并有本地配对实验验证多求解器与refiner的增益，可追溯建模与推理决策。",
+        "status": "published",
+        "writtenBy": {
+          "provider": "openai",
+          "model": "gpt-6.2-sol"
+        }
+      },
+      "titleEN": "Solving ARC-AGI-2 with Two Independent Solvers and an Execution-Capable Refiner",
+      "summaryEN": "ARC-AGI-2 asks agents to infer a transformation rule from a few example grids and apply it to new test grids. Different rules can explain the same examples, and understanding a particular test case does not guarantee that an agent can write a reliable general program. The solution has two solvers independently write and test Python programs, then uses a refiner that can run and edit code to compare the interpretations and produce final grids. To run long sessions concurrently on four L4s, it also combines expert pruning, quantization, distillation, and host-memory caching.",
+      "takeawayEN": "Have solvers propose executable rules independently, then let a refiner compare their programs and outputs. The local comparisons support adding a second solver and a first refinement pass, but do not show that adding more candidates necessarily helps.",
+      "exercise": {
+        "zh": "选一组有已知答案的网格题，把测试答案留到最后再看。固定模型、求解提示和每个求解器的生成预算，让两个会话独立写程序并记录训练示例是否全部通过。保留第一个求解器的输出作为基线，再让复核器查看两份程序及其输出，最后用同一组测试答案比较两种做法的正确题数和总生成令牌数。另挑一题检查：两份程序是否都通过训练示例，却对测试网格给出了不同结果？",
+        "en": "Choose a set of grid tasks with known answers and keep the test answers hidden until scoring. Fix the model, solver prompt, and generation budget per solver, then have two independent sessions write programs and record whether they pass all training examples. Keep the first solver's outputs as a baseline, then let a refiner inspect both programs and their outputs. Use the same test answers to compare the number of tasks solved and total generated tokens, and inspect whether both programs ever pass the training examples but disagree on a test grid."
+      },
+      "findings": [
+        {
+          "claim": "配对本地实验中，加入独立的第二个求解器后，准确率提高约 6.11 个百分点；在相应对照中，加入第一个复核器又提高了 4.58 个百分点。",
+          "claimEN": "In paired local experiments, adding an independent second solver improved accuracy by about 6.11 percentage points. Adding the first refiner improved it by another 4.58 points in the corresponding comparison.",
+          "setup": "两项配对对照分别比较是否加入第二个求解器、是否加入第一个复核器；原文未列出其余固定设置。",
+          "setupEN": "The two paired comparisons toggle the second solver and the first refiner, respectively; other fixed settings are not listed in the writeup.",
+          "reference": "### What helped locally",
+          "source": 0,
+          "caveat": "原文未列出任务数量或置信区间。",
+          "caveatEN": "The writeup does not list task counts or confidence intervals.",
+          "chart": {
+            "kind": "bar",
+            "unit": "百分点 / percentage points",
+            "better": "higher",
+            "labels": [
+              {
+                "zh": "加入第二个求解器",
+                "en": "Add the second solver"
+              },
+              {
+                "zh": "加入第一个复核器",
+                "en": "Add the first refiner"
+              }
+            ],
+            "series": [
+              {
+                "name": {
+                  "zh": "准确率增量",
+                  "en": "Accuracy gain"
+                },
+                "values": [
+                  {
+                    "text": "6.11",
+                    "value": 6.11
+                  },
+                  {
+                    "text": "4.58",
+                    "value": 4.58
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "claim": "一次对照中，增加第三个候选结果未提高总体准确率，却多用了约 37% 的令牌。",
+          "claimEN": "In one comparison, adding a third candidate did not improve aggregate accuracy but used roughly 37% more tokens.",
+          "setup": "比较有无第三个候选结果时的总体准确率与令牌开销；原文未列出其余固定设置。",
+          "setupEN": "The comparison measured aggregate accuracy and token use with and without a third candidate; other fixed settings are not listed in the writeup.",
+          "reference": "### What helped locally",
+          "source": 0,
+          "caveat": "这里只报告一次对照，未列出任务数量或置信区间。",
+          "caveatEN": "Only one comparison is reported here, with no task count or confidence interval listed."
+        },
+        {
+          "claim": "量化感知蒸馏后，本地 pass@1 从 81.63% 升至 85.00%。",
+          "claimEN": "After quantization-aware distillation, local pass@1 rose from 81.63% to 85.00%.",
+          "setup": "在同一天进行本地蒸馏前后对照；原文未列出其他固定评估设置。",
+          "setupEN": "The before-and-after distillation comparison was run locally on the same day; other fixed evaluation settings are not listed.",
+          "reference": "## 2. Fitting Qwen3.8-Flash-Next on four L4s",
+          "source": 0,
+          "caveat": "未报告任务数量、种子或误差范围。",
+          "caveatEN": "Task count, seeds, and uncertainty ranges are not reported.",
+          "chart": {
+            "kind": "bar",
+            "unit": "pass@1 (%)",
+            "better": "higher",
+            "labels": [
+              {
+                "zh": "蒸馏前",
+                "en": "Before distillation"
+              },
+              {
+                "zh": "蒸馏后",
+                "en": "After distillation"
+              }
+            ],
+            "series": [
+              {
+                "name": {
+                  "zh": "本地 pass@1",
+                  "en": "Local pass@1"
+                },
+                "values": [
+                  {
+                    "text": "81.63",
+                    "value": 81.63
+                  },
+                  {
+                    "text": "85.00",
+                    "value": 85.0
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "claim": "强化学习权重令生成令牌减少约 13%，但 pass@2 变化为 -0.9 ± 1.3 个百分点，pass@1 变化为 -3.8 ± 1.1 个百分点，未带来稳定的准确率提升。",
+          "claimEN": "The reinforcement learning weights reduced generated tokens by about 13%, but pass@2 changed by -0.9 ± 1.3 percentage points and pass@1 by -3.8 ± 1.1 points, yielding no stable accuracy improvement.",
+          "setup": "在留出评估中比较强化学习策略与基线的令牌用量和通过率；原文未列出其余固定设置。",
+          "setupEN": "The held-out comparison measured token use and pass rates for the reinforcement learning policy versus the baseline; other fixed settings are not listed.",
+          "reference": "## 4. Reinforcement learning",
+          "source": 0,
+          "caveat": "留出评估包含 513 道题；原文未说明 ± 对应的统计量。",
+          "caveatEN": "The held-out evaluation contained 513 tasks; the writeup does not specify what statistic the ± values represent."
+        }
+      ]
     },
     {
       "id": "w-125097",
@@ -7906,7 +8209,7 @@
         "rank": 1,
         "teams": 4923,
         "score": "72.56",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -7918,15 +8221,247 @@
           "url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard"
         }
       ],
-      "title": "[2nd public] General approaches now beat domain-specific tricks",
-      "summary": "获奖队伍已公开赛后复盘，最终名次已与队伍记录核对。",
-      "takeaway": "先阅读作者的验证设计与模型选择，再对照最终成绩。",
+      "title": "用 Python 智能体探索 ARC-AGI-3：从观察棋盘到验证规则",
+      "summary": "ARC-AGI-3 要求智能体在陌生的多关卡游戏中，通过动作后的棋盘变化推断规则和目标，并尽量少用动作通关。难点在于，像素变化只能说明发生了什么，不能直接说明游戏规则是什么。作者让 Qwen3.8-Flash-Next 在持久化 Python REPL 中读取历史并执行动作，用可验证的帧差分辅助观察，并让智能体自行决定是否编写世界模型。为在固定运行时间内留出更多推理空间，作者还用游戏轨迹微调了推测解码的草稿头。",
+      "takeaway": "先把任务、观察接口和动作接口交代清楚，再把世界模型等复杂工具做成可选项。像素差分可以精确描述已经发生的变化，但规则假设还要经受新动作的检验；预测一旦失配，就不要继续执行整批计划。",
       "tags": [
-        "Writeup"
+        "Python REPL",
+        "World Modeling",
+        "Breadth-First Search",
+        "Frame Differencing",
+        "Speculative Decoding"
       ],
-      "steps": [],
-      "awaitingExplanation": true,
-      "fingerprint": "30b2da1ebaa914ca371286252dc4e3d6cc4dc5e8ec42d41f3724d9b6a22e166e"
+      "steps": [
+        {
+          "title": "用 Python 打通观察与行动",
+          "titleEN": "Connect Observation and Action Through Python",
+          "body": "作者将 Qwen3.8-Flash-Next 设为 `xhigh` 推理模式，放入持久化 Python REPL，并通过系统提示和用户提示解释任务。用户提示提供棋盘图像、已执行动作的描述和 Python 形式的视觉摘要。REPL 中的 `history` 另外保存了 NumPy 格式的棋盘帧和动画帧，供智能体检查。智能体通过 `submit_action` 行动，既可在一次函数调用中提交多个动作，也可在一次工具调用中多次调用该函数；框架不告知也不开放 `UNDO`。",
+          "bodyEN": "The authors ran Qwen3.8-Flash-Next with `xhigh` reasoning in a persistent Python REPL and explained the task through system and user prompts. User prompts supplied board images, descriptions of completed moves, and Python-based visual summaries. The REPL's `history` object also exposed gameplay and animation frames as NumPy arrays for inspection. The agent acted through `submit_action`, which could batch several moves in one function call or run several function calls in one tool call; `UNDO` was neither disclosed nor available.",
+          "reference": "# The harness",
+          "why": "同一个接口既让智能体直接看棋盘，也让它写代码检查观察结果、规划动作，不必每次都从图像重新提取信息。",
+          "whyEN": "The interface lets the agent look at the board and use code to check observations and plan moves, without having to recover every detail from images alone.",
+          "limit": "REPL 工作区在关卡之间重置，但文件会保留。原文没有单独量化持久化 REPL 的收益。",
+          "limitEN": "The REPL workspace resets between levels, but files persist. The writeup does not isolate the gain from REPL persistence.",
+          "source": 0
+        },
+        {
+          "title": "把规则假设写成可测试的世界模型",
+          "titleEN": "Turn Rule Hypotheses Into a Testable World Model",
+          "body": "智能体可选择在 `world_model.py` 中为当前关卡编写模型，将内部状态与渲染出来的棋盘分开。`initial_state()` 初始化关卡起始状态，`do_move(state, move)` 根据动作就地修改状态。`render(state)` 将内部状态渲染为 `64x64` 的 NumPy 网格，难以渲染的区域允许使用通配值 `-1`。模型写好后，智能体可用 `test_world_model()` 对照游戏历史，并按需调整测试的严格程度。",
+          "bodyEN": "The agent can choose to write a model for the current level in `world_model.py`, separating internal state from the rendered board. `initial_state()` initializes the level state, and `do_move(state, move)` updates it in place for the supplied move. `render(state)` produces a `64x64` NumPy grid and allows the wildcard `-1` in areas that are difficult to render. The agent can then check the model against gameplay history with `test_world_model()` and configure how strict that check is.",
+          "reference": "# The harness",
+          "why": "把规则假设写成代码后，智能体可以用历史记录检查它是否真的能解释已观察到的变化，再决定是否用它规划。",
+          "whyEN": "Making a rule hypothesis executable lets the agent check whether it explains the observed changes before relying on it for planning.",
+          "limit": "这是单关卡模型；通过历史测试不代表它能预测尚未探索的状态，通配区域也不是精确的像素预测。原文未单独量化历史测试的收益。",
+          "limitEN": "The model covers one level. Passing historical checks does not guarantee predictions on unexplored states, and wildcard regions are not exact pixel predictions. The writeup does not isolate the gain from historical testing.",
+          "source": 0
+        },
+        {
+          "title": "用世界模型搜索，并在预测失配时停下",
+          "titleEN": "Search With the World Model and Stop on a Mismatch",
+          "body": "当智能体提供可用的世界模型时，框架自动运行广度优先搜索（BFS）。搜索以模型描述的游戏为输入，寻找获胜状态或未知状态。智能体通过 `submit_action` 执行一串动作时，只要某个动作后的实际棋盘与预测不符，框架就立即终止该序列。实际运行中，智能体在大约一半的游戏里使用世界模型，也可能在同一游戏中切换是否使用。",
+          "bodyEN": "When the agent supplies a working world model, the harness automatically runs breadth-first search (BFS). The search uses the modeled game to look for winning or unknown states. During a sequence executed through `submit_action`, the harness stops the sequence immediately if the actual board after a move differs from the prediction. In practice, the agent used a world model in about half of the games and could switch whether it used one within a game.",
+          "reference": "# The harness",
+          "why": "在适合搜索的游戏中，BFS 能减轻手工规划负担；一旦预测失配就停下，则能避免继续执行基于错误假设的后续动作。",
+          "whyEN": "BFS reduces the planning burden in games suited to search, while stopping on a mismatch avoids spending further actions on a plan based on a wrong prediction.",
+          "limit": "自动搜索以可用的世界模型为前提，并非每个游戏都适合。原文没有分别量化 BFS 和失配停批的收益。",
+          "limitEN": "Automatic search requires a working world model and is not suitable for every game. The writeup does not quantify the separate effects of BFS and stopping on a mismatch.",
+          "source": 0
+        },
+        {
+          "title": "把棋盘变化写成可核验的差分代码",
+          "titleEN": "Express Board Changes as Verifiable Diff Code",
+          "body": "在 `ls20` 第 3 关的示例中，差分以 `history[-2].frame.grid.copy()` 为起点，重建当前棋盘。代码先把 `g[5:10, 29:34]` 设为 `3`，再将上一帧中同一区域复制到 `g[10:15, 29:34]`，对应颜色为 `9, 12` 的图形下移 `5`。随后将 `g[61:63, 31:33]` 设为 `3`。最后执行 `assert (g == history[-1].frame.grid).all()`，确认重建结果逐像素匹配当前帧。",
+          "bodyEN": "In the example from level 3 of `ls20`, the diff starts from `history[-2].frame.grid.copy()` and reconstructs the current board. It sets `g[5:10, 29:34]` to `3`, then copies the same region from the previous frame into `g[10:15, 29:34]`, representing a downward move of `5` for a shape with colors `9, 12`. It then sets `g[61:63, 31:33]` to `3`. Finally, `assert (g == history[-1].frame.grid).all()` checks that the reconstruction matches the current frame pixel for pixel.",
+          "reference": "# explore: .bbox, .pixels, .boundary, .children, .hash",
+          "why": "差分让智能体直接看到哪些区域改变，不必自己逐像素比对；断言保证描述准确复现了这次观察。",
+          "whyEN": "The diff shows the agent which regions changed without requiring a pixel-by-pixel comparison, and the assertion confirms that the description reproduces the observation exactly.",
+          "limit": "断言只验证像素重建，不证明代码解释了游戏规则。原文将静态帧差分与 `describe_animation()` 一起消融，未给出静态差分的独立收益。",
+          "limitEN": "The assertion verifies pixel reconstruction, not whether the code explains the game rules. Static frame diffs and `describe_animation()` were ablated together, so the writeup does not report an independent gain for static diffs.",
+          "source": 0
+        },
+        {
+          "title": "用智能体轨迹微调推测解码头",
+          "titleEN": "Fine-Tune the Speculative Decoding Head on Agent Traces",
+          "body": "作者将智能体的 ARC2 和 ARC3 轨迹合并为训练数据，用来微调 Qwen 内置的 MTP 头。推理时使用 MTP 推测解码，每次起草 `3` 个 token。作者还将 RecoverSSM 移植到 Flash-Next 的 GDN 层，以降低推测解码对 KV 缓存的影响。评估时，作者在实际 ARC3 游戏过程中统计每次起草被接受的 token 数。",
+          "bodyEN": "The authors combined ARC2 and ARC3 agent traces to fine-tune Qwen's built-in MTP head. At inference time, they used MTP speculative decoding with `3` drafted tokens per draft. They also ported RecoverSSM to Flash-Next's GDN layers to reduce the KV-cache impact of speculative decoding. For evaluation, they measured accepted tokens per draft during actual ARC3 gameplay.",
+          "reference": "# Throughput and serving",
+          "why": "让草稿头适应智能体在游戏中生成的内容，可以让每次草拟有更多 token 被接受，从而服务于固定时限下的吞吐目标。",
+          "whyEN": "Adapting the draft head to what the agent generates during gameplay can get more tokens accepted per draft, supporting the throughput goal under a fixed time budget.",
+          "limit": "每次草拟被接受的 token 数不等于端到端吞吐量或游戏得分；该段未单独量化 RecoverSSM 的收益。",
+          "limitEN": "Accepted tokens per draft are not the same as end-to-end throughput or game score. This passage does not quantify the independent gain from RecoverSSM.",
+          "source": 0
+        }
+      ],
+      "fingerprint": "30b2da1ebaa914ca371286252dc4e3d6cc4dc5e8ec42d41f3724d9b6a22e166e",
+      "stale": false,
+      "llmReview": {
+        "lastAttempt": "2026-12-05T16:39:40Z",
+        "screenedBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        },
+        "reason": "该文详细描述了可复用的通用智能体框架：Python REPL 环境、可选世界模型（含 test_world_model 验证与 BFS 搜索）、MDL 帧差异分解、上下文压缩与反思机制，并给出参数扫描/消融实验的统计优化方法，读者可据此追溯建模、验证与优化决策。",
+        "status": "published",
+        "writtenBy": {
+          "provider": "openai",
+          "model": "gpt-6.2-sol"
+        }
+      },
+      "titleEN": "Exploring ARC-AGI-3 with a Python Agent: From Reading the Board to Testing the Rules",
+      "summaryEN": "ARC-AGI-3 asks an agent to infer the rules and goals of unfamiliar multi-level games from how the board changes after each move, then clear levels with as few actions as possible. The difficulty is that pixel changes show what happened without directly revealing the rules. The authors ran Qwen3.8-Flash-Next in a persistent Python REPL, where it could inspect history, execute actions, read verifiable frame diffs, and decide whether to build a world model. To make more room for reasoning within a fixed runtime, they also fine-tuned a speculative decoding head on agent traces.",
+      "takeawayEN": "Make the task and the observation and action interfaces clear first, then keep more complex tools such as world models optional. A pixel diff can describe exactly what happened, but a rule hypothesis still has to survive new actions. When a prediction fails, do not keep executing the batch.",
+      "exercise": {
+        "zh": "做一个带隐藏开关的网格小游戏，向智能体提供棋盘历史和 `submit_action`，但不公开开关规则。固定模型、关卡初态和动作预算，对比“可选世界模型”和“通过历史检查后才允许行动”两种设置，记录是否通关、实际动作数及首次预测失配发生在哪一步。最后重放失配前后的棋盘，区分模型漏掉了隐藏状态，还是只渲染错了像素。这是建议读者做的练习，不是原文报告的实验。",
+        "en": "Build a small grid game with a hidden switch. Give the agent board history and `submit_action`, but do not reveal the switch rule. Hold the model, starting board, and action budget fixed, then compare optional world modeling with requiring a model to pass historical checks before the agent can act. Record whether the level was solved, how many actions were executed, and when the first prediction mismatch occurred. Replay the boards around the mismatch to distinguish a missing hidden state from a rendering error. This is a reader exercise, not an experiment reported in the writeup."
+      },
+      "findings": [
+        {
+          "claim": "以可选世界模型为基线，强制使用的得分变化为 −3.5 ± 2.0，移除世界模型为 −2.7 ± 2.1，同时移除世界模型和文件工具为 −4.2 ± 2.0。",
+          "claimEN": "Relative to the optional world model, requiring it changed the score by −3.5 ± 2.0, removing it by −2.7 ± 2.1, and removing both it and file tools by −4.2 ± 2.0.",
+          "setup": "以提交配置为共同参照，比较各替代配置在同一组游戏上模拟运行 9 小时的得分变化。各项设置在联合扫描中变化，不是逐项固定其他设置的配对对照。",
+          "setupEN": "The submitted configuration was the common reference for estimated score changes on the same game mix at the simulated 9-hour mark. Settings varied in a joint sweep rather than in paired comparisons with all other settings fixed.",
+          "reference": "# Ablations: what really matters?",
+          "source": 0,
+          "caveat": "误差范围是 95% 置信区间。游戏集合包含 21 个官方游戏和 11 个自制游戏；同时移除两项工具的结果不能单独归因于文件工具。",
+          "caveatEN": "The error margins are 95% confidence intervals. The mix contained 21 official and 11 custom games. The joint removal result does not isolate the effect of file tools.",
+          "chart": {
+            "kind": "bar",
+            "unit": "得分变化（分） / Score change (points)",
+            "better": "higher",
+            "labels": [
+              {
+                "zh": "强制使用世界模型",
+                "en": "Require the world model"
+              },
+              {
+                "zh": "移除世界模型",
+                "en": "Remove the world model"
+              },
+              {
+                "zh": "同时移除世界模型和文件工具",
+                "en": "Remove world model and file tools"
+              }
+            ],
+            "series": [
+              {
+                "name": {
+                  "zh": "相对可选世界模型的得分变化",
+                  "en": "Score change vs. optional world model"
+                },
+                "values": [
+                  {
+                    "text": "−3.5",
+                    "value": -3.5
+                  },
+                  {
+                    "text": "−2.7",
+                    "value": -2.7
+                  },
+                  {
+                    "text": "−4.2",
+                    "value": -4.2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "claim": "关闭棋盘图像的得分变化为 −2.7 ± 1.6；关闭分割为 +0.7 ± 1.6；同时关闭静态帧差分与 `describe_animation()` 为 −0.7 ± 1.6。后两项的置信区间跨过零。",
+          "claimEN": "Disabling board images changed the score by −2.7 ± 1.6; disabling segmentation by +0.7 ± 1.6; and disabling static frame diffs together with `describe_animation()` by −0.7 ± 1.6. The latter two confidence intervals cross zero.",
+          "setup": "在同一组游戏和模拟 9 小时预算下，以开启相应功能的提交配置为参照，从联合参数扫描中估计关闭功能的影响。",
+          "setupEN": "On the same game mix and simulated 9-hour budget, the joint parameter sweep estimated the effect of disabling each feature relative to the submitted configuration, where the corresponding feature was enabled.",
+          "reference": "# Ablations: what really matters?",
+          "source": 0,
+          "caveat": "误差范围是 95% 置信区间。这不是逐项固定其他设置的对照，且帧差分和动画描述没有分开测试。",
+          "caveatEN": "The error margins are 95% confidence intervals. This was not a one-at-a-time comparison with other settings held fixed, and frame diffs were not tested separately from animation descriptions.",
+          "chart": {
+            "kind": "bar",
+            "unit": "得分变化（分） / Score change (points)",
+            "better": "higher",
+            "labels": [
+              {
+                "zh": "关闭棋盘图像",
+                "en": "Disable board images"
+              },
+              {
+                "zh": "关闭分割",
+                "en": "Disable segmentation"
+              },
+              {
+                "zh": "关闭静态帧差分和动画描述",
+                "en": "Disable static diffs and animation descriptions"
+              }
+            ],
+            "series": [
+              {
+                "name": {
+                  "zh": "相对提交配置的得分变化",
+                  "en": "Score change vs. submitted configuration"
+                },
+                "values": [
+                  {
+                    "text": "−2.7",
+                    "value": -2.7
+                  },
+                  {
+                    "text": "+0.7",
+                    "value": 0.7
+                  },
+                  {
+                    "text": "−0.7",
+                    "value": -0.7
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "claim": "微调 MTP 草稿头后，实际 ARC3 游戏中每次草拟被接受的 token 数从 1.81 提高到 2.00。",
+          "claimEN": "Fine-tuning the MTP draft head increased accepted tokens per draft during actual ARC3 gameplay from 1.81 to 2.00.",
+          "setup": "在每次起草 3 个 token 的 MTP 推测解码设置中，对比 Qwen 内置草稿头微调前后的接受情况；评估来自实际 ARC3 游戏过程。",
+          "setupEN": "The comparison measured acceptance before and after fine-tuning Qwen's built-in draft head, using MTP speculative decoding with 3 drafted tokens per draft during actual ARC3 gameplay.",
+          "reference": "# Throughput and serving",
+          "source": 0,
+          "caveat": "原文未报告此对照的样本量、种子或误差范围。",
+          "caveatEN": "The writeup does not report the sample size, seeds, or error margins for this comparison.",
+          "chart": {
+            "kind": "bar",
+            "unit": "每次草拟接受的 token 数 / Accepted tokens per dr",
+            "better": "higher",
+            "labels": [
+              {
+                "zh": "微调前",
+                "en": "Before fine-tuning"
+              },
+              {
+                "zh": "微调后",
+                "en": "After fine-tuning"
+              }
+            ],
+            "series": [
+              {
+                "name": {
+                  "zh": "每次草拟接受的 token 数",
+                  "en": "Accepted tokens per draft"
+                },
+                "values": [
+                  {
+                    "text": "1.81",
+                    "value": 1.81
+                  },
+                  {
+                    "text": "2.00",
+                    "value": 2.0
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "w-125103",
@@ -7939,7 +8474,7 @@
         "rank": 2,
         "teams": 3543,
         "score": "90.00",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -8229,7 +8764,8 @@
             ]
           }
         }
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "w-125811",
@@ -8242,7 +8778,7 @@
         "rank": 3,
         "teams": 4923,
         "score": "59.30",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -8540,7 +9076,8 @@
             ]
           }
         }
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "w-12604",
@@ -8716,7 +9253,7 @@
         "rank": 2,
         "teams": 3768,
         "score": "0.95006",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -8878,7 +9415,7 @@
         "rank": 1,
         "teams": 7142,
         "score": "0.34",
-        "checked": "2026-12-05T02:08:18Z"
+        "checked": "2026-12-05T16:39:40Z"
       },
       "sources": [
         {
@@ -9109,7 +9646,7 @@
         "en": "For two pairs in one molecule, separate local atom descriptors from connectivity across the graph. Identify the larger error with pair-only inputs, then add global context. Compare within coupling type so differences in numeric scale do not obscure the effect."
       },
       "llmReview": {
-        "lastDeepen": "2026-11-29T00:52:41Z"
+        "lastDeepen": "2026-12-05T16:39:40Z"
       }
     },
     {
