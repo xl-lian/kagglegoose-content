@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09T04:24:40Z",
+  "updated": "2026-12-09T22:52:02Z",
   "competitions": [
     {
       "id": "5-day-ai-evaluation-intensive-course-with-google",
@@ -775,9 +775,9 @@
       "evidence": {
         "kind": "public",
         "rank": 29,
-        "teams": 3501,
+        "teams": 3514,
         "score": "11602.83535",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -827,10 +827,10 @@
       "published": "2023-01-05T04:03:14.847Z",
       "evidence": {
         "kind": "public",
-        "rank": 69,
-        "teams": 4613,
+        "rank": 70,
+        "teams": 4606,
         "score": "0.00044",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -861,10 +861,10 @@
       "published": "2023-02-02T14:51:07.413Z",
       "evidence": {
         "kind": "public",
-        "rank": 157,
+        "rank": 159,
         "teams": 2376,
         "score": "0.81669",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -915,10 +915,10 @@
       "published": "2023-03-08T01:49:39.557Z",
       "evidence": {
         "kind": "public",
-        "rank": 69,
-        "teams": 4613,
+        "rank": 70,
+        "teams": 4606,
         "score": "0.00044",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -950,10 +950,10 @@
       "published": "2023-04-18T14:16:04.713Z",
       "evidence": {
         "kind": "public",
-        "rank": 69,
-        "teams": 4613,
+        "rank": 70,
+        "teams": 4606,
         "score": "0.00044",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -986,9 +986,9 @@
       "evidence": {
         "kind": "public",
         "rank": 31,
-        "teams": 3501,
+        "teams": 3514,
         "score": "11671.53164",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1037,10 +1037,10 @@
       "published": "2023-07-21T08:08:13.443Z",
       "evidence": {
         "kind": "public",
-        "rank": 159,
+        "rank": 160,
         "teams": 2376,
         "score": "0.81622",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1098,10 +1098,10 @@
       "published": "2023-07-21T08:13:50.863Z",
       "evidence": {
         "kind": "public",
-        "rank": 157,
+        "rank": 159,
         "teams": 2376,
         "score": "0.81669",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1159,10 +1159,10 @@
       "published": "2023-07-21T08:21:17.393Z",
       "evidence": {
         "kind": "public",
-        "rank": 158,
+        "rank": 159,
         "teams": 2376,
         "score": "0.81646",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1243,7 +1243,7 @@
       "steps": [],
       "fingerprint": "5c97b87046d7eb8504010e3f31cfbecb5e042299c63eecc3b58ef62cb883f985",
       "awaitingExplanation": true,
-      "stale": false,
+      "stale": true,
       "kernelID": 4552907,
       "originalTitle": "MNIST: CNN + External data = Perfect score"
     },
@@ -1255,10 +1255,10 @@
       "published": "2024-03-26T14:46:44.880Z",
       "evidence": {
         "kind": "public",
-        "rank": 157,
+        "rank": 159,
         "teams": 2376,
         "score": "0.81669",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1324,10 +1324,10 @@
       "published": "2024-06-12T06:46:18.243Z",
       "evidence": {
         "kind": "public",
-        "rank": 145,
+        "rank": 147,
         "teams": 2376,
         "score": "0.81903",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1378,10 +1378,10 @@
       "published": "2024-12-09T20:22:43.500Z",
       "evidence": {
         "kind": "public",
-        "rank": 8,
-        "teams": 90,
+        "rank": 9,
+        "teams": 95,
         "score": "0.97956",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1437,7 +1437,7 @@
       ],
       "awaitingExplanation": true,
       "fingerprint": "02820c27440abc5291ea74c43d47989384e1fb85051068746082629609391e97",
-      "stale": false
+      "stale": true
     },
     {
       "id": "k-25668838",
@@ -1484,9 +1484,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 740,
+        "teams": 746,
         "score": "1",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1518,10 +1518,10 @@
       "published": "2025-11-05T02:10:16.310Z",
       "evidence": {
         "kind": "public",
-        "rank": 6,
-        "teams": 90,
+        "rank": 7,
+        "teams": 95,
         "score": "0.98084",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1553,10 +1553,10 @@
       "published": "2025-11-13T06:58:22.070Z",
       "evidence": {
         "kind": "public",
-        "rank": 3,
-        "teams": 90,
+        "rank": 4,
+        "teams": 95,
         "score": "0.98222",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1589,9 +1589,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 3501,
+        "teams": 3514,
         "score": "11911.65105",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1658,9 +1658,9 @@
       "evidence": {
         "kind": "public",
         "rank": 26,
-        "teams": 3501,
+        "teams": 3514,
         "score": "11572.97803",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1719,9 +1719,9 @@
       "evidence": {
         "kind": "public",
         "rank": 69,
-        "teams": 3501,
+        "teams": 3514,
         "score": "12329.79076",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1753,9 +1753,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 740,
+        "teams": 746,
         "score": "1",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1815,9 +1815,9 @@
       "evidence": {
         "kind": "public",
         "rank": 37,
-        "teams": 3501,
+        "teams": 3514,
         "score": "11849.04818",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1876,9 +1876,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 740,
+        "teams": 746,
         "score": "1",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1911,9 +1911,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 3501,
+        "teams": 3514,
         "score": "0",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1944,10 +1944,10 @@
       "published": "2026-11-04T15:25:38.653Z",
       "evidence": {
         "kind": "public",
-        "rank": 34,
-        "teams": 407,
+        "rank": 35,
+        "teams": 415,
         "score": "0.82756",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -1997,10 +1997,10 @@
       "published": "2026-11-05T16:58:12.900Z",
       "evidence": {
         "kind": "public",
-        "rank": 32,
-        "teams": 407,
+        "rank": 33,
+        "teams": 415,
         "score": "0.82728",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2050,10 +2050,10 @@
       "published": "2026-11-10T21:45:58.797Z",
       "evidence": {
         "kind": "public",
-        "rank": 28,
-        "teams": 407,
+        "rank": 29,
+        "teams": 415,
         "score": "0.82685",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2104,10 +2104,10 @@
       "published": "2026-11-17T23:46:36.413Z",
       "evidence": {
         "kind": "public",
-        "rank": 119,
-        "teams": 3501,
+        "rank": 120,
+        "teams": 3514,
         "score": "12675.54135",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2165,10 +2165,10 @@
       "published": "2026-11-27T04:39:45.817Z",
       "evidence": {
         "kind": "public",
-        "rank": 151,
-        "teams": 8722,
+        "rank": 152,
+        "teams": 8843,
         "score": "0.73",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2200,10 +2200,10 @@
       "published": "2026-11-27T10:08:47.333Z",
       "evidence": {
         "kind": "public",
-        "rank": 151,
-        "teams": 8722,
+        "rank": 152,
+        "teams": 8843,
         "score": "0.73",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2235,10 +2235,10 @@
       "published": "2026-11-27T10:34:38.707Z",
       "evidence": {
         "kind": "public",
-        "rank": 856,
-        "teams": 8722,
+        "rank": 878,
+        "teams": 8843,
         "score": "0.729",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2270,10 +2270,10 @@
       "published": "2026-11-27T12:02:13.010Z",
       "evidence": {
         "kind": "public",
-        "rank": 856,
-        "teams": 8722,
+        "rank": 878,
+        "teams": 8843,
         "score": "0.729",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2305,10 +2305,10 @@
       "published": "2026-11-27T14:06:14.110Z",
       "evidence": {
         "kind": "public",
-        "rank": 151,
-        "teams": 8722,
+        "rank": 152,
+        "teams": 8843,
         "score": "0.73",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2340,10 +2340,10 @@
       "published": "2026-11-27T16:38:53.307Z",
       "evidence": {
         "kind": "public",
-        "rank": 151,
-        "teams": 8722,
+        "rank": 152,
+        "teams": 8843,
         "score": "0.73",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2375,10 +2375,10 @@
       "published": "2026-11-27T17:06:58.703Z",
       "evidence": {
         "kind": "public",
-        "rank": 856,
-        "teams": 8722,
+        "rank": 878,
+        "teams": 8843,
         "score": "0.729",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2445,10 +2445,10 @@
       "published": "2026-11-28T03:07:59.127Z",
       "evidence": {
         "kind": "public",
-        "rank": 856,
-        "teams": 8722,
+        "rank": 878,
+        "teams": 8843,
         "score": "0.729",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2480,10 +2480,10 @@
       "published": "2026-11-28T05:10:27.433Z",
       "evidence": {
         "kind": "public",
-        "rank": 856,
-        "teams": 8722,
+        "rank": 878,
+        "teams": 8843,
         "score": "0.729",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2515,10 +2515,10 @@
       "published": "2026-11-28T09:40:07.980Z",
       "evidence": {
         "kind": "public",
-        "rank": 856,
-        "teams": 8722,
+        "rank": 878,
+        "teams": 8843,
         "score": "0.729",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2550,10 +2550,10 @@
       "published": "2026-11-29T03:03:58.503Z",
       "evidence": {
         "kind": "public",
-        "rank": 856,
-        "teams": 8722,
+        "rank": 878,
+        "teams": 8843,
         "score": "0.729",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2585,10 +2585,10 @@
       "published": "2026-11-29T04:21:26.977Z",
       "evidence": {
         "kind": "public",
-        "rank": 856,
-        "teams": 8722,
+        "rank": 878,
+        "teams": 8843,
         "score": "0.729",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2736,10 +2736,10 @@
       "published": "2026-11-29T05:36:05.693Z",
       "evidence": {
         "kind": "public",
-        "rank": 206,
-        "teams": 3501,
+        "rank": 207,
+        "teams": 3514,
         "score": "13387.46973",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2868,10 +2868,10 @@
       "published": "2026-11-29T23:31:21.303Z",
       "evidence": {
         "kind": "public",
-        "rank": 151,
-        "teams": 8722,
+        "rank": 152,
+        "teams": 8843,
         "score": "0.73",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -2903,10 +2903,10 @@
       "published": "2026-12-01T15:40:39.213Z",
       "evidence": {
         "kind": "public",
-        "rank": 856,
-        "teams": 8722,
+        "rank": 878,
+        "teams": 8843,
         "score": "0.729",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3041,10 +3041,10 @@
       "published": "2026-12-01T20:25:14.497Z",
       "evidence": {
         "kind": "public",
-        "rank": 882,
-        "teams": 11197,
+        "rank": 885,
+        "teams": 11187,
         "score": "0.80143",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3076,10 +3076,10 @@
       "published": "2026-12-01T22:12:58.957Z",
       "evidence": {
         "kind": "public",
-        "rank": 151,
-        "teams": 8722,
+        "rank": 152,
+        "teams": 8843,
         "score": "0.73",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3111,10 +3111,10 @@
       "published": "2026-12-02T04:15:49.787Z",
       "evidence": {
         "kind": "public",
-        "rank": 151,
-        "teams": 8722,
+        "rank": 152,
+        "teams": 8843,
         "score": "0.73",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3146,10 +3146,10 @@
       "published": "2026-12-04T02:22:07.740Z",
       "evidence": {
         "kind": "public",
-        "rank": 856,
-        "teams": 8722,
+        "rank": 878,
+        "teams": 8843,
         "score": "0.729",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3192,10 +3192,10 @@
       "published": "2026-12-04T14:20:49.567Z",
       "evidence": {
         "kind": "public",
-        "rank": 151,
-        "teams": 8722,
+        "rank": 152,
+        "teams": 8843,
         "score": "0.73",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3227,10 +3227,10 @@
       "published": "2026-12-04T18:45:10.680Z",
       "evidence": {
         "kind": "public",
-        "rank": 856,
-        "teams": 8722,
+        "rank": 878,
+        "teams": 8843,
         "score": "0.729",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3262,10 +3262,10 @@
       "published": "2026-12-05T03:23:52.677Z",
       "evidence": {
         "kind": "public",
-        "rank": 151,
-        "teams": 8722,
+        "rank": 152,
+        "teams": 8843,
         "score": "0.73",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3297,10 +3297,10 @@
       "published": "2026-12-05T03:58:30.367Z",
       "evidence": {
         "kind": "public",
-        "rank": 856,
-        "teams": 8722,
+        "rank": 878,
+        "teams": 8843,
         "score": "0.729",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3332,10 +3332,10 @@
       "published": "2026-12-05T08:33:04.597Z",
       "evidence": {
         "kind": "public",
-        "rank": 52,
-        "teams": 2122,
+        "rank": 60,
+        "teams": 2209,
         "score": "0.41",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3367,10 +3367,10 @@
       "published": "2026-12-05T08:39:07.210Z",
       "evidence": {
         "kind": "public",
-        "rank": 151,
-        "teams": 8722,
+        "rank": 152,
+        "teams": 8843,
         "score": "0.73",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3402,10 +3402,10 @@
       "published": "2026-12-06T01:36:13.657Z",
       "evidence": {
         "kind": "public",
-        "rank": 151,
-        "teams": 8722,
+        "rank": 152,
+        "teams": 8843,
         "score": "0.73",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3437,10 +3437,10 @@
       "published": "2026-12-06T05:21:32.657Z",
       "evidence": {
         "kind": "public",
-        "rank": 151,
-        "teams": 8722,
+        "rank": 152,
+        "teams": 8843,
         "score": "0.73",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3472,10 +3472,10 @@
       "published": "2026-12-06T07:26:12.403Z",
       "evidence": {
         "kind": "public",
-        "rank": 104,
-        "teams": 1175,
+        "rank": 126,
+        "teams": 1274,
         "score": "0.83891",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3518,10 +3518,10 @@
       "published": "2026-12-07T02:50:44.997Z",
       "evidence": {
         "kind": "public",
-        "rank": 69,
-        "teams": 4613,
+        "rank": 70,
+        "teams": 4606,
         "score": "0.00044",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3545,41 +3545,6 @@
       "stale": false
     },
     {
-      "kernelID": 150200620,
-      "id": "k-379275367",
-      "competitionID": "google-verifiable-quantum-circuit-compilation",
-      "originalTitle": "VQCC 33.62521 | credited apex archive",
-      "author": "Mandavi Singh",
-      "published": "2026-12-07T07:15:33.783Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 406,
-        "teams": 4474,
-        "score": "33.62521",
-        "checked": "2026-12-09T04:24:40Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/mandavisingh/vqcc-33-62521-credited-apex-archive?scriptVersionId=379275367"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
-        }
-      ],
-      "title": "VQCC 33.62521 | credited apex archive",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "b6cd22df798fdc63a39e9bbeae63969be10f6f1365dd8d08561b83587199efe1",
-      "stale": false
-    },
-    {
       "kernelID": 150223601,
       "id": "k-379319781",
       "competitionID": "enveda-CASMI26-molecule-id-mass-spectra",
@@ -3588,10 +3553,10 @@
       "published": "2026-12-07T09:22:54.313Z",
       "evidence": {
         "kind": "public",
-        "rank": 221,
-        "teams": 7171,
+        "rank": 301,
+        "teams": 7214,
         "score": "0.531",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3623,10 +3588,10 @@
       "published": "2026-12-07T10:39:47.340Z",
       "evidence": {
         "kind": "public",
-        "rank": 221,
-        "teams": 7171,
+        "rank": 301,
+        "teams": 7214,
         "score": "0.531",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3754,10 +3719,10 @@
       "published": "2026-12-07T11:45:41.380Z",
       "evidence": {
         "kind": "public",
-        "rank": 221,
-        "teams": 7171,
+        "rank": 301,
+        "teams": 7214,
         "score": "0.531",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3800,10 +3765,10 @@
       "published": "2026-12-07T12:22:22.057Z",
       "evidence": {
         "kind": "public",
-        "rank": 221,
-        "teams": 7171,
+        "rank": 301,
+        "teams": 7214,
         "score": "0.531",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3835,10 +3800,10 @@
       "published": "2026-12-07T14:09:31.220Z",
       "evidence": {
         "kind": "public",
-        "rank": 221,
-        "teams": 7171,
+        "rank": 301,
+        "teams": 7214,
         "score": "0.531",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3870,10 +3835,10 @@
       "published": "2026-12-07T14:33:05.040Z",
       "evidence": {
         "kind": "public",
-        "rank": 221,
-        "teams": 7171,
+        "rank": 301,
+        "teams": 7214,
         "score": "0.531",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3905,10 +3870,10 @@
       "published": "2026-12-07T15:33:39.733Z",
       "evidence": {
         "kind": "public",
-        "rank": 221,
-        "teams": 7171,
+        "rank": 301,
+        "teams": 7214,
         "score": "0.531",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3940,10 +3905,10 @@
       "published": "2026-12-07T15:51:13.593Z",
       "evidence": {
         "kind": "public",
-        "rank": 221,
-        "teams": 7171,
+        "rank": 301,
+        "teams": 7214,
         "score": "0.531",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -3975,10 +3940,10 @@
       "published": "2026-12-07T16:32:28.737Z",
       "evidence": {
         "kind": "public",
-        "rank": 221,
-        "teams": 7171,
+        "rank": 301,
+        "teams": 7214,
         "score": "0.531",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -4010,10 +3975,10 @@
       "published": "2026-12-07T17:04:29.270Z",
       "evidence": {
         "kind": "public",
-        "rank": 221,
-        "teams": 7171,
+        "rank": 301,
+        "teams": 7214,
         "score": "0.531",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -4045,10 +4010,10 @@
       "published": "2026-12-07T17:08:45.297Z",
       "evidence": {
         "kind": "public",
-        "rank": 32,
-        "teams": 1175,
+        "rank": 64,
+        "teams": 1274,
         "score": "0.83897",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -4163,10 +4128,10 @@
       "published": "2026-12-07T17:24:32.367Z",
       "evidence": {
         "kind": "public",
-        "rank": 221,
-        "teams": 7171,
+        "rank": 301,
+        "teams": 7214,
         "score": "0.531",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -4198,10 +4163,10 @@
       "published": "2026-12-07T17:33:41.493Z",
       "evidence": {
         "kind": "public",
-        "rank": 221,
-        "teams": 7171,
+        "rank": 301,
+        "teams": 7214,
         "score": "0.531",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -4233,10 +4198,10 @@
       "published": "2026-12-07T19:15:17.493Z",
       "evidence": {
         "kind": "public",
-        "rank": 221,
-        "teams": 7171,
+        "rank": 301,
+        "teams": 7214,
         "score": "0.531",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -4303,10 +4268,10 @@
       "published": "2026-12-07T22:00:33.143Z",
       "evidence": {
         "kind": "public",
-        "rank": 221,
-        "teams": 7171,
+        "rank": 301,
+        "teams": 7214,
         "score": "0.531",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -4330,41 +4295,6 @@
       "stale": false
     },
     {
-      "kernelID": 150406954,
-      "id": "k-379668107",
-      "competitionID": "google-verifiable-quantum-circuit-compilation",
-      "originalTitle": "VQCC: Verifier-Audited SOTA Portfolio",
-      "author": "Ramprasad Atluri",
-      "published": "2026-12-08T04:09:43.930Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 406,
-        "teams": 4474,
-        "score": "33.62521",
-        "checked": "2026-12-09T04:24:40Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/ramprasadatluri/vqcc-verifier-audited-sota-portfolio?scriptVersionId=379668107"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
-        }
-      ],
-      "title": "VQCC: Verifier-Audited SOTA Portfolio",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "d29b22a25cfe9767223c98d2b84d65d3c62bb56f7c167fd7770a51523e496ab1",
-      "stale": false
-    },
-    {
       "kernelID": 150246216,
       "id": "k-379673930",
       "competitionID": "name-that-llm",
@@ -4373,10 +4303,10 @@
       "published": "2026-12-08T04:27:52.567Z",
       "evidence": {
         "kind": "public",
-        "rank": 856,
-        "teams": 8722,
+        "rank": 878,
+        "teams": 8843,
         "score": "0.729",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -4400,50 +4330,6 @@
       "stale": false
     },
     {
-      "kernelID": 150417954,
-      "id": "k-379688923",
-      "competitionID": "google-verifiable-quantum-circuit-compilation",
-      "originalTitle": "QCC 33.62521 Optimal Verified SOTA v9",
-      "author": "Nur Srijan",
-      "published": "2026-12-08T05:15:29.543Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 406,
-        "teams": 4474,
-        "score": "33.62521",
-        "checked": "2026-12-09T04:24:40Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/nursrijan/qcc-33-62521-optimal-verified-sota-v9?scriptVersionId=379688923"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
-        }
-      ],
-      "title": "QCC 33.62521 Optimal Verified SOTA v9",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "a9e8629d1df85e435f6b6fdd064ecd270fc4a98a7839ad0a38ade1b5c2ae7881",
-      "stale": false,
-      "llmReview": {
-        "lastAttempt": "2026-12-09T04:24:40Z",
-        "screenedBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        },
-        "reason": "该笔记本明确公开了可复现的建模与验证方法：invsqrt 旋转门的线性规划最小最大化重拟合与贪心删除（含精确相位探测、双种子一致性检查、整数舍入后重探）、以及对所有输入做穷举 Toffoli 门审计与 ancilla 占用分析，并用官方验证器与 SHA-256 校验决策链，读者可追踪优化与验证步骤。",
-        "status": "selected"
-      }
-    },
-    {
       "kernelID": 150487576,
       "id": "k-379823927",
       "competitionID": "google-verifiable-quantum-circuit-compilation",
@@ -4452,10 +4338,10 @@
       "published": "2026-12-08T11:32:58.770Z",
       "evidence": {
         "kind": "public",
-        "rank": 182,
-        "teams": 4474,
+        "rank": 362,
+        "teams": 4515,
         "score": "33.62524",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -4488,122 +4374,30 @@
       }
     },
     {
-      "kernelID": 150532657,
-      "id": "k-379910080",
-      "competitionID": "squares-in-squares",
-      "originalTitle": "Squares Certified Periodic Weld Tight Dec08",
-      "author": "Penguin",
-      "published": "2026-12-08T15:06:14.470Z",
+      "kernelID": 150720271,
+      "id": "k-380249837",
+      "competitionID": "google-verifiable-quantum-circuit-compilation",
+      "originalTitle": "VQCC Verifier Guided",
+      "author": "yiyanghhh",
+      "published": "2026-12-09T09:04:43.497Z",
       "evidence": {
         "kind": "public",
-        "rank": 256,
-        "teams": 2924,
-        "score": "22.0784716687",
-        "checked": "2026-12-09T04:24:40Z"
+        "rank": 362,
+        "teams": 4515,
+        "score": "33.62524",
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
           "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/penguin069/squares-certified-periodic-weld-tight-dec08?scriptVersionId=379910080"
+          "url": "https://www.kaggle.com/code/yiyanghhh/vqcc-verifier-guided?scriptVersionId=380249837"
         },
         {
           "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/squares-in-squares/leaderboard"
+          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
         }
       ],
-      "title": "Squares Certified Periodic Weld Tight Dec08",
-      "summary": "成绩已核验，原文保留在索引中。",
-      "takeaway": "打开原文查看作者提交的资料。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "316f70e4b07c45cd1656c1cb5402932cb948471379006a4a30dd275b796c530b",
-      "llmReview": {
-        "lastAttempt": "2026-12-08T19:51:16Z",
-        "screenedBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        },
-        "reason": "该来源仅声明结果与复现/校验流程（哈希、官方指标认证、周期性焊接合并），未提供可检验的建模、验证或优化方法细节；核心构造仅一句话描述，无法让读者追踪方法决策，且主要为结果与打包信息。",
-        "status": "skipped"
-      },
-      "summaryEN": "The result is verified. The original source is indexed.",
-      "takeawayEN": "Open the original source for the author's material.",
-      "stale": false
-    },
-    {
-      "kernelID": 150538859,
-      "id": "k-379922557",
-      "competitionID": "squares-in-squares",
-      "originalTitle": "Squares Certified Two Packings Dec08",
-      "author": "Penguin",
-      "published": "2026-12-08T15:35:55.443Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 213,
-        "teams": 2924,
-        "score": "22.0773575304",
-        "checked": "2026-12-09T04:24:40Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/penguin069/squares-certified-two-packings-dec08?scriptVersionId=379922557"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/squares-in-squares/leaderboard"
-        }
-      ],
-      "title": "Squares Certified Two Packings Dec08",
-      "summary": "成绩已核验，原文保留在索引中。",
-      "takeaway": "打开原文查看作者提交的资料。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "168366876658d78c3a9cfe3708108d7c981fb4c8c2fd7e284de293c7393b48c0",
-      "llmReview": {
-        "lastAttempt": "2026-12-08T19:51:16Z",
-        "screenedBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        },
-        "reason": "该来源是一份封装好的重放包，仅有哈希、许可声明和一条流水线描述，其中没有可检查的建模、验证、推断或优化步骤可供读者追踪。",
-        "status": "skipped"
-      },
-      "summaryEN": "The result is verified. The original source is indexed.",
-      "takeawayEN": "Open the original source for the author's material.",
-      "stale": false
-    },
-    {
-      "kernelID": 150570236,
-      "id": "k-379983881",
-      "competitionID": "squares-in-squares",
-      "originalTitle": "🔲 Room for One More | LB 22.07797",
-      "author": "AlekseiProvorov",
-      "published": "2026-12-08T18:15:15.907Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 232,
-        "teams": 2924,
-        "score": "22.0779738151",
-        "checked": "2026-12-09T04:24:40Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/leoprovorov/room-for-one-more-lb-22-07797?scriptVersionId=379983881"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/squares-in-squares/leaderboard"
-        }
-      ],
-      "title": "🔲 Room for One More | LB 22.07797",
+      "title": "VQCC Verifier Guided",
       "summary": "本版本已通过公开榜成绩核验。",
       "takeaway": "打开固定版本，对照输入、特征和提交代码。",
       "steps": [],
@@ -4611,17 +4405,140 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "159ca8ed43c8741f5ed429257a87ed808b7ae5a60e20967cc86ce49340c875b3",
+      "fingerprint": "39152162f9c3352c961fa7d02667bd823fe6508c0538c300364fbbffcd7c7b9f"
+    },
+    {
+      "kernelID": 150777119,
+      "id": "k-380362632",
+      "competitionID": "playground-series-s6e12",
+      "originalTitle": "S6E12 | Diverse OOF + Fixed Rank Blend | Top-30",
+      "author": "Jakiduy",
+      "published": "2026-12-09T13:59:33.177Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 20,
+        "teams": 1274,
+        "score": "0.83898",
+        "checked": "2026-12-09T22:52:02Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/jakiduy/s6e12-diverse-oof-fixed-rank-blend-top-30?scriptVersionId=380362632"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/playground-series-s6e12/leaderboard"
+        }
+      ],
+      "title": "S6E12 | Diverse OOF + Fixed Rank Blend | Top-30",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "124b816d774ed0d64f4059cf0a693b61f542c51dc61133f0c85e5b8936aeaca1",
       "llmReview": {
-        "lastAttempt": "2026-12-08T19:51:16Z",
+        "lastAttempt": "2026-12-09T22:52:02Z",
         "screenedBy": {
           "provider": "deepseek",
           "model": "deepseek-v4-flash"
         },
-        "reason": "该笔记本至少提供两个可追溯的可解释步骤：用官方 metric.py 逐尺寸精确验证每个打包（代码可检查），以及按 n=k²+d 家族聚合得分差距、对比记录分数来指导搜索方向；并给出了基于记录-公开前沿差距的家族分析代码。属可复用的验证与优化决策方法，非仅结果宣告。",
+        "reason": "该笔记包含可复用的具体方法：将各成员预测转为秩正态分数、按单模OOF AUC预筛与近重复剔除、基于5折留出评估的嵌套贪心前向选择、逻辑回归堆叠，以及测试侧固定剂量秩空间混合链。Part A的验证选择流程可逐步追溯，Part B也明确标注无OOF验证并公开所有剂量，具备可检验的建模与验证决策。",
         "status": "selected"
+      }
+    },
+    {
+      "kernelID": 150815451,
+      "id": "k-380427700",
+      "competitionID": "squares-in-squares",
+      "originalTitle": "Squares Certified 842 Dec09",
+      "author": "Penguin",
+      "published": "2026-12-09T16:47:04.867Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 195,
+        "teams": 2955,
+        "score": "22.077158866",
+        "checked": "2026-12-09T22:52:02Z"
       },
-      "stale": false
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/penguin069/squares-certified-842-dec09?scriptVersionId=380427700"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/squares-in-squares/leaderboard"
+        }
+      ],
+      "title": "Squares Certified 842 Dec09",
+      "summary": "成绩已核验，原文保留在索引中。",
+      "takeaway": "打开原文查看作者提交的资料。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "ff376e6c33f2e08431653ee3cbf80266ba93b024a7a6abc9cea1082f9bf8d114",
+      "llmReview": {
+        "lastAttempt": "2026-12-09T22:52:02Z",
+        "screenedBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        },
+        "reason": "该来源主要是认证性包装：声明预期分数、许可与哈希绑定，以及引用外部公有数据集，但没有呈现可复用的几何排布、验证或优化方法（如具体算法、候选生成、接触精修步骤）。仅有结果公告与不透明的继承数据，无法让读者追踪具体建模或优化决策。",
+        "status": "skipped"
+      },
+      "summaryEN": "The result is verified. The original source is indexed.",
+      "takeawayEN": "Open the original source for the author's material."
+    },
+    {
+      "kernelID": 150867425,
+      "id": "k-380520748",
+      "competitionID": "playground-series-s6e12",
+      "originalTitle": "Attrition | Reuse a Strong Public Ensemble",
+      "author": "Den Pugovkin",
+      "published": "2026-12-09T21:47:54.960Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 20,
+        "teams": 1274,
+        "score": "0.83898",
+        "checked": "2026-12-09T22:52:02Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/denpugovkin/attrition-reuse-a-strong-public-ensemble?scriptVersionId=380520748"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/playground-series-s6e12/leaderboard"
+        }
+      ],
+      "title": "Attrition | Reuse a Strong Public Ensemble",
+      "summary": "成绩已核验，原文保留在索引中。",
+      "takeaway": "打开原文查看作者提交的资料。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "48acfc8c7970d84482f3e35ed6c72b7e21165bb04e5e40cde9da22c3fdf54637",
+      "llmReview": {
+        "lastAttempt": "2026-12-09T22:52:02Z",
+        "screenedBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        },
+        "reason": "该笔记本主要是复用他人公开集成文件并做1个百分点的预测替换实验，核心预测链为不透明导入，未提供可检视的建模或验证方法，且没有可追溯的OOF对齐评估，仅有结果展示与来源说明。",
+        "status": "skipped"
+      },
+      "summaryEN": "The result is verified. The original source is indexed.",
+      "takeawayEN": "Open the original source for the author's material."
     },
     {
       "kernelID": 10864074,
@@ -4633,9 +4550,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 11197,
+        "teams": 11187,
         "score": "1",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -4737,10 +4654,10 @@
       "published": "2020-08-25T21:51:18.190Z",
       "evidence": {
         "kind": "public",
-        "rank": 7,
-        "teams": 90,
+        "rank": 8,
+        "teams": 95,
         "score": "0.98035",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -4773,9 +4690,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 740,
+        "teams": 746,
         "score": "1",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -4829,7 +4746,7 @@
       "steps": [],
       "fingerprint": "7425b1d48908f9794771b87e3ec865a128c8a1d7d372c7057a5139db256d12a0",
       "awaitingExplanation": true,
-      "stale": false,
+      "stale": true,
       "kernelID": 11722614,
       "originalTitle": "Score 1.00 in Digit-Recognizer "
     },
@@ -4877,10 +4794,10 @@
       "published": "2020-10-31T05:48:20Z",
       "evidence": {
         "kind": "public",
-        "rank": 69,
-        "teams": 4613,
+        "rank": 70,
+        "teams": 4606,
         "score": "0.00044",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -4947,10 +4864,10 @@
       "published": "2021-02-25T22:49:23.013Z",
       "evidence": {
         "kind": "public",
-        "rank": 69,
-        "teams": 4613,
+        "rank": 70,
+        "teams": 4606,
         "score": "0.00044",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -4981,9 +4898,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 11197,
+        "teams": 11187,
         "score": "1",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -5018,9 +4935,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 740,
+        "teams": 746,
         "score": "1",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -5052,10 +4969,10 @@
       "published": "2021-05-10T03:45:17.967Z",
       "evidence": {
         "kind": "public",
-        "rank": 69,
-        "teams": 4613,
+        "rank": 70,
+        "teams": 4606,
         "score": "0.00044",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -5109,7 +5026,7 @@
       "steps": [],
       "fingerprint": "bbea7ff390bfbeb83906fa97d9a3e6e7b21519a70fcdd111138c5f82e80ec79f",
       "awaitingExplanation": true,
-      "stale": false,
+      "stale": true,
       "kernelID": 17658123,
       "originalTitle": "Extensive_EDA_plus_top2%"
     },
@@ -5122,10 +5039,10 @@
       "published": "2021-09-12T18:41:03.377Z",
       "evidence": {
         "kind": "public",
-        "rank": 69,
-        "teams": 4613,
+        "rank": 70,
+        "teams": 4606,
         "score": "0.00044",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -5157,10 +5074,10 @@
       "published": "2021-09-16T12:43:10.550Z",
       "evidence": {
         "kind": "public",
-        "rank": 69,
-        "teams": 4613,
+        "rank": 70,
+        "teams": 4606,
         "score": "0.00044",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -5245,10 +5162,10 @@
       "published": "2021-09-18T08:12:32.910Z",
       "evidence": {
         "kind": "public",
-        "rank": 69,
-        "teams": 4613,
+        "rank": 70,
+        "teams": 4606,
         "score": "0.00044",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -5279,9 +5196,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 11197,
+        "teams": 11187,
         "score": "1",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -5369,9 +5286,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 11087,
+        "teams": 11187,
         "score": "1",
-        "checked": "2026-12-07T21:06:28Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -5392,7 +5309,7 @@
       ],
       "awaitingExplanation": true,
       "fingerprint": "19181a57fb46f0a2ab06b1919dd64fca7a25bc8461329a29fa1e951767449533",
-      "stale": true
+      "stale": false
     },
     {
       "id": "k-78027906",
@@ -5438,10 +5355,10 @@
       "published": "2021-10-26T06:00:00.540Z",
       "evidence": {
         "kind": "public",
-        "rank": 69,
-        "teams": 4613,
+        "rank": 70,
+        "teams": 4606,
         "score": "0.00044",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -5474,9 +5391,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 740,
+        "teams": 746,
         "score": "1",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -5542,9 +5459,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 11197,
+        "teams": 11187,
         "score": "1",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -5600,7 +5517,7 @@
       "steps": [],
       "fingerprint": "5c9a408e09c309b8ad9dcc75220ed789a10a0ae61ca00071326708b3b46e6ad8",
       "awaitingExplanation": true,
-      "stale": false,
+      "stale": true,
       "kernelID": 23922643,
       "originalTitle": "notebook602c8b4de2"
     },
@@ -5635,7 +5552,7 @@
       "steps": [],
       "fingerprint": "161b17174a8c75cb1bad7b5bc2e871bd342cd2e9c38a2005c7e87b78391b7e5a",
       "awaitingExplanation": true,
-      "stale": false,
+      "stale": true,
       "kernelID": 24208582,
       "originalTitle": "※ Titanic - Real 1.0"
     },
@@ -5647,10 +5564,10 @@
       "published": "2022-05-29T07:03:03.487Z",
       "evidence": {
         "kind": "public",
-        "rank": 69,
-        "teams": 4613,
+        "rank": 70,
+        "teams": 4606,
         "score": "0.00044",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -5961,7 +5878,7 @@
         "en": "Align a soundscape with the model’s time-indexed predictions. Listen to one confident call and one background segment. Pseudo-labels come from a model that can mistake noise for a bird. Hold training epochs and validation recordings fixed, toggle pseudo-labels, and track quiet-segment false positives alongside per-species AUC."
       },
       "llmReview": {
-        "lastDeepen": "2026-12-07T01:32:22Z"
+        "lastDeepen": "2026-12-09T22:52:02Z"
       }
     },
     {
@@ -7547,7 +7464,7 @@
         "rank": 3,
         "teams": 10148,
         "score": "5580.3",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -7608,7 +7525,7 @@
           "provider": "deepseek",
           "model": "deepseek-v4-flash"
         },
-        "lastDeepen": "2026-12-07T21:06:28Z"
+        "lastDeepen": "2026-12-09T22:52:02Z"
       },
       "titleEN": "Bronze Medal Solution Analysis: BC Pretraining, PPO Self-play, and Inference-time Post-processing",
       "summaryEN": "This solution targets a two-player farm simulation game, aiming to maximize final money to win. Challenges include sparse reward (only final win/loss), many decisions per step (31), and a shared market making strategies opponent-dependent. Motivation: first learn a base policy via behavior cloning (BC) from top teams' replays, then strengthen with PPO self-play, and add rule-based post-processing at inference to fix wasted moves and exploit market mechanisms.",
@@ -7630,7 +7547,7 @@
         "rank": 2,
         "teams": 6299,
         "score": "0.960",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -7667,7 +7584,7 @@
         "rank": 1,
         "teams": 6299,
         "score": "0.960",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -7940,7 +7857,7 @@
         "rank": 3,
         "teams": 6299,
         "score": "0.959",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -8194,7 +8111,7 @@
         "rank": 1,
         "teams": 10148,
         "score": "5890.3",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -8264,7 +8181,7 @@
         "rank": 2,
         "teams": 10148,
         "score": "5823.4",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -8301,7 +8218,7 @@
         "rank": 1,
         "teams": 3734,
         "score": "0.96318",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -8371,7 +8288,7 @@
         "rank": 3,
         "teams": 3543,
         "score": "87.22",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -8691,7 +8608,7 @@
         "rank": 1,
         "teams": 3543,
         "score": "91.25",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -8919,7 +8836,7 @@
         "rank": 1,
         "teams": 4923,
         "score": "72.56",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -9184,7 +9101,7 @@
         "rank": 2,
         "teams": 3543,
         "score": "90.00",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -9488,7 +9405,7 @@
         "rank": 3,
         "teams": 4923,
         "score": "59.30",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -9963,7 +9880,7 @@
         "rank": 2,
         "teams": 3768,
         "score": "0.95006",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -10125,7 +10042,7 @@
         "rank": 1,
         "teams": 7142,
         "score": "0.34",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -10170,7 +10087,7 @@
         "rank": 2,
         "teams": 4923,
         "score": "71.16",
-        "checked": "2026-12-09T04:24:40Z"
+        "checked": "2026-12-09T22:52:02Z"
       },
       "sources": [
         {
@@ -10729,7 +10646,7 @@
         "en": "Plot the ball carrier and nearest defender before and after reflection. Their distance should stay constant while lateral velocity changes sign. Check these invariants first, then compare cumulative predictions from original, mirrored and blended inputs."
       },
       "llmReview": {
-        "lastDeepen": "2026-12-06T16:40:19Z"
+        "lastDeepen": "2026-12-09T22:52:02Z"
       }
     }
   ],
