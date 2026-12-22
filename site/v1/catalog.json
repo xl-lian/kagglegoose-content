@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T01:55:23Z",
+  "updated": "2026-12-22T15:22:32Z",
   "competitions": [
     {
       "id": "5-day-ai-evaluation-intensive-course-with-google",
@@ -803,7 +803,7 @@
         "rank": 29,
         "teams": 3445,
         "score": "11602.83535",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -854,9 +854,9 @@
       "evidence": {
         "kind": "public",
         "rank": 39,
-        "teams": 4315,
+        "teams": 4327,
         "score": "0.00044",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -887,10 +887,10 @@
       "published": "2023-02-02T14:51:07.413Z",
       "evidence": {
         "kind": "public",
-        "rank": 171,
-        "teams": 2358,
+        "rank": 172,
+        "teams": 2357,
         "score": "0.81669",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -965,7 +965,7 @@
       ],
       "awaitingExplanation": true,
       "fingerprint": "cddda1d0dd9a2ad47440c865113881e84987b74866391104b6783871f9e80f39",
-      "stale": false
+      "stale": true
     },
     {
       "kernelID": 37419191,
@@ -977,9 +977,9 @@
       "evidence": {
         "kind": "public",
         "rank": 39,
-        "teams": 4315,
+        "teams": 4327,
         "score": "0.00044",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1014,7 +1014,7 @@
         "rank": 31,
         "teams": 3445,
         "score": "11671.53164",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1063,10 +1063,10 @@
       "published": "2023-07-21T08:08:13.443Z",
       "evidence": {
         "kind": "public",
-        "rank": 172,
-        "teams": 2358,
+        "rank": 173,
+        "teams": 2357,
         "score": "0.81622",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1124,10 +1124,10 @@
       "published": "2023-07-21T08:13:50.863Z",
       "evidence": {
         "kind": "public",
-        "rank": 171,
-        "teams": 2358,
+        "rank": 172,
+        "teams": 2357,
         "score": "0.81669",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1185,10 +1185,10 @@
       "published": "2023-07-21T08:21:17.393Z",
       "evidence": {
         "kind": "public",
-        "rank": 171,
-        "teams": 2358,
+        "rank": 172,
+        "teams": 2357,
         "score": "0.81646",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1269,7 +1269,7 @@
       "steps": [],
       "fingerprint": "5c97b87046d7eb8504010e3f31cfbecb5e042299c63eecc3b58ef62cb883f985",
       "awaitingExplanation": true,
-      "stale": false,
+      "stale": true,
       "kernelID": 4552907,
       "originalTitle": "MNIST: CNN + External data = Perfect score"
     },
@@ -1281,10 +1281,10 @@
       "published": "2024-03-26T14:46:44.880Z",
       "evidence": {
         "kind": "public",
-        "rank": 171,
-        "teams": 2358,
+        "rank": 172,
+        "teams": 2357,
         "score": "0.81669",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1350,10 +1350,10 @@
       "published": "2024-06-12T06:46:18.243Z",
       "evidence": {
         "kind": "public",
-        "rank": 160,
-        "teams": 2358,
+        "rank": 161,
+        "teams": 2357,
         "score": "0.81903",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1438,9 +1438,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 1551,
+        "teams": 1545,
         "score": "1",
-        "checked": "2026-12-20T13:53:07Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1461,7 +1461,7 @@
       "steps": [],
       "fingerprint": "24b5dd826ecc60503c68a93bb023837a8284f6d765ba3de604577ff48105c261",
       "awaitingExplanation": true,
-      "stale": true,
+      "stale": false,
       "kernelID": 7204871,
       "originalTitle": "Data Recognizer - 100% score ..."
     },
@@ -1475,9 +1475,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 811,
+        "teams": 814,
         "score": "1",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1510,9 +1510,9 @@
       "evidence": {
         "kind": "public",
         "rank": 8,
-        "teams": 116,
+        "teams": 119,
         "score": "0.98222",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1544,10 +1544,10 @@
       "published": "2025-12-13T23:41:58.407Z",
       "evidence": {
         "kind": "public",
-        "rank": 41,
-        "teams": 3457,
+        "rank": 40,
+        "teams": 3445,
         "score": "11911.65105",
-        "checked": "2026-12-21T17:21:00Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1602,7 +1602,7 @@
       "fingerprint": "eaf3ab43eb3d879f044a70f6ef1faeeadb08b5d760222b79ed6a5b1cd58240dd",
       "summaryEN": "The source contains calls to KFold, OneHotEncoder, CatBoostRegressor. Follow the cited cells to trace the pipeline. The leaderboard score belongs to the complete submission.",
       "takeawayEN": "Trace inputs, outputs and data splits in the cited cells, then change one item on the same validation set.",
-      "stale": true
+      "stale": false
     },
     {
       "kernelID": 104405477,
@@ -1613,10 +1613,10 @@
       "published": "2025-12-14T00:52:54.230Z",
       "evidence": {
         "kind": "public",
-        "rank": 27,
-        "teams": 3457,
+        "rank": 26,
+        "teams": 3445,
         "score": "11572.97803",
-        "checked": "2026-12-21T17:21:00Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1663,7 +1663,7 @@
       "fingerprint": "c2115c6476978d6a2e11d09e82aaffeae4b20df53effb0c9e562ebf3a3bd1efa",
       "summaryEN": "The source contains calls to KFold, OneHotEncoder, CatBoostRegressor. Follow the cited cells to trace the pipeline. The leaderboard score belongs to the complete submission.",
       "takeawayEN": "Trace inputs, outputs and data splits in the cited cells, then change one item on the same validation set.",
-      "stale": true
+      "stale": false
     },
     {
       "kernelID": 106841507,
@@ -1674,10 +1674,10 @@
       "published": "2026-01-13T02:48:43.897Z",
       "evidence": {
         "kind": "public",
-        "rank": 73,
-        "teams": 3457,
+        "rank": 72,
+        "teams": 3445,
         "score": "12329.79076",
-        "checked": "2026-12-21T17:21:00Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1698,7 +1698,7 @@
       ],
       "awaitingExplanation": true,
       "fingerprint": "db7fe02e64d2076fe48620f424c46890dfdda7ffc346e97e8acc74f415d98c74",
-      "stale": true
+      "stale": false
     },
     {
       "id": "k-29911658",
@@ -1709,9 +1709,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 811,
+        "teams": 814,
         "score": "1",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1770,10 +1770,10 @@
       "published": "2026-02-28T17:33:51.607Z",
       "evidence": {
         "kind": "public",
-        "rank": 38,
-        "teams": 3457,
+        "rank": 37,
+        "teams": 3445,
         "score": "11849.04818",
-        "checked": "2026-12-21T17:21:00Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1820,7 +1820,7 @@
       "fingerprint": "4a90fcea7afd75d7a7f86bc198820155dc64f766e1f0bef9eb738b5f87f89036",
       "summaryEN": "The source contains calls to KFold, TfidfVectorizer, LGBMRegressor. Follow the cited cells to trace the pipeline. The leaderboard score belongs to the complete submission.",
       "takeawayEN": "Trace inputs, outputs and data splits in the cited cells, then change one item on the same validation set.",
-      "stale": true
+      "stale": false
     },
     {
       "kernelID": 8541936,
@@ -1832,9 +1832,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 811,
+        "teams": 814,
         "score": "1",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1869,7 +1869,7 @@
         "rank": 1,
         "teams": 3445,
         "score": "0",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1900,10 +1900,10 @@
       "published": "2026-11-04T15:25:38.653Z",
       "evidence": {
         "kind": "public",
-        "rank": 48,
-        "teams": 500,
+        "rank": 51,
+        "teams": 512,
         "score": "0.82756",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1957,7 +1957,7 @@
         "rank": 12,
         "teams": 125,
         "score": "0.94995",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -1988,10 +1988,10 @@
       "published": "2026-11-05T16:58:12.900Z",
       "evidence": {
         "kind": "public",
-        "rank": 46,
-        "teams": 500,
+        "rank": 49,
+        "teams": 512,
         "score": "0.82728",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -2034,40 +2034,6 @@
       "takeawayEN": "Trace inputs, outputs and data splits in the cited cells, then change one item on the same validation set."
     },
     {
-      "kernelID": 142961357,
-      "id": "k-366106031",
-      "competitionID": "connectx",
-      "originalTitle": "2swap's Connect4 Starter Notebook",
-      "author": "Ertuğrul Özer",
-      "published": "2026-11-05T23:45:47.037Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 22,
-        "teams": 357,
-        "score": "1164.8",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/ozertuu/2swap-s-connect4-starter-notebook?scriptVersionId=366106031"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/connectx/leaderboard"
-        }
-      ],
-      "title": "2swap's Connect4 Starter Notebook",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "4216138e16e3ab36a705aaf4aec15397d92af322df809426e2f26614ecb3d504"
-    },
-    {
       "id": "k-368205932",
       "competitionID": "llm-classification-finetuning",
       "originalTitle": "llmclf ander r7",
@@ -2075,10 +2041,10 @@
       "published": "2026-11-10T21:45:58.797Z",
       "evidence": {
         "kind": "public",
-        "rank": 40,
-        "teams": 500,
+        "rank": 42,
+        "teams": 512,
         "score": "0.82685",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -2132,7 +2098,7 @@
         "rank": 118,
         "teams": 3445,
         "score": "12675.54135",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -2190,10 +2156,10 @@
       "published": "2026-11-27T21:07:44.097Z",
       "evidence": {
         "kind": "public",
-        "rank": 193,
+        "rank": 192,
         "teams": 3445,
         "score": "13312.15384",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -2225,10 +2191,10 @@
       "published": "2026-11-29T05:36:05.693Z",
       "evidence": {
         "kind": "public",
-        "rank": 204,
+        "rank": 203,
         "teams": 3445,
         "score": "13387.46973",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -2357,10 +2323,10 @@
       "published": "2026-12-01T20:25:14.497Z",
       "evidence": {
         "kind": "public",
-        "rank": 861,
-        "teams": 10362,
+        "rank": 866,
+        "teams": 10364,
         "score": "0.80143",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -2392,10 +2358,10 @@
       "published": "2026-12-05T08:33:04.597Z",
       "evidence": {
         "kind": "public",
-        "rank": 178,
-        "teams": 3289,
+        "rank": 184,
+        "teams": 3351,
         "score": "0.41",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -2428,9 +2394,9 @@
       "evidence": {
         "kind": "public",
         "rank": 39,
-        "teams": 4315,
+        "teams": 4327,
         "score": "0.00044",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -2489,149 +2455,6 @@
       "stale": true
     },
     {
-      "kernelID": 152102625,
-      "id": "k-382748564",
-      "competitionID": "playground-series-s6e12",
-      "originalTitle": "S6E12 Rank Weight Sensitivity",
-      "author": "Omralinov Tamerlan",
-      "published": "2026-12-14T12:47:00.647Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 245,
-        "teams": 2486,
-        "score": "0.83906",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/omralinovtllama/s6e12-rank-weight-sensitivity?scriptVersionId=382748564"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/playground-series-s6e12/leaderboard"
-        }
-      ],
-      "title": "S6E12 Rank Weight Sensitivity",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "54a0e731f9b2e4518f072ab306561f852ddd640820cd40c9c38a799364662b48",
-      "stale": false
-    },
-    {
-      "kernelID": 152401365,
-      "id": "k-383336428",
-      "competitionID": "playground-series-s6e12",
-      "originalTitle": "S6E12 | Two Steps in Rank",
-      "author": "Omralinov Tamerlan",
-      "published": "2026-12-15T16:45:56.583Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 245,
-        "teams": 2486,
-        "score": "0.83906",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/omralinovtllama/s6e12-two-steps-in-rank?scriptVersionId=383336428"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/playground-series-s6e12/leaderboard"
-        }
-      ],
-      "title": "两步排序修正：先正交化早期改动，再外推 GLM 修正",
-      "summary": "这篇笔记针对员工流失预测（S6E12），把公开集成 V65 相对旧版本的两段连续修改拆开：早期 Part 4 V21→V64 混合调整，以及 V64→V65 的 GLM 修正。作者先对三个版本的概率做正态秩变换，回归去除早期改动在 GLM 方向上的投影，再用各自 99 分位截断后按 0.24 与 0.82 的推测权重相加。最终把新排序重新映射回 anchor 的原始概率分布，并校验导出结果。作者只用公开榜分数作为参考，没有给出与 OOF 预测匹配的新私有 AUC，权重被明确标为“推测”。",
-      "takeaway": "如果两个连续版本的改动方向高度相关，先把较早的改动对较晚改动做投影并去掉，剩余部分乘以较小的权重，可以避免重复计入同一信号；再用 99 分位截断抑制极端排序的影响。由于没有 OOF 验证，最终权重仍属于需要额外实验确认的假设。",
-      "steps": [
-        {
-          "title": "校验并对齐三个版本的预测",
-          "titleEN": "Verify and Align the Three Candidate Predictions",
-          "body": "从输入目录递归定位 submission.csv 与 baseline_v64.csv，用 SHA-256 摘要匹配 expected 中的 anchor、previous、origin 三个版本，防止输入被静默替换。读取后断言长度为 299867、id 唯一、attrition 值有限且落在 [0,1] 内，再按 sample_submission.csv 的 id 顺序重排。随后用 ndtri((rankdata(x) - 0.5) / n) 把每个版本的概率转成正态秩分数 z。",
-          "bodyEN": "The notebook recursively locates submission.csv and baseline_v64.csv under the input directory and matches SHA-256 digests against the expected anchor, previous, and origin versions to prevent silent input changes. It then asserts 299,867 rows, unique ids, and finite attrition values within [0,1], reorders rows to the sample_submission.csv id order, and converts each probability vector into normal rank scores z via ndtri((rankdata(x) - 0.5) / n).",
-          "reference": "Cell 2",
-          "why": "正态秩变换消除了各版本输出尺度和分布形态的差异，使 AIC 比较可以在统一的排序空间中进行；哈希校验和行对齐保证后续线性组合基于同一批员工。",
-          "whyEN": "Rank-normalization removes scale and distribution-shape differences across versions so comparisons happen in a common ordering space; hash checks and row alignment ensure the linear combination is computed over the same employees.",
-          "limit": "这一步只验证输入一致性与数值合法性，不产生任何模型改进证据；若某个上游提交的的映射文件或列名变化，哈希不匹配会直接中止。",
-          "limitEN": "This step validates input identity and numeric validity only and provides no evidence of model gain; if an upstream submission's file or column mapping changes, the hash mismatch will halt execution.",
-          "source": 0
-        },
-        {
-          "title": "把早期改动对 GLM 方向做正交化并截断",
-          "titleEN": "Orthogonalize the Earlier Change Against the GLM Direction and Cap It",
-          "body": "用 recent = anchor - z['previous']、early = z['previous'] - z['origin'] 定义两段改动；计算 projection = (early @ recent) / (recent @ recent)，残差 residual = early - projection * recent。对 residual 和 recent 各自按绝对值 99 分位做 clip。最后 parts 设为 0.24 * cap(residual) 与 0.82 * cap(recent)，step 为两部分之和。",
-          "bodyEN": "The two moves are defined as recent = anchor - z['previous'] and early = z['previous'] - z['origin']; the projection is (early @ recent) / (recent @ recent), and residual = early - projection * recent. Both residual and recent are clipped at the 99th percentile of their absolute values. The parts are then 0.24 * cap(residual) and 0.82 * cap(recent), and step is their sum.",
-          "reference": "Cell 4",
-          "why": "两个版本的改动若同向，就直接叠加会重复计算同一信号；作者去掉早期改动在 GLM 方向上的投影，使 GLM 权重可以单独解释，并用截断限制极端排序点的影响。",
-          "whyEN": "If the two moves point in the same direction, direct addition double-counts the same signal; the author removes the component of the early move along the GLM direction so the GLM weight stays interpretable, and caps both components to limit extreme ranks.",
-          "limit": "0.24 与 0.82 被作者明确称为推测值，原文未用 OOF 或线上结果验证，91 与 82 权重也没有做网格搜索；99 分位截断同样未做消融。",
-          "limitEN": "Weights 0.24 and 0.82 are explicitly labeled speculative; no OOF or leaderboard validation is reported, and the 99th-percentile cap is not ablated.",
-          "source": 0
-        },
-        {
-          "title": "诊断排序移动幅度的分布",
-          "titleEN": "Diagnose Where the Ranking Moves",
-          "body": "把 trial = a + step 转回秩，并与 anchor 的原秩 r 相减得到 delta。左图分别计算 0.24 分量、0.82 分量与组合后的平均绝对秩位移；右图按原风险十分位（bins = 10*(r-1)/n）汇总平均绝对位移，并标出移动最大的十分位。所有数值均为绝对位移，只表示幅度。",
-          "bodyEN": "trial = a + step is converted back to ranks and subtracted from the anchor's original rank r to obtain delta. The left panel reports mean absolute rank displacement for each component and for the combination; the right panel aggregates mean absolute displacement by reference risk decile (bins = 10*(r-1)/n) and highlights the decile with the largest movement. All values are magnitudes only.",
-          "reference": "Cell 6",
-          "why": "作者想先确认修改主要集中在哪些风险区间、幅度是否可控，再决定是否采用该推外。",
-          "whyEN": "The author first wants to see which risk bands absorb most of the change and whether the magnitude is controlled before adopting the extrapolation.",
-          "limit": "绝对位移无法判断移动方向是对是错，因此图只能说明改动分布，不能证明 AUC 提升；该面板不含任何验证指标。",
-          "limitEN": "Absolute displacement cannot tell whether a move improves correctness, so the plot describes only the distribution of edits and not AUC gain; the panel contains no validation metric.",
-          "source": 0
-        },
-        {
-          "title": "导出并审计最终排序映射",
-          "titleEN": "Export and Audit the Final Ranking Remap",
-          "body": "用 out[np.argsort(trial, kind='stable')] = np.sort(scores['anchor']) 把新排序映射回 anchor 的原始概率值，保持边际分布不变。写出 submission.csv 后用 round_trip 精度重新读入，断言 id 顺序、列名与值完全一致，并断言排序后的 out 与排序后的 anchor 相同；最后打印平均位移、P99 位移和文件 SHA-256。",
-          "bodyEN": "The new ordering is mapped back onto the anchor's original probability values via out[np.argsort(trial, kind='stable')] = np.sort(scores['anchor']), keeping the marginal distribution fixed. After writing submission.csv, the file is reread with round-trip precision, asserting identical id order, columns, and values, and that sorted out equals sorted anchor; mean displacement, P99 displacement, and the file SHA-256 are printed.",
-          "reference": "Cell 8",
-          "why": "只改变排序而不改变取值分布，使提交与参考提交处于同一概率尺度，便于后续复现与比较；读回检查避免排序映射或 CSV 精度问题污染结果。",
-          "whyEN": "Changing only the ordering while preserving the value distribution keeps the submission on the same probability scale as the reference, simplifying reproduction and comparison; the reread checks avoid rank-mapping or CSV-precision errors.",
-          "limit": "映射后的排序变化只经过一致性校验，没有用留出集或私有榜验证是否真的更优；稳定性依赖 trial 中无并列，代码通过 kind='stable' 处理，但未报告并列比例。",
-          "limitEN": "The remapped ordering is only consistency-checked, not validated on a holdout or private leaderboard; stability relies on no ties in trial, handled with kind='stable', but no tie rate is reported.",
-          "source": 0
-        }
-      ],
-      "tags": [
-        "Rank Normalization",
-        "Orthogonalization",
-        "GLM Correction",
-        "Ensemble Blending",
-        "Submission Audit"
-      ],
-      "fingerprint": "27ef9d620ef29d83487e84ea7be95c160b193002a0c117b21ecaef8130e372b6",
-      "llmReview": {
-        "lastAttempt": "2026-12-16T03:17:40Z",
-        "screenedBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        },
-        "reason": "该notebook给出了可复核的两步排序修正流程：先对锚点与两个提交做秩-正态变换，将早期改动投影到近期改动上以分离成分，再按分位截尾加权、按风险十分位审计排序位移，并重排锚点概率后对导出做ID/数值一致性校验。",
-        "status": "published",
-        "writtenBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        }
-      },
-      "titleEN": "Two-Step Rank Revision: Orthogonalize the Earlier Move, Then Extend the GLM Correction",
-      "summaryEN": "For Predicting Employee Attrition (S6E12), the author decomposes two consecutive revisions of a public ensemble: an early mixed adjustment (Part 4 V21 to V64) and the later GLM correction (V64 to V65). Probabilities of the three inputs are rank-normalized, the early change is regressed to remove its projection onto the GLM direction, and both components are capped at the 99th percentile before being combined with weights 0.24 and 0.82. The resulting ordering is remapped onto the anchor's marginal distribution and the export is audited. Only public-leaderboard scores are cited as reference, and the weights are explicitly labeled speculative, with no matched OOF evaluation reported.",
-      "takeawayEN": "When two consecutive version changes overlap in direction, projecting the earlier change onto the later one and removing it, then assigning a small weight to the residual, avoids double-counting the same signal; a 99th-percentile cap limits extreme-rank influence. Because no OOF check is provided, the final weights remain a hypothesis to be validated experimentally.",
-      "exercise": {
-        "zh": "在本地复现时，把 0.24 与 0.82 当作待检验参数：先用你手头的 OOF 预测构造 anchor、previous、origin 三个版本的正态秩分数，然后对 GLM 权重做小范围网格（例如 0.6–1.0 步长 0.05），固定早期权重为 0.24，比较 OOF AUC 以检验作者关于“进一步外推 GLM 修正”的推测。",
-        "en": "To test the claim locally, treat 0.24 and 0.82 as parameters to validate: build normal rank scores for anchor, previous, and origin from your own OOF predictions, then sweep the GLM weight over a small grid (e.g. 0.6–1.0 in 0.05 steps) with the earlier weight fixed at 0.24, and compare OOF AUC to check the author's speculative claim that the GLM correction can be extrapolated further."
-      },
-      "findings": [],
-      "stale": false
-    },
-    {
       "kernelID": 152580366,
       "id": "k-383712701",
       "competitionID": "house-prices-advanced-regression-techniques",
@@ -2640,10 +2463,10 @@
       "published": "2026-12-16T12:48:45.300Z",
       "evidence": {
         "kind": "public",
-        "rank": 312,
-        "teams": 4315,
+        "rank": 310,
+        "teams": 4327,
         "score": "0.11692",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -2801,10 +2624,10 @@
       "published": "2026-12-16T15:33:46.210Z",
       "evidence": {
         "kind": "public",
-        "rank": 305,
-        "teams": 3289,
+        "rank": 316,
+        "teams": 3351,
         "score": "0.4",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -2845,10 +2668,10 @@
       "published": "2026-12-17T04:56:42.587Z",
       "evidence": {
         "kind": "public",
-        "rank": 219,
-        "teams": 2486,
+        "rank": 238,
+        "teams": 2549,
         "score": "0.83907",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -2880,10 +2703,10 @@
       "published": "2026-12-17T04:59:16.800Z",
       "evidence": {
         "kind": "public",
-        "rank": 200,
-        "teams": 2486,
+        "rank": 220,
+        "teams": 2549,
         "score": "0.83911",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -2915,10 +2738,10 @@
       "published": "2026-12-17T16:28:16.477Z",
       "evidence": {
         "kind": "public",
-        "rank": 200,
-        "teams": 2486,
+        "rank": 220,
+        "teams": 2549,
         "score": "0.83911",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -2950,10 +2773,10 @@
       "published": "2026-12-17T21:53:37.033Z",
       "evidence": {
         "kind": "public",
-        "rank": 14,
-        "teams": 2715,
+        "rank": 122,
+        "teams": 2967,
         "score": "0.71",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -3062,41 +2885,6 @@
       "stale": false
     },
     {
-      "kernelID": 152959460,
-      "id": "k-384386284",
-      "competitionID": "name-that-llm",
-      "originalTitle": "[LB 0.754] NTL | Qwen3.8-27B NF4 Weight 2.20",
-      "author": "Kydyrbek Kozykorpesh",
-      "published": "2026-12-18T02:23:37.223Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 915,
-        "teams": 10846,
-        "score": "0.754",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/kozykappa/lb-0-754-ntl-qwen3-8-27b-nf4-weight-2-20?scriptVersionId=384386284"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
-        }
-      ],
-      "title": "[LB 0.754] NTL | Qwen3.8-27B NF4 Weight 2.20",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "390005f78165fa0fecbac059e3111ad4a5fea8924677bfa13e8b7865dd0e68fe",
-      "stale": false
-    },
-    {
       "kernelID": 152986436,
       "id": "k-384433397",
       "competitionID": "digit-recognizer",
@@ -3140,10 +2928,10 @@
       "published": "2026-12-18T07:03:27.070Z",
       "evidence": {
         "kind": "public",
-        "rank": 178,
-        "teams": 2486,
+        "rank": 202,
+        "teams": 2549,
         "score": "0.83914",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -3175,10 +2963,10 @@
       "published": "2026-12-18T14:58:22.290Z",
       "evidence": {
         "kind": "public",
-        "rank": 14,
-        "teams": 2715,
+        "rank": 122,
+        "teams": 2967,
         "score": "0.71",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -3210,10 +2998,10 @@
       "published": "2026-12-18T15:03:57.503Z",
       "evidence": {
         "kind": "public",
-        "rank": 14,
-        "teams": 2715,
+        "rank": 122,
+        "teams": 2967,
         "score": "0.71",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -3245,10 +3033,10 @@
       "published": "2026-12-18T15:47:57.653Z",
       "evidence": {
         "kind": "public",
-        "rank": 14,
-        "teams": 2715,
+        "rank": 122,
+        "teams": 2967,
         "score": "0.71",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -3415,10 +3203,10 @@
       "published": "2026-12-18T15:51:39.027Z",
       "evidence": {
         "kind": "public",
-        "rank": 166,
-        "teams": 2486,
+        "rank": 190,
+        "teams": 2549,
         "score": "0.83918",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -3451,216 +3239,6 @@
       "stale": false
     },
     {
-      "kernelID": 153108778,
-      "id": "k-384653576",
-      "competitionID": "name-that-llm",
-      "originalTitle": "NTL 0754 kozykappa repro",
-      "author": "nailong",
-      "published": "2026-12-18T16:07:30.727Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 915,
-        "teams": 10846,
-        "score": "0.754",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/vkmxoa/ntl-0754-kozykappa-repro?scriptVersionId=384653576"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
-        }
-      ],
-      "title": "NTL 0754 kozykappa repro",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "390005f78165fa0fecbac059e3111ad4a5fea8924677bfa13e8b7865dd0e68fe",
-      "stale": false
-    },
-    {
-      "kernelID": 153119559,
-      "id": "k-384674108",
-      "competitionID": "name-that-llm",
-      "originalTitle": "ntl 754 kozy 27b w220 fork",
-      "author": "csvyyds",
-      "published": "2026-12-18T17:09:04.130Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 915,
-        "teams": 10846,
-        "score": "0.754",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/csvyyds/ntl-754-kozy-27b-w220-fork?scriptVersionId=384674108"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
-        }
-      ],
-      "title": "ntl 754 kozy 27b w220 fork",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "390005f78165fa0fecbac059e3111ad4a5fea8924677bfa13e8b7865dd0e68fe",
-      "stale": false
-    },
-    {
-      "kernelID": 153133516,
-      "id": "k-384699839",
-      "competitionID": "name-that-llm",
-      "originalTitle": "ntl 0754 kozy",
-      "author": "PavelLiashkov",
-      "published": "2026-12-18T18:33:05.560Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 915,
-        "teams": 10846,
-        "score": "0.754",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/bigbag1983/ntl-0754-kozy?scriptVersionId=384699839"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
-        }
-      ],
-      "title": "ntl 0754 kozy",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "390005f78165fa0fecbac059e3111ad4a5fea8924677bfa13e8b7865dd0e68fe",
-      "stale": false
-    },
-    {
-      "kernelID": 153133541,
-      "id": "k-384699896",
-      "competitionID": "name-that-llm",
-      "originalTitle": "ntl 0754 w48",
-      "author": "PavelLiashkov",
-      "published": "2026-12-18T18:33:14.580Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 915,
-        "teams": 10846,
-        "score": "0.754",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/bigbag1983/ntl-0754-w48?scriptVersionId=384699896"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
-        }
-      ],
-      "title": "ntl 0754 w48",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "aa4f1d65172ebd6f96874e3a55f69a6c66b5f602b7d4af44b36187c920a063f3",
-      "stale": false
-    },
-    {
-      "kernelID": 153180168,
-      "id": "k-384780498",
-      "competitionID": "name-that-llm",
-      "originalTitle": "NTL v51 w22",
-      "author": "Zehao Zhao",
-      "published": "2026-12-19T00:01:29.220Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 915,
-        "teams": 10846,
-        "score": "0.754",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/zehaozhao/ntl-v51-w22?scriptVersionId=384780498"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
-        }
-      ],
-      "title": "NTL v51 w22",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "fea8bc2ef4755206fa73abcaf24ef537084224ea3dafa344c59d06eff5de9318",
-      "stale": false
-    },
-    {
-      "kernelID": 153234783,
-      "id": "k-384871207",
-      "competitionID": "name-that-llm",
-      "originalTitle": "NTL 755 vk typography soft fork",
-      "author": "csvyyds",
-      "published": "2026-12-19T05:29:53.440Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 915,
-        "teams": 10846,
-        "score": "0.754",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/csvyyds/ntl-755-vk-typography-soft-fork?scriptVersionId=384871207"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
-        }
-      ],
-      "title": "NTL 755 vk typography soft fork",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "c030989dca190aebdb493b9964f87d56011fbd015e4c1720988e3266f530c117",
-      "stale": false
-    },
-    {
       "kernelID": 153235045,
       "id": "k-384871332",
       "competitionID": "home-data-for-ml-course",
@@ -3670,9 +3248,9 @@
       "evidence": {
         "kind": "public",
         "rank": 169,
-        "teams": 3457,
+        "teams": 3445,
         "score": "13084.55296",
-        "checked": "2026-12-21T17:21:00Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -3693,190 +3271,6 @@
       ],
       "awaitingExplanation": true,
       "fingerprint": "dd6595ed09d5e50c2a00e414c5257603c86709b46efb2a525a40b6c004311a28",
-      "stale": true
-    },
-    {
-      "kernelID": 153248760,
-      "id": "k-384913739",
-      "competitionID": "name-that-llm",
-      "originalTitle": "Name That LLM - V21 Calibrated 27B Reader",
-      "author": "kishor datta gupta",
-      "published": "2026-12-19T07:37:23.670Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 915,
-        "teams": 10846,
-        "score": "0.754",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/kishor1123/name-that-llm-v21-calibrated-27b-reader?scriptVersionId=384913739"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
-        }
-      ],
-      "title": "Name That LLM - V21 Calibrated 27B Reader",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "f7b49d2954e1ae92ab5c4bc56ac98999395351a1a0f82fcdbcf76d820b23d211",
-      "stale": false
-    },
-    {
-      "kernelID": 153294829,
-      "id": "k-384977698",
-      "competitionID": "name-that-llm",
-      "originalTitle": "ntl-0754-dualsvc",
-      "author": "Pedro Westerhout",
-      "published": "2026-12-19T10:32:02.177Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 915,
-        "teams": 10846,
-        "score": "0.754",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/pedrowesterhout/ntl-0754-dualsvc?scriptVersionId=384977698"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
-        }
-      ],
-      "title": "ntl-0754-dualsvc",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "67e6165ff457c576854579e1340bd471760311ae9d880814f2ce828129b7935e",
-      "stale": false
-    },
-    {
-      "kernelID": 153311350,
-      "id": "k-385007647",
-      "competitionID": "name-that-llm",
-      "originalTitle": "NTL 0754 svc14 v1",
-      "author": "yincong Hao",
-      "published": "2026-12-19T11:49:04.640Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 915,
-        "teams": 10846,
-        "score": "0.754",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/hhhhhhyc/ntl-0754-svc14-v1?scriptVersionId=385007647"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
-        }
-      ],
-      "title": "NTL 0754 svc14 v1",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "a08ad0fede2e755f200fcc2814a328a2117a3566bacad47898ae2ed5901dd7d1",
-      "stale": false
-    },
-    {
-      "kernelID": 153312055,
-      "id": "k-385008915",
-      "competitionID": "name-that-llm",
-      "originalTitle": "ntl vk755t q4",
-      "author": "Soren",
-      "published": "2026-12-19T11:52:27.403Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 915,
-        "teams": 10846,
-        "score": "0.754",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/huanansu/ntl-vk755t-q4?scriptVersionId=385008915"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
-        }
-      ],
-      "title": "ntl vk755t q4",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "c030989dca190aebdb493b9964f87d56011fbd015e4c1720988e3266f530c117",
-      "stale": false
-    },
-    {
-      "kernelID": 153316660,
-      "id": "k-385017273",
-      "competitionID": "name-that-llm",
-      "originalTitle": "NTL 0754 glm60 v1",
-      "author": "yincong Hao",
-      "published": "2026-12-19T12:13:52.253Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 915,
-        "teams": 10846,
-        "score": "0.754",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/hhhhhhyc/ntl-0754-glm60-v1?scriptVersionId=385017273"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
-        }
-      ],
-      "title": "NTL 0754 glm60 v1",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "825e2659fd77674ea902186109604d5c2d4ec430dc5d14b7d3128bd65c29aa28",
-      "llmReview": {
-        "lastAttempt": "2026-12-19T22:37:40Z",
-        "screenedBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        },
-        "reason": "笔记本包含可检验的具体方法：带上限的聚类提示分组、四视图（字符/词/形状/功能词）TF-IDF 读出头、带分组交叉验证的校准、LoRA 权重契约校验以及基于配对 GLM/Flash 似然的 ATLAS 对决评分，读者能追溯建模与推理决策。",
-        "status": "selected"
-      },
       "stale": false
     },
     {
@@ -3888,10 +3282,10 @@
       "published": "2026-12-19T12:48:41.283Z",
       "evidence": {
         "kind": "public",
-        "rank": 14,
-        "teams": 2715,
+        "rank": 122,
+        "teams": 2967,
         "score": "0.71",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -3932,10 +3326,10 @@
       "published": "2026-12-20T02:40:14.340Z",
       "evidence": {
         "kind": "public",
-        "rank": 14,
-        "teams": 2715,
+        "rank": 122,
+        "teams": 2967,
         "score": "0.71",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -3967,10 +3361,10 @@
       "published": "2026-12-20T07:00:36.423Z",
       "evidence": {
         "kind": "public",
-        "rank": 125,
-        "teams": 2486,
+        "rank": 154,
+        "teams": 2549,
         "score": "0.83926",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4002,10 +3396,10 @@
       "published": "2026-12-20T07:54:18.513Z",
       "evidence": {
         "kind": "public",
-        "rank": 14,
-        "teams": 2715,
+        "rank": 122,
+        "teams": 2967,
         "score": "0.71",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4037,10 +3431,10 @@
       "published": "2026-12-20T17:15:04.767Z",
       "evidence": {
         "kind": "public",
-        "rank": 90,
-        "teams": 2486,
+        "rank": 119,
+        "teams": 2549,
         "score": "0.83936",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4081,10 +3475,10 @@
       "published": "2026-12-20T21:10:15.560Z",
       "evidence": {
         "kind": "public",
-        "rank": 536,
-        "teams": 10846,
+        "rank": 868,
+        "teams": 10978,
         "score": "0.756",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4116,10 +3510,10 @@
       "published": "2026-12-20T21:10:23.550Z",
       "evidence": {
         "kind": "public",
-        "rank": 214,
-        "teams": 10846,
+        "rank": 477,
+        "teams": 10978,
         "score": "0.757",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4151,10 +3545,10 @@
       "published": "2026-12-21T00:41:55.087Z",
       "evidence": {
         "kind": "public",
-        "rank": 536,
-        "teams": 10846,
+        "rank": 868,
+        "teams": 10978,
         "score": "0.756",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4186,10 +3580,10 @@
       "published": "2026-12-21T04:02:34.777Z",
       "evidence": {
         "kind": "public",
-        "rank": 536,
-        "teams": 10846,
+        "rank": 868,
+        "teams": 10978,
         "score": "0.756",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4221,10 +3615,10 @@
       "published": "2026-12-21T04:33:36.940Z",
       "evidence": {
         "kind": "public",
-        "rank": 536,
-        "teams": 10846,
+        "rank": 868,
+        "teams": 10978,
         "score": "0.756",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4256,10 +3650,10 @@
       "published": "2026-12-21T04:35:44.197Z",
       "evidence": {
         "kind": "public",
-        "rank": 214,
-        "teams": 10846,
+        "rank": 477,
+        "teams": 10978,
         "score": "0.757",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4291,10 +3685,10 @@
       "published": "2026-12-21T06:29:04.107Z",
       "evidence": {
         "kind": "public",
-        "rank": 214,
-        "teams": 10846,
+        "rank": 477,
+        "teams": 10978,
         "score": "0.757",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4326,10 +3720,10 @@
       "published": "2026-12-21T06:29:13.493Z",
       "evidence": {
         "kind": "public",
-        "rank": 214,
-        "teams": 10846,
+        "rank": 477,
+        "teams": 10978,
         "score": "0.757",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4361,10 +3755,10 @@
       "published": "2026-12-21T06:31:33.807Z",
       "evidence": {
         "kind": "public",
-        "rank": 214,
-        "teams": 10846,
+        "rank": 477,
+        "teams": 10978,
         "score": "0.757",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4396,10 +3790,10 @@
       "published": "2026-12-21T07:44:42.747Z",
       "evidence": {
         "kind": "public",
-        "rank": 536,
-        "teams": 10846,
+        "rank": 868,
+        "teams": 10978,
         "score": "0.756",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4431,10 +3825,10 @@
       "published": "2026-12-21T07:47:55.927Z",
       "evidence": {
         "kind": "public",
-        "rank": 14,
-        "teams": 2715,
+        "rank": 122,
+        "teams": 2967,
         "score": "0.71",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4466,10 +3860,10 @@
       "published": "2026-12-21T07:51:52.137Z",
       "evidence": {
         "kind": "public",
-        "rank": 536,
-        "teams": 10846,
+        "rank": 868,
+        "teams": 10978,
         "score": "0.756",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4501,10 +3895,10 @@
       "published": "2026-12-21T08:14:05.277Z",
       "evidence": {
         "kind": "public",
-        "rank": 214,
-        "teams": 10846,
+        "rank": 477,
+        "teams": 10978,
         "score": "0.757",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4536,10 +3930,10 @@
       "published": "2026-12-21T10:56:08.593Z",
       "evidence": {
         "kind": "public",
-        "rank": 214,
-        "teams": 10846,
+        "rank": 477,
+        "teams": 10978,
         "score": "0.757",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4559,7 +3953,76 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "03dcb774281b9aaba6634d8526a5569a216c478b80794b9259a20215d917557c"
+      "fingerprint": "03dcb774281b9aaba6634d8526a5569a216c478b80794b9259a20215d917557c",
+      "stale": false
+    },
+    {
+      "kernelID": 153816776,
+      "id": "k-385932044",
+      "competitionID": "name-that-llm",
+      "originalTitle": "ntl 0757 kpw08",
+      "author": "PavelLiashkov",
+      "published": "2026-12-21T11:37:55.463Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 167,
+        "teams": 10978,
+        "score": "0.758",
+        "checked": "2026-12-22T15:22:32Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/bigbag1983/ntl-0757-kpw08?scriptVersionId=385932044"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "ntl 0757 kpw08",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "a306cbc2b3d8e99177ee20e17e82dd0bd1184a12c7a5d5358eedea0118b4c030"
+    },
+    {
+      "kernelID": 153816809,
+      "id": "k-385935538",
+      "competitionID": "name-that-llm",
+      "originalTitle": "ntl 0757 kpw08w32",
+      "author": "PavelLiashkov",
+      "published": "2026-12-21T11:48:08.933Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 167,
+        "teams": 10978,
+        "score": "0.758",
+        "checked": "2026-12-22T15:22:32Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/bigbag1983/ntl-0757-kpw08w32?scriptVersionId=385935538"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "ntl 0757 kpw08w32",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "fe8e825b255454454d4d31929d8d9c3fbeb562cba542b9032297b2d832628377"
     },
     {
       "kernelID": 153818840,
@@ -4570,10 +4033,10 @@
       "published": "2026-12-21T11:50:02.123Z",
       "evidence": {
         "kind": "public",
-        "rank": 214,
-        "teams": 10846,
+        "rank": 477,
+        "teams": 10978,
         "score": "0.757",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4593,7 +4056,8 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "5011ab54cdc9e5b4b38e1676b932a73140af50ac0cd2f4bd9f4a0a772a7541a3"
+      "fingerprint": "5011ab54cdc9e5b4b38e1676b932a73140af50ac0cd2f4bd9f4a0a772a7541a3",
+      "stale": false
     },
     {
       "kernelID": 153837818,
@@ -4604,10 +4068,10 @@
       "published": "2026-12-21T13:32:43.453Z",
       "evidence": {
         "kind": "public",
-        "rank": 214,
-        "teams": 10846,
+        "rank": 477,
+        "teams": 10978,
         "score": "0.757",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4627,7 +4091,8 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "f89d68f441c2d92d9e3dff55d2e2b61435d3445db308aae16bdea9bea0136af2"
+      "fingerprint": "f89d68f441c2d92d9e3dff55d2e2b61435d3445db308aae16bdea9bea0136af2",
+      "stale": false
     },
     {
       "kernelID": 153866587,
@@ -4638,10 +4103,10 @@
       "published": "2026-12-21T16:05:08.410Z",
       "evidence": {
         "kind": "public",
-        "rank": 125,
-        "teams": 2486,
+        "rank": 154,
+        "teams": 2549,
         "score": "0.83926",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4769,10 +4234,10 @@
       "published": "2026-12-21T17:06:36.347Z",
       "evidence": {
         "kind": "public",
-        "rank": 143,
-        "teams": 10846,
+        "rank": 167,
+        "teams": 10978,
         "score": "0.758",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4792,33 +4257,34 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "41920465648127288a13e5a64532334cdcc2c3d586e5f13141fa51e53df7d72f"
+      "fingerprint": "41920465648127288a13e5a64532334cdcc2c3d586e5f13141fa51e53df7d72f",
+      "stale": false
     },
     {
-      "kernelID": 153892211,
-      "id": "k-386086314",
-      "competitionID": "google-verifiable-quantum-circuit-compilation",
-      "originalTitle": "VQCC | 33.68120 | Delayed Phase Refit",
-      "author": "naminorin",
-      "published": "2026-12-21T18:36:17.217Z",
+      "kernelID": 153878625,
+      "id": "k-386058163",
+      "competitionID": "name-that-llm",
+      "originalTitle": "NTL 757 fg p008 c032 peer",
+      "author": "csvyyds",
+      "published": "2026-12-21T17:13:41.633Z",
       "evidence": {
         "kind": "public",
-        "rank": 456,
-        "teams": 5382,
-        "score": "33.68119",
-        "checked": "2026-12-22T01:55:23Z"
+        "rank": 167,
+        "teams": 10978,
+        "score": "0.758",
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
           "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/fhjzwh/vqcc-33-68120-delayed-phase-refit?scriptVersionId=386086314"
+          "url": "https://www.kaggle.com/code/csvyyds/ntl-757-fg-p008-c032-peer?scriptVersionId=386058163"
         },
         {
           "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
         }
       ],
-      "title": "VQCC | 33.68120 | Delayed Phase Refit",
+      "title": "NTL 757 fg p008 c032 peer",
       "summary": "本版本已通过公开榜成绩核验。",
       "takeaway": "打开固定版本，对照输入、特征和提交代码。",
       "steps": [],
@@ -4826,7 +4292,41 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "f0a42787007d61143a084dac1f3ee67b6379ce1da0ed2af359119400e1f2d00d"
+      "fingerprint": "0d953be6f9454167e0fc0d467e9e6ff3c2ef10512a4dad4732814f8f95ad3916"
+    },
+    {
+      "kernelID": 153880126,
+      "id": "k-386061307",
+      "competitionID": "name-that-llm",
+      "originalTitle": "NTL Kimi Flash Fusion F",
+      "author": "Kaliden Aiarys",
+      "published": "2026-12-21T17:22:26.417Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 167,
+        "teams": 10978,
+        "score": "0.758",
+        "checked": "2026-12-22T15:22:32Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/kalidenaiarys/ntl-kimi-flash-fusion-f?scriptVersionId=386061307"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "NTL Kimi Flash Fusion F",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "30b78face278584d3f83f80d678442a1c84bb8f83c1ee29949ff9fa8d278d9f4"
     },
     {
       "kernelID": 153894054,
@@ -4837,10 +4337,10 @@
       "published": "2026-12-21T18:50:22.303Z",
       "evidence": {
         "kind": "public",
-        "rank": 14,
-        "teams": 2715,
+        "rank": 122,
+        "teams": 2967,
         "score": "0.71",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4860,33 +4360,34 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "68c22d440731f7bd0175f64ec85c3e441b1576b8a9a64c899b19793fbbe95e70"
+      "fingerprint": "68c22d440731f7bd0175f64ec85c3e441b1576b8a9a64c899b19793fbbe95e70",
+      "stale": false
     },
     {
-      "kernelID": 153918550,
-      "id": "k-386136123",
-      "competitionID": "google-verifiable-quantum-circuit-compilation",
-      "originalTitle": "How to Hit 33.68120 Delayed Phase Refit",
-      "author": "HAshida ",
-      "published": "2026-12-21T21:33:03.660Z",
+      "kernelID": 153944459,
+      "id": "k-386179584",
+      "competitionID": "novartis-breastcancer",
+      "originalTitle": "Novartis BC V13 Peak 072",
+      "author": "SpeedSci",
+      "published": "2026-12-22T00:28:51.817Z",
       "evidence": {
         "kind": "public",
-        "rank": 456,
-        "teams": 5382,
-        "score": "33.68119",
-        "checked": "2026-12-22T01:55:23Z"
+        "rank": 1,
+        "teams": 2967,
+        "score": "0.72",
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
           "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/hitoshiashida/how-to-hit-33-68120-delayed-phase-refit?scriptVersionId=386136123"
+          "url": "https://www.kaggle.com/code/caoyupeng/novartis-bc-v13-peak-072?scriptVersionId=386179584"
         },
         {
           "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
+          "url": "https://www.kaggle.com/competitions/novartis-breastcancer/leaderboard"
         }
       ],
-      "title": "How to Hit 33.68120 Delayed Phase Refit",
+      "title": "Novartis BC V13 Peak 072",
       "summary": "本版本已通过公开榜成绩核验。",
       "takeaway": "打开固定版本，对照输入、特征和提交代码。",
       "steps": [],
@@ -4894,41 +4395,7 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "9b58e4a5f38c7cd38463f46eb3a68de70a7592c097393d4b69ce927613face0f"
-    },
-    {
-      "kernelID": 153938753,
-      "id": "k-386171699",
-      "competitionID": "google-verifiable-quantum-circuit-compilation",
-      "originalTitle": "33.6833 Quantum Verified Public Lab",
-      "author": "平野陽大",
-      "published": "2026-12-22T00:01:57.153Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 351,
-        "teams": 5382,
-        "score": "33.6833",
-        "checked": "2026-12-22T01:55:23Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/youdai0429/33-6833-quantum-verified-public-lab?scriptVersionId=386171699"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
-        }
-      ],
-      "title": "33.6833 Quantum Verified Public Lab",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "e4b69d148fd2f47bb3fc1f2b34c5ea5efb600e04f0313cf5bdc8b8546110ed83"
+      "fingerprint": "2cc2da5d0848021cc2319d82bf7b2de758d3d2856121b80e1d1958c95a9b92b8"
     },
     {
       "kernelID": 153946340,
@@ -4939,10 +4406,10 @@
       "published": "2026-12-22T00:42:21.890Z",
       "evidence": {
         "kind": "public",
-        "rank": 189,
-        "teams": 3433,
+        "rank": 339,
+        "teams": 3458,
         "score": "22.0605112664",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -4971,33 +4438,34 @@
         },
         "reason": "该 notebook 提供了可复用的方块装箱优化方法：从 n+1 的打包中删除近带方块、用一次 LP 压缩缺口、再仅对少数关键方块做力引导搜索，并给出官方指标认证、合并已有提交与逐题筛选流程，且附可运行的探索与搜索代码。",
         "status": "selected"
-      }
+      },
+      "stale": false
     },
     {
-      "kernelID": 153946681,
-      "id": "k-386183302",
-      "competitionID": "google-verifiable-quantum-circuit-compilation",
-      "originalTitle": "33.68330 Quantum Adaptive Carry Refit",
-      "author": "naminorin",
-      "published": "2026-12-22T00:43:12.430Z",
+      "kernelID": 153974782,
+      "id": "k-386231223",
+      "competitionID": "name-that-llm",
+      "originalTitle": "How to Hit 0.758 Kimi ATLAS Flash Pairs",
+      "author": "HAshida ",
+      "published": "2026-12-22T03:36:26.457Z",
       "evidence": {
         "kind": "public",
-        "rank": 351,
-        "teams": 5382,
-        "score": "33.6833",
-        "checked": "2026-12-22T01:55:23Z"
+        "rank": 167,
+        "teams": 10978,
+        "score": "0.758",
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
           "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/fhjzwh/33-68330-quantum-adaptive-carry-refit?scriptVersionId=386183302"
+          "url": "https://www.kaggle.com/code/hitoshiashida/how-to-hit-0-758-kimi-atlas-flash-pairs?scriptVersionId=386231223"
         },
         {
           "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
         }
       ],
-      "title": "33.68330 Quantum Adaptive Carry Refit",
+      "title": "How to Hit 0.758 Kimi ATLAS Flash Pairs",
       "summary": "本版本已通过公开榜成绩核验。",
       "takeaway": "打开固定版本，对照输入、特征和提交代码。",
       "steps": [],
@@ -5005,16 +4473,549 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "0f7fb622838d04415bcccecb516e9867b9f1ade3727dc220d7f79dacb86087ba",
+      "fingerprint": "751323dbcdcac3185dd2a8500cf690c9b81a4c706a27e19835d1ac3c159ef5d5"
+    },
+    {
+      "kernelID": 153976366,
+      "id": "k-386233976",
+      "competitionID": "name-that-llm",
+      "originalTitle": "ntl copy light-0758",
+      "author": "drblueming",
+      "published": "2026-12-22T03:45:27.907Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 167,
+        "teams": 10978,
+        "score": "0.758",
+        "checked": "2026-12-22T15:22:32Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/drblueming/ntl-copy-light-0758?scriptVersionId=386233976"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "ntl copy light-0758",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "703db92bcc366a31e66c4a3a71eb07c6958b57f7e9574cadbd974b26c6023547"
+    },
+    {
+      "kernelID": 153979704,
+      "id": "k-386239858",
+      "competitionID": "name-that-llm",
+      "originalTitle": "0.758 | Where 18 LLMs Collide and 3 Gates Win",
+      "author": "Dulnith Liyanage",
+      "published": "2026-12-22T04:04:36.180Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 167,
+        "teams": 10978,
+        "score": "0.758",
+        "checked": "2026-12-22T15:22:32Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/dulnithliyanage/0-758-where-18-llms-collide-and-3-gates-win?scriptVersionId=386239858"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "0.758 | Where 18 LLMs Collide and 3 Gates Win",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "a36b79e47ca64ab449223f76d3d745f7eeb0543b138bf0f60effcba3c3234e3f"
+    },
+    {
+      "kernelID": 153986700,
+      "id": "k-386252440",
+      "competitionID": "name-that-llm",
+      "originalTitle": "NTL 0758 s30 v1",
+      "author": "yincong Hao",
+      "published": "2026-12-22T04:45:15.897Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 167,
+        "teams": 10978,
+        "score": "0.758",
+        "checked": "2026-12-22T15:22:32Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/hhhhhhyc/ntl-0758-s30-v1?scriptVersionId=386252440"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "NTL 0758 s30 v1",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "031fa3e603e6599d57d482ba12c73f1394e3f39356c214a4100303832c44a83b"
+    },
+    {
+      "kernelID": 153987000,
+      "id": "k-386253067",
+      "competitionID": "name-that-llm",
+      "originalTitle": "NTL 759 fg p008 c032 fpairs",
+      "author": "csvyyds",
+      "published": "2026-12-22T04:47:21.320Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 167,
+        "teams": 10978,
+        "score": "0.758",
+        "checked": "2026-12-22T15:22:32Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/csvyyds/ntl-759-fg-p008-c032-fpairs?scriptVersionId=386253067"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "NTL 759 fg p008 c032 fpairs",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "431150179068e0ce662e209b8b5bdc459439f18f8570ef43c69397a5f83f68af"
+    },
+    {
+      "kernelID": 153988979,
+      "id": "k-386256620",
+      "competitionID": "google-verifiable-quantum-circuit-compilation",
+      "originalTitle": "VQCC Five Signs and M15 Paired Replay",
+      "author": "lijiancheng123",
+      "published": "2026-12-22T04:59:09.267Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 267,
+        "teams": 5422,
+        "score": "33.79844",
+        "checked": "2026-12-22T15:22:32Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/lijiancheng123/vqcc-five-signs-and-m15-paired-replay?scriptVersionId=386256620"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
+        }
+      ],
+      "title": "VQCC Five Signs and M15 Paired Replay",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "a3b09abd5c9974e0d6d883880a177409549adccda704a869842099f8d3e18813"
+    },
+    {
+      "kernelID": 154012080,
+      "id": "k-386298293",
+      "competitionID": "novartis-breastcancer",
+      "originalTitle": "nbc-v1-probit",
+      "author": "Damoon Shahhosseini",
+      "published": "2026-12-22T06:56:20.020Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 122,
+        "teams": 2967,
+        "score": "0.71",
+        "checked": "2026-12-22T15:22:32Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/damoonshahhosseini/nbc-v1-probit?scriptVersionId=386298293"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/novartis-breastcancer/leaderboard"
+        }
+      ],
+      "title": "nbc-v1-probit",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "063ef952ac34473fee220ed13721722d208dc4d2c8ccdc1fdf06008ddb74f3b9"
+    },
+    {
+      "kernelID": 154012916,
+      "id": "k-386299897",
+      "competitionID": "novartis-breastcancer",
+      "originalTitle": "Novartis V12 12 Paradigm Champion",
+      "author": "Dulnith Liyanage",
+      "published": "2026-12-22T07:00:35.897Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 122,
+        "teams": 2967,
+        "score": "0.71",
+        "checked": "2026-12-22T15:22:32Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/dulnithliyanage/novartis-v12-12-paradigm-champion?scriptVersionId=386299897"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/novartis-breastcancer/leaderboard"
+        }
+      ],
+      "title": "Novartis V12 12 Paradigm Champion",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "ca5f6e864a1c01087146dae38f9ff31c63ba44c188b3e4ac8b042e5b4ee7326a"
+    },
+    {
+      "kernelID": 154017163,
+      "id": "k-386308301",
+      "competitionID": "google-verifiable-quantum-circuit-compilation",
+      "originalTitle": "33.7915 Quantum Verified Public Lab",
+      "author": "平野陽大",
+      "published": "2026-12-22T07:22:43.053Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 477,
+        "teams": 5422,
+        "score": "33.7915",
+        "checked": "2026-12-22T15:22:32Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/youdai0429/33-7915-quantum-verified-public-lab?scriptVersionId=386308301"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
+        }
+      ],
+      "title": "33.7915 Quantum Verified Public Lab",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "188d13e3c5cce2dd9cdea58941df9cb9cd49be2e2d0537b75cdab087ad02c922"
+    },
+    {
+      "kernelID": 154045163,
+      "id": "k-386358422",
+      "competitionID": "google-verifiable-quantum-circuit-compilation",
+      "originalTitle": "How to Hit 33.79160 Open Challenge",
+      "author": "HAshida ",
+      "published": "2026-12-22T09:31:28.523Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 357,
+        "teams": 5422,
+        "score": "33.7916",
+        "checked": "2026-12-22T15:22:32Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/hitoshiashida/how-to-hit-33-79160-open-challenge?scriptVersionId=386358422"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
+        }
+      ],
+      "title": "仅改两张化学系数表的量子电路成本重拟合",
+      "summary": "该任务是在通过验证的前提下减少量子应用所需的固定规模计算资源。作者保留 R24 逆、M15 解码器和 15 个角度加载器不变，只改 Moran Zavdi 化学表中的两个系数数组 W 与 H2_I，通过固定电路资源下调有效归一化来按比例降低成本。难点是搜索会改变特征向量的分配；作者报告首次尝试把第 7、23 行的分配改掉后，第一重构误差升到约 0.02005，超过 0.02 的上限。因此方法在搜索中一旦出现竞争性分配就将其加入约束，并用完整表重新计算误差与成本。",
+      "takeaway": "固定电路资源时，先保护原始特征向量分配与 0.02 误差上限，再在可行域内优化两张系数表，最后只替换 submission 中的化学表项并按原哈希导出。",
+      "steps": [
+        {
+          "title": "建立固定电路资源的成本基线",
+          "titleEN": "Establish the cost baseline with fixed circuit resources",
+          "body": "加载起始化学表 z，读取竞争参考积分和固定移位，构造 76×76 对称矩阵 S，并由 H1_I 与 trace(S) 得到 beta。用 evaluate_dfthc_angle_words 对 angle_words 与 tree_edges 精确求值，设置 brot=7、energy_upper 等参考参数，得到 lambda_eff。以 unit=405*12862 将 lambda_eff 换算为化学成本，原文断言基线为 244109794.94660446（误差小于 0.001），并记录电路资源 405 量子比特、12862 个 Toffoli。",
+          "bodyEN": "Load the starting chemistry table z, read the competition reference integrals and fixed shifts, build the 76×76 symmetric matrix S, and obtain beta from H1_I and trace(S). Evaluate angle_words and tree_edges exactly with evaluate_dfthc_angle_words, setting brot=7, energy_upper, and the reference parameters to obtain lambda_eff. Convert lambda_eff to chemistry cost using unit=405*12862; the notebook asserts the baseline 244109794.94660446 within 0.001 and records 405 qubits and 12862 Toffoli gates as fixed circuit resources.",
+          "reference": "Cell 5",
+          "why": "原文说明在电路资源固定时，最小化有效归一化会按比例降低成本，因此需要先精确复现起始表成本作为对照与优化的目标值。",
+          "whyEN": "The author states that with circuit resources fixed, minimizing effective normalization reduces cost proportionally, so the starting table's cost must first be reproduced exactly as the control and optimization target.",
+          "limit": "这不是从零重训电路，而是对给定表和参考积分求精确成本；基线断言依赖 attached 的原始 Lean Chemistry 输出包，换包或积分版本会破坏可比性。",
+          "limitEN": "This is not retraining a circuit from scratch but evaluating an exact cost for a given table and reference integrals; the baseline assertion depends on the attached original Lean Chemistry package, so a different package or integral version breaks comparability.",
+          "source": 0
+        },
+        {
+          "title": "固定角度下以投影 L-BFGS 重拟合两个系数数组",
+          "titleEN": "Refit the two coefficient arrays with projected L-BFGS under fixed angles",
+          "body": "在 RETRAIN 分支中，构造 FixedAngles 模型，坐标取物理权重 W 与每份副本的原生 identity 偏移；预先计算归一化向量 u、投影相关量 p 与 g、h、k0 和二次展开残差。目标向量 target[3:] 设为 1e-7，target[0]=3.91489800003，target[1:3]=0.02-1.6e-11。依次用 ridge 列表 [.0003,.001,.00008,.00002,.0005,.002,.00001,.00005] 中的值构造并调用 evaluate、release 和 refine(...,100)；每隔一轮尝试释放零系数。每个候选都用完整 exact(u[:,:-1],u[:,-1]) 重算 lambda_eff、误差和分数。",
+          "bodyEN": "In the RETRAIN branch, build a FixedAngles model whose coordinates are the physical weights W and the native identity offset per copy, precomputing normalized vectors u, projection quantities p and g, h, k0, and the quadratic-expansion residual. Set target[3:]=1e-7, target[0]=3.91489800003, and target[1:3]=0.02-1.6e-11. Iterate the ridge values [.0003,.001,.00008,.00002,.0005,.002,.00001,.00005], calling evaluate, release, and refine(...,100); try releasing zero coefficients on even iterations. Recompute lambda_eff, errors, and score for every candidate with the full exact(u[:,:-1],u[:,-1]).",
+          "reference": "Cell 8",
+          "why": "原文把问题限制在固定角度下的两个物理系数表上，用投影 L-BFGS 在每份副本的原生 identity 偏移内搜索，并周期性释放零系数以改变支撑集，从而寻找更低成本的可行表。",
+          "whyEN": "The author restricts the problem to two physical coefficient arrays under fixed angles, using projected L-BFGS within the native identity offset per copy and periodically releasing zero coefficients to change support and find lower-cost feasible tables.",
+          "limit": "原文只报告了该配置下的搜索流程和一次失败的重分配尝试，没有提供每一步搜索相对不搜索的收益或收敛曲线；复现依赖固定 ridge 顺序、随机/数值细节及原始缓存参数。",
+          "limitEN": "The author reports the search procedure and one failed reassignment attempt, but no per-step gain over not searching or convergence curve; reproduction depends on the fixed ridge order, numerical details, and original cached parameters.",
+          "source": 0
+        },
+        {
+          "title": "保护原始特征向量分配并拒绝竞争分配",
+          "titleEN": "Protect the original eigenvector assignment and reject competing assignments",
+          "body": "evaluate 对当前 H 做特征分解，用 linear_sum_assignment(-abs(self.v@V)) 将原始向量与当前特征向量匹配；一旦发现 model.real 与 orig 不同，就记录新的 rival 分配，将其追加到 model.more，把 target 扩展一个 1e-7 约束，并调用 refine(u,60) 重优化。原文提到首次尝试改变第 7、23 行后第一重构误差升至约 0.02005；修订搜索因此把竞争分配立即纳入约束。候选只有满足 model.real 等于 orig、所有 rival 的间隙 min(g for g,p in rivals())>5e-8、gap_in_domain、E_gap>3.91489800001、max(error_1,error_2)<0.02-5e-12 且分数优于 best 时才被接受。",
+          "bodyEN": "evaluate diagonalizes the current H and matches original vectors to current eigenvectors with linear_sum_assignment(-abs(self.v@V)). If model.real differs from orig, it records the new rival assignment, appends it to model.more, extends target with one more 1e-7 constraint, and calls refine(u,60). The author reports that the first attempt changed rows 7 and 23 and raised the first reconstruction error to about 0.02005, so the revised search adds competing assignments to the constraints immediately. A candidate is accepted only if model.real equals orig, every rival has min(g for g,p in rivals())>5e-8, gap_in_domain holds, E_gap>3.91489800001, max(error_1,error_2)<0.02-5e-12, and score improves on best.",
+          "reference": "Cell 8",
+          "why": "成本下降如果换掉了 eigenvector 分配，就会把重构误差推过 0.02 允许边界；作者通过捕捉竞争分配并重算全表误差，防止在错误的分配区域继续优化。",
+          "whyEN": "A lower cost that swaps the eigenvector assignment can push reconstruction error past the allowed 0.02 boundary; capturing competing assignments and recomputing full-table errors prevents continuing to optimize in the wrong assignment region.",
+          "limit": "这些间隙和误差阈值来自作者的搜索实现，原文没有展示单次约束添加的消融收益；阈值非常接近 0.02 和间隙下限，数值精度或特征分解排序不稳定时容易误判。",
+          "limitEN": "These gap and error thresholds belong to the author's search implementation, and no ablation of a single constraint addition is shown; thresholds sit very close to 0.02 and the gap floor, so floating-point precision or unstable eigenvector ordering can cause misjudgment.",
+          "source": 0
+        },
+        {
+          "title": "收尾精修并重新校验可行性与成本",
+          "titleEN": "Polish the candidate and revalidate feasibility and cost",
+          "body": "在收敛后，作者把 target[3:] 改为 7.5e-8，target[1:3] 改为 0.02-1.1e-11，target[0] 改为 3.914898000021，并依次使用 ridge [1e-4,1e-5,1e-3] 调用 refine(t,180)。每个精修候选再次由 exact 完整计算 lambda_eff 与误差，只有同时满足原始分配未变、rival 间隙大于 5e-8、gap_in_domain、E_gap>3.91489800001、误差小于 0.02-5e-12 且成本低于 best 才更新 t。最后把 W 和 H2_I 写入新表，断言 gap_in_domain、E_gap、误差上限和 cost<cost0。",
+          "bodyEN": "After the main search, set target[3:]=7.5e-8, target[1:3]=0.02-1.1e-11, target[0]=3.914898000021, and call refine(t,180) for ridge [1e-4,1e-5,1e-3]. Each polished candidate is recomputed by exact for lambda_eff and errors, and updates t only if the original assignment is unchanged, rival gaps exceed 5e-8, gap_in_domain holds, E_gap>3.91489800001, error is below 0.02-5e-12, and cost is below best. Finally write W and H2_I to the new table and assert gap_in_domain, E_gap, error limit, and cost<cost0.",
+          "reference": "Cell 8",
+          "why": "接近边界时，作者收紧误差目标并增加精修次数，同时仍以全表 exact 结果和原始分配作为硬筛选，避免仅在模型内部看似可行。",
+          "whyEN": "Near the boundary, the author tightens error targets and increases refinement iterations while still using full-table exact evaluation and the original assignment as hard filters, preventing candidates that only look feasible inside the model.",
+          "limit": "原文没有给出精修前后的分段数值对照，不能把最后的边界收紧效果单独归因于该步骤；此外 note 指出微小成本改善可能不改变公开分数的所有显示位数。",
+          "limitEN": "The author gives no piecewise comparison of polish settings, so the effect of the final tightening cannot be isolated; the note also says a tiny cost improvement may leave all displayed digits of the public score unchanged.",
+          "source": 0
+        },
+        {
+          "title": "只替换化学表并验证 18 个归档成员",
+          "titleEN": "Replace only the chemistry table and verify all 18 archive members",
+          "body": "将新表保存为 submission.npz，并断言键集合与原表一致、且只有 W 和 H2_I 不同。重新封装时按排序后的 names 复制 18 个成员，其中 dfthcsos/submission.npz 使用新表，其余 17 个电路文件从原包原样复制。作者记录替换前后每个成员的 chunk 哈希，断言仅 submission.npz 变化，并验证其 sha256 等于新表文件；在 Kaggle 上用 verify.py 以默认参数和 --seed 777 各运行一次，要求 status 为 PASS、score 低于 cost0、与精确 cost 相差小于 0.001，且 toffoli_count=12862、num_qubits=405。最后输出 submission.zip 与 results.json。",
+          "bodyEN": "Save the new table as submission.npz and assert the key set matches the original and only W and H2_I differ. When repackaging, copy the 18 members in sorted names order, using the new table for dfthcsos/submission.npz and copying the other 17 circuit files unchanged from the original package. Record per-member chunk hashes, assert only submission.npz changed, and verify its sha256 equals the new table file. On Kaggle, run verify.py with default arguments and with --seed 777, requiring status PASS, score below cost0, difference from exact cost below 0.001, toffoli_count=12862, and num_qubits=405. Finally emit submission.zip and results.json.",
+          "reference": "Cell 11",
+          "why": "作者的设计只改化学系数，因此需要哈希证明其余电路未被扭曲；双重验证和固定电路资源断言则确认改进不是靠改变资源数目或未同步文件得来的。",
+          "whyEN": "The design changes only chemistry coefficients, so hashing proves the remaining circuits were not altered; double verification and fixed-resource assertions confirm the gain does not come from changing resource counts or inconsistent files.",
+          "limit": "本地环境只打印 Local scoring only，原生验证要在 Kaggle 上运行；投影收益使用父笔记本四舍五入后的 33.79160，且分数与成本差断言是 0.001 容差下的比较，不保证显示精度超过该容差。",
+          "limitEN": "In a local environment the notebook only prints Local scoring only, and native verification must run on Kaggle; the projected gain uses the parent notebook's rounded 33.79160, and the score vs. cost assertion compares within a 0.001 tolerance, not at higher display precision.",
+          "source": 0
+        }
+      ],
+      "tags": [
+        "projected L-BFGS",
+        "linear sum assignment constraint",
+        "eigenvector assignment protection",
+        "chemistry coefficient refit",
+        "hash-based circuit integrity"
+      ],
+      "fingerprint": "2cb24c43a7cb2e9d5280bacdd3e61c9b455bc89c01db871de5b99f4a3fbfc395",
       "llmReview": {
-        "lastAttempt": "2026-12-22T01:55:23Z",
+        "lastAttempt": "2026-12-22T15:22:32Z",
         "screenedBy": {
           "provider": "deepseek",
           "model": "deepseek-v4-flash"
         },
-        "reason": "提供了可复用的量子电路资源优化方法：基于恢复电路首次测量在两种恢复路径间自适应选择以降低 Toffoli 平均开销，以及相位修正抵消时的进位捷径，并给出 3,133,452 个合法输入的等价性验证与哈希校验流程，读者可追踪优化与验证决策。",
-        "status": "selected"
-      }
+        "reason": "该笔记本具体呈现了可复用的方法：以投影 L-BFGS 重新拟合 chemistry 系数，跟踪竞争特征向量指派，并在多重误差与 gap 约束下迭代精修；还给出验证器双重校验和哈希导出流程，可追踪优化与验证决策。",
+        "status": "published",
+        "writtenBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        }
+      },
+      "titleEN": "Refitting Two Chemistry Coefficient Arrays Without Touching Circuit Resources",
+      "summaryEN": "The task is to reduce the fixed-size computational resources of a quantum application while passing verification. The author keeps maoxin123's R24 inverse, M15 decoder, and all 15 angle loaders unchanged, changing only the two coefficient arrays W and H2_I in Moran Zavdi's chemistry table; with circuit resources fixed, lower effective normalization reduces cost proportionally. The difficulty is that the search can change the eigenvector assignment: the author reports an early attempt changed the assignment for rows 7 and 23, raising the first reconstruction error to about 0.02005, above the 0.02 limit. The method therefore adds a competing assignment to the constraints as soon as it appears and recomputes errors and cost from the full table.",
+      "takeawayEN": "With circuit resources fixed, protect the original eigenvector assignment and the 0.02 error limit first, optimize only the two coefficient tables within the feasible region, and export by replacing only the chemistry table entry while preserving the other hashes.",
+      "exercise": {
+        "zh": "从样例的 Lean Chemistry 包出发，先复现 244109794.94660446 的成本基线；然后只开启 RETRAIN，比较“不添加竞争分配约束”和“添加竞争分配约束”两种情况，记录模型内误差与完整表 exact 误差的差异，并确认前者是否重现约 0.02005 的越界。",
+        "en": "Start from the sample Lean Chemistry package and first reproduce the 244109794.94660446 cost baseline; then enable only RETRAIN and compare search with versus without competing-assignment constraints, logging model-internal error against full-table exact error and checking whether the latter reproduces the roughly 0.02005 violation."
+      },
+      "findings": [
+        {
+          "claim": "首次优化尝试把第 7 行和第 23 行的 eigenvector 分配改掉后，第一重构误差升至约 0.02005，超过 0.02 的允许上限；修订搜索因此把竞争分配加入约束。",
+          "claimEN": "The first optimization attempt changed the eigenvector assignment for rows 7 and 23 and raised the first reconstruction error to about 0.02005, beyond the allowed 0.02; the revised search therefore adds competing assignments to the constraints.",
+          "setup": "比较的是首次仅优化两个系数数组的结果与带竞争分配约束的修订搜索；原始 Lean Chemistry 表和其余配置作为起点。",
+          "setupEN": "The comparison is between the first optimization of the two coefficient arrays and the revised search with competing-assignment constraints, starting from the original Lean Chemistry table and otherwise fixed settings.",
+          "reference": "Cell 2",
+          "source": 0,
+          "caveat": "原文只给出约 0.02005 的误差，没有给出该失败尝试的完整成本、折数或多种子统计。",
+          "caveatEN": "The author gives only an approximate error of 0.02005 for the failed attempt, without its full cost, fold count, or multi-seed statistics."
+        }
+      ]
+    },
+    {
+      "kernelID": 154094001,
+      "id": "k-386447011",
+      "competitionID": "google-verifiable-quantum-circuit-compilation",
+      "originalTitle": "33.80529 Quantum Verified Public Lab",
+      "author": "平野陽大",
+      "published": "2026-12-22T13:09:49.840Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 206,
+        "teams": 5422,
+        "score": "33.80529",
+        "checked": "2026-12-22T15:22:32Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/youdai0429/33-80529-quantum-verified-public-lab?scriptVersionId=386447011"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
+        }
+      ],
+      "title": "借用单量子比特调度并化简逆电路：可验证的分数提升",
+      "summary": "该笔记本在 J5 V4（公开分数 33.79161）的基础上，只改动 36 比特逆电路：采用 Atakan Aldemir 的 q33 借用比特布局，让闲置的 q33 在两次使用之间提前释放，为 16 个加法器腾出进位空间。作者把借用值重建的代价（预期 9 个乘积）与进位调度收益（预期 11 个乘积）分开核算，再用自写的通勤门消去器把 33,257 条指令压到 28,871 条，净减 4,386 条免费指令。构建流程不重训任何模型：解码器和 16 个化学文件与父版本逐字节一致，逆电路重新验证，最后对 18 个归档成员做 SHA256 清单校验并打包 submission.zip。作者还单独建模了 M15 解码器误差预算，把可复现的电路收益与对私有抽样结果的预测区分开。",
+      "takeaway": "在这类验证型编译任务中，先隔离出可复现的结构性收益（借用比特调度 + 通勤门化简），再把解码器风险单独建模；打包前用全成员摘要校验，是让微小分数增益（+0.01379 级别）可审计的关键。",
+      "steps": [
+        {
+          "title": "把改动限定在逆电路，并量化 q33 借用收益",
+          "titleEN": "Confine the change to the inverse circuit and quantify the q33 borrowing gain",
+          "body": "以 ozertuu 的 J5 V4 为控制组，M15 解码器和 16 个化学文件保持与 J5 发布版一致，只替换 36 比特逆电路。对照基线 J5 V7 的 29,823 条指令与 Atakan Aldemir 的 q33 V7 的 33,257 条指令，预期每次 shot 的 Toffoli 变化为 −2。理由是在 R24-1 中 q33 在两次使用之间闲置，提前测量它为 16 个加法器腾出进位空间；预期节省 11 个乘积，重建被借用的值花费 9 个，符号修正保持相位一致。",
+          "bodyEN": "Using ozertuu's J5 V4 as the control, the M15 decoder and all 16 chemistry files stay identical to the J5 release and only the 36-qubit inverse circuit is replaced. Against the baseline (J5 V7 compiler, 29,823 instructions) and Atakan Aldemir's q33 V7 (33,257 instructions), the expected change is −2 Toffolis per shot. The stated rationale is that q33 sits idle between two uses in R24-1, and measuring it early frees carry space in 16 adders; the expected saving is 11 products while reconstructing the borrowed value costs nine, with sign corrections keeping the phase consistent.",
+          "reference": "Cell 1",
+          "why": "收益来自调度而非新模型：借用一个比特换进位深度，必须先把代价（重建借用值、相位修正）显式记账，才能判断净收益是否为正。",
+          "whyEN": "The gain comes from scheduling rather than a new model: borrowing one qubit buys carry depth, so the cost of reconstructing the borrowed value and fixing phases must be booked explicitly before claiming a net win.",
+          "limit": "原文明确 11 与 9 是“expected”估计值，−2 Toffolis 是模型化的预期变化而非实测；分数提升的最终证据来自后来的独立复测，本步只是风险审计的说明。",
+          "limitEN": "The text explicitly frames 11 and 9 as expected values and −2 Toffolis as a modeled, not measured, change; the real evidence for the score is the later independent re-check, so this step is only a risk-audit narrative.",
+          "source": 0
+        },
+        {
+          "title": "用 96 指令窗口的通勤门消去器压缩逆电路",
+          "titleEN": "Compress the inverse circuit with a 96-instruction commuting-gate canceller",
+          "body": "对每个操作解析读出/写入量子比特（parse 中 CCX/CX/X 的 read 为后一比特之前的部分，HMR 读写全集合等），交换律判定基于读写集合不相交，另外允许 X/CX/CCX 在写入集合相同时交换。在 96 条指令的窗口内把门移动到可兼容位置，消去相同的自逆门；条件边界用 ` if ` 保留，遇到带条件的 HMR 则直接中断回溯。扫描按 [1,-1,1,-1] 方向多轮往返，直到反向扫描无新增。作者断言本版本只消去了 X、CX 和 CZ，并用共享随机抽样对比输出比特、相位与计数 Toffoli。",
+          "bodyEN": "Each operation is parsed for read/write qubits (in parse, CCX/CX/X read everything but the last qubit, HMR reads and writes all of them, etc.); commutativity is decided by disjoint read/write sets, plus an extra rule letting X/CX/CCX commute when their write sets match. Within a 96-instruction window a gate is moved across compatible operations to cancel an identical self-inverse gate, condition boundaries are kept via ` if `, and a conditional HMR aborts the backward scan. Scanning repeats over directions [1,-1,1,-1] until a reverse pass adds nothing. The author asserts only X, CX and CZ were cancelled, and compares output bits, phase and counted Toffolis under shared random draws.",
+          "reference": "Cell 8",
+          "why": "q33 借来的是空闲度，指令数却因此膨胀：消去器把上下文重新排序后丢弃冗余自逆门，把 33,257 条压回 28,871 条，是“免费收益”的来源。",
+          "whyEN": "Borrowing q33 buys slack but inflates the instruction count; the canceller reorders context and drops redundant self-inverse pairs, bringing 33,257 instructions down to 28,871 — the source of the 'free' gain.",
+          "limit": "通过消去器在保持语义（比特、相位、Toffoli 计数）的前提下换来减少，但这一步本身没有报告单独消融下的分数增量；断言“只消去 X/CX/CZ”是构建时的约束而非实验结论。",
+          "limitEN": "The pass trades reordering for fewer gates while preserving semantics (bits, phase, Toffoli count), but this step reports no standalone ablation score; the assertion that only X/CX/CZ were cancelled is a build-time constraint, not an experimental finding.",
+          "source": 0
+        },
+        {
+          "title": "把电路收益与 M15 解码器风险分别建模",
+          "titleEN": "Model circuit gain and M15 decoder risk separately",
+          "body": "用几何平均函数 gm(costs)=prod(reference/costs)**(1/3) 计算分量分数，reference 取 [2076774.233715282, 24439463583672.93, 3355599588.3155375]；base 为 [59357.140538603366, 304626614249.2581, 244109869.7761475]，只把第一项减 72 并将第三项降到 244109794.93905455，得到 V7、J5、J5 + q33 三档的本地投影并输出 component_costs.csv。风险侧利用解码器 102,400 shots 零观测失败的事实，用 clopper_pearson_upper_bound 与 repetition_overhead 把假设失败数 k=0..64 换算成投影分数与 900 比特下 35 分对应的 Toffoli 预算，并画出 dqi_sensitivity.png。",
+          "bodyEN": "Component scores come from the geometric-mean function gm(costs)=prod(reference/costs)**(1/3) with reference [2076774.233715282, 24439463583672.93, 3355599588.3155375]; base is [59357.140538603366, 304626614249.2581, 244109869.7761475] and only the first term drops by 72 while the third falls to 244109794.93905455, yielding local projections for V7, J5 and J5 + q33 written to component_costs.csv. On the risk side, starting from 102,400 shots with zero observed failures in the decoder, clopper_pearson_upper_bound and repetition_overhead map hypothetical failure counts k=0..64 to a projected score and to the Toffoli budget for 35 at 900 qubits, plotted in dqi_sensitivity.png.",
+          "reference": "Cell 7",
+          "why": "总分是三分量的几何平均，必须先确认增量来自逆电路而非化学或解码器；而零失败只能给出上界，不能当作零风险，因此需要敏感性曲线说明假设失败会带来多少分数惩罚。",
+          "whyEN": "The score is a geometric mean of three components, so you must confirm the increment comes from the inverse circuit rather than chemistry or the decoder; and zero observed failures only yields an upper bound, not zero risk, so a sensitivity curve quantifies the penalty of hypothetical failures.",
+          "limit": "这些行是基于保持 Toffoli 均值与宽度不变的模拟，原文明确说“不预测私有抽样结果”；本地投影也固定使用已报告成本，不等于排名分数。",
+          "limitEN": "These rows are simulations holding mean Toffolis and circuit width fixed, and the text explicitly says they do not predict private draws; the local projection also fixes the reported cost and is not a leaderboard score.",
+          "source": 0
+        },
+        {
+          "title": "归档成员摘要校验、重新验证与打包",
+          "titleEN": "Verify archive digests, re-run verifiers, and package",
+          "body": "先断言文件集合等于 expected，用 ZIP_DEFLATED compresslevel=3 写出 submission.zip，再重新读取归档对每个成员计算 sha256 并断言 manifest==expected，输出 18 个摘要已验证。随后用 verify 包装器分别运行 dfthcsos/verify.py（化学）和 invsqrt/verify_submission_invsqrt.py（逆电路，--max-workers 4），断言 status=='PASS' 并打印分数与 verified_shots；FULL=True 时再跑 dqi 解码器验证。最后把结果写入 verification.json，保留 NOTICE 与 LICENSE。",
+          "bodyEN": "The file set is first asserted equal to expected, then submission.zip is written with ZIP_DEFLATED compresslevel=3; the archive is reopened and each member re-hashed with sha256, asserting manifest==expected and printing that all 18 digests verified. A verify wrapper then runs dfthcsos/verify.py (chemistry) and invsqrt/verify_submission_invsqrt.py (inverse, --max-workers 4), asserting status=='PASS' and printing score and verified_shots; with FULL=True the dqi decoder verifier runs too. Results are written to verification.json and NOTICE and LICENSE are preserved.",
+          "reference": "Cell 11",
+          "why": "在只有小块电路变动的方案里，逐成员摘要校验证明除逆电路外没有任何静默改动；重跑官方校验脚本则把“预期 −2 Toffoli”换成实测分量分数。",
+          "whyEN": "When only a small piece of the circuit changes, member-by-member digest checks prove nothing else was silently altered; re-running the official verifiers replaces the expected −2 Toffolis with measured component scores.",
+          "limit": "步骤本身没有报告这些校验产出的具体分数数值；FULL=False 时解码器验证被跳过，本地几何平均只在 FULL 路径下打印。",
+          "limitEN": "This step reports none of the specific scores produced by the verifications; with FULL=False the decoder check is skipped and the local geometric mean is only printed on the FULL path.",
+          "source": 0
+        },
+        {
+          "title": "复测说明：把公开分数与本地投影区分开",
+          "titleEN": "Re-test note: keep the public score distinct from local projections",
+          "body": "2026-12-22 JST 的复核指出 fork 来源显示 Public/Best Score 33.80529（V8），比作者当时最好的 33.79150 高 +0.01379，比此前公开前沿 33.79162 高 +0.01367。作者说明血统差异：manwithacat / J5 Portfolio 分支加 q33 逆电路改动，不属于 33.79150/33.79162 对应的 Open Challenge bundle 血统，且差距远超 0.001。输入核查只列出官方竞赛数据加 QCC | J5 Portfolio GM 33.791569 的公开输出，未列任何私有数据集，因此输出中的 submission.zip 可被追溯。",
+          "bodyEN": "The 2026-12-22 JST re-check notes that the fork source displays Public/Best Score 33.80529 (V8), which is +0.01379 above the author's then-best 33.79150 and +0.01367 above the previous public frontier 33.79162. Lineage is documented as the manwithacat / J5 Portfolio branch plus a q33 inverse-circuit change, distinct from the Open Challenge bundle lineage behind 33.79150/33.79162, with a gap well above 0.001. Input checking lists only official competition data plus the public output QCC | J5 Portfolio GM 33.791569, with no private dataset, so submission.zip in the output is traceable.",
+          "reference": "Cell 2",
+          "why": "在分数差距只有百分之一量级时，说明血统和输入来源比分数本身更重要，否则无法判断提升是独立改进还是同名分支的重复提交。",
+          "whyEN": "When the margin is on the order of a hundredth of a point, documenting lineage and inputs matters more than the score itself, otherwise one cannot tell an independent improvement from a re-submission of an identically named branch.",
+          "limit": "这是对来源页面显示值的核查，不是本笔记本重新跑出的分数；原文也强调 projected score 与 public evaluation 是两回事。",
+          "limitEN": "This is a check of a value displayed on a source page, not a score re-produced by this notebook; the text also stresses that the projected score and the public evaluation are separate things.",
+          "source": 0
+        }
+      ],
+      "tags": [
+        "量子电路编译",
+        "借用量子比特布局",
+        "通勤门消去",
+        "分量成本归因",
+        "摘要校验"
+      ],
+      "fingerprint": "ded3b9a0f055e127a93a16540446972da88ad56c9f9bad78974e32cd27620592",
+      "llmReview": {
+        "lastAttempt": "2026-12-22T15:22:32Z",
+        "screenedBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        },
+        "reason": "包含可复用的门对易交换/抵消优化器实现、分支保持与条件边界处理规则，以及量化M15解码器失败率对预算影响的敏感性分析，步骤可追溯并可本地复现验证。",
+        "status": "published",
+        "writtenBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        }
+      },
+      "titleEN": "Borrowing One Qubit and Simplifying the Inverse Circuit: A Verifiable Score Gain",
+      "summaryEN": "On top of J5 V4 (public score 33.79161), this notebook changes only the 36-qubit inverse circuit: it adopts Atakan Aldemir's q33 borrowed-qubit layout so the idle q33 released between its two uses opens carry space in 16 adders. The author books the benefit of the carry schedule (expected 11 products) against the cost of reconstructing the borrowed value (expected 9 products), then runs a commuting-gate cancellation pass that shrinks 33,257 instructions to 28,871, removing 4,386 free instructions. Nothing is retrained: the decoder and all 16 chemistry files stay byte-identical to the parent, the inverse is re-verified, and 18 archive member digests are checked before writing submission.zip. A separate M15 decoder error-budget model keeps the reproducible circuit gain distinct from predictions about private draws.",
+      "takeawayEN": "For verifiable compilation tasks, isolate the reproducible structural gain (borrowed-qubit scheduling plus commuting-gate simplification) first, model decoder risk separately, and verify every archive member digest before packaging — that is what makes a very small score gain auditable.",
+      "exercise": {
+        "zh": "在本地复现这条链：attach 竞赛数据与 J5 V4 输出，先保持 FULL=False 运行，读出 python 中的 component_costs.csv、dqi_error_budget.csv 与 verification.json。然后只改两处：先关闭 q33 改动做一次 J5 基线，再单独开启 96 指令窗口消去器，记录指令数的变化和每个消去器统计的 X/CX/CZ 计数，把“预期 ≤ Toffolis”的估计替换成你实测的分布；最后用共享随机抽样比较改动前后的比特输出与相位，确认 P(spurious cancellations) 在你可接受范围内。",
+        "en": "Reproduce the chain locally: attach the competition data and the J5 V4 output, run with FULL=False first, and read component_costs.csv, dqi_error_budget.csv and verification.json from python. Then change only two things: run the J5 baseline with the q33 change disabled, then enable the 96-instruction-window canceller alone, recording the change in instruction count and the per-operator X/CX/CZ counts. Replace the 'expected ≤ Toffolis' estimate with measured distributions, and finally compare pre/post bits and phase under shared random draws to confirm the rate of spurious cancellations is within your tolerance."
+      },
+      "findings": [
+        {
+          "claim": "fork 来源显示 V8 公开分数 33.80529，比作者当时最优 33.79150 高 0.01379，比此前公开前沿 33.79162 高 0.01367，差距远超该任务关注的 0.001。",
+          "claimEN": "The fork source displays a V8 public score of 33.80529, which is 0.01379 above the author's best 33.79150 and 0.01367 above the previous public frontier 33.79162 — a gap well above the 0.001 threshold used here.",
+          "setup": "比较对象为 fork 显示的 Public/Best Score 与作者当时的本地最好分数及此前公开前沿分数。",
+          "setupEN": "Compares the fork's displayed Public/Best Score against the author's then-best score and the previous public frontier score.",
+          "reference": "Cell 2",
+          "source": 0,
+          "caveat": "这些数值来自页面显示的公开分数记录，不是本笔记本在统一条件下复测；文中未给出折数、种子或误差。",
+          "caveatEN": "These numbers are displayed public score records, not re-measured under this notebook's controlled run; no folds, seeds or standard errors are given."
+        },
+        {
+          "claim": "q33 V7 逆电路有 33,257 条指令，预期每次 shot 的 Toffoli 变化为 −2；作者消去器化简后降到 28,871 条指令，净删 4,386 条，而基线为 29,823 条。",
+          "claimEN": "The q33 V7 inverse circuit has 33,257 instructions with an expected change of −2 Toffolis per shot; the simplifier reduces it to 28,871 instructions, removing 4,386, against a baseline of 29,823 instructions.",
+          "setup": "36 比特逆电路的三档对比：J5 V7（基线）、Atakan Aldemir q33 V7、q33 再经作者消去器；M15 解码器与 16 个化学文件在对照中保持不变。",
+          "setupEN": "Three-way comparison on the 36-qubit inverse circuit: J5 V7 (baseline), Atakan Aldemir q33 V7, and q33 after the author's simplifier; the M15 decoder and 16 chemistry files are held fixed across the comparison.",
+          "reference": "Cell 1",
+          "source": 0,
+          "caveat": "−2 Toffolis 是“期望”预测而非实测增量；这一对照未给出对应的分数差异与随机抽样次数。",
+          "caveatEN": "−2 Toffolis is an expected value rather than a measured increment; this comparison gives no matching score difference or random-draw count."
+        }
+      ]
     },
     {
       "kernelID": 10864074,
@@ -5026,9 +5027,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10362,
+        "teams": 10364,
         "score": "1",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -5082,7 +5083,7 @@
       "steps": [],
       "fingerprint": "d461ce662c1353325eb762997cad07a8837fe72e6e54d5d6af56b6fa89e20022",
       "awaitingExplanation": true,
-      "stale": false,
+      "stale": true,
       "kernelID": 11098601,
       "originalTitle": "Digit recognizer easy compare"
     },
@@ -5131,9 +5132,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 811,
+        "teams": 814,
         "score": "1",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -5236,9 +5237,9 @@
       "evidence": {
         "kind": "public",
         "rank": 39,
-        "teams": 4315,
+        "teams": 4327,
         "score": "0.00044",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -5292,7 +5293,7 @@
       "steps": [],
       "fingerprint": "d461ce662c1353325eb762997cad07a8837fe72e6e54d5d6af56b6fa89e20022",
       "awaitingExplanation": true,
-      "stale": false,
+      "stale": true,
       "kernelID": 15162783,
       "originalTitle": "Digit recognizer-v3.0"
     },
@@ -5306,9 +5307,9 @@
       "evidence": {
         "kind": "public",
         "rank": 39,
-        "teams": 4315,
+        "teams": 4327,
         "score": "0.00044",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -5339,9 +5340,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10362,
+        "teams": 10364,
         "score": "1",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -5376,9 +5377,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 811,
+        "teams": 814,
         "score": "1",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -5411,9 +5412,9 @@
       "evidence": {
         "kind": "public",
         "rank": 39,
-        "teams": 4315,
+        "teams": 4327,
         "score": "0.00044",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -5467,7 +5468,7 @@
       "steps": [],
       "fingerprint": "bbea7ff390bfbeb83906fa97d9a3e6e7b21519a70fcdd111138c5f82e80ec79f",
       "awaitingExplanation": true,
-      "stale": false,
+      "stale": true,
       "kernelID": 17658123,
       "originalTitle": "Extensive_EDA_plus_top2%"
     },
@@ -5481,9 +5482,9 @@
       "evidence": {
         "kind": "public",
         "rank": 39,
-        "teams": 4315,
+        "teams": 4327,
         "score": "0.00044",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -5516,9 +5517,9 @@
       "evidence": {
         "kind": "public",
         "rank": 39,
-        "teams": 4315,
+        "teams": 4327,
         "score": "0.00044",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -5592,7 +5593,7 @@
       "fingerprint": "63e2699ca6c5b62338efe58b09b96962d2726696f798499e2219351b488bda8c",
       "summaryEN": "The source contains calls to get_dummies, RandomForestClassifier. Follow the cited cells to trace the pipeline. The leaderboard score belongs to the complete submission.",
       "takeawayEN": "Trace inputs, outputs and data splits in the cited cells, then change one item on the same validation set.",
-      "stale": false
+      "stale": true
     },
     {
       "kernelID": 20617021,
@@ -5604,9 +5605,9 @@
       "evidence": {
         "kind": "public",
         "rank": 39,
-        "teams": 4315,
+        "teams": 4327,
         "score": "0.00044",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -5660,7 +5661,7 @@
       "steps": [],
       "fingerprint": "e781b1deadc901cd72b31543192cec0a56d27c15031ee0eb4aec49180a473aa2",
       "awaitingExplanation": true,
-      "stale": false,
+      "stale": true,
       "kernelID": 20841679,
       "originalTitle": "Titanic Records"
     },
@@ -5715,7 +5716,7 @@
       ],
       "readingMode": "code",
       "fingerprint": "f3e31b9e3c0e72fe5b4926ca94d937ebe70a08086751e014f3100c8ef7ec51b4",
-      "stale": false
+      "stale": true
     },
     {
       "kernelID": 21003177,
@@ -5750,7 +5751,7 @@
       ],
       "awaitingExplanation": true,
       "fingerprint": "19181a57fb46f0a2ab06b1919dd64fca7a25bc8461329a29fa1e951767449533",
-      "stale": false
+      "stale": true
     },
     {
       "id": "k-78027906",
@@ -5783,7 +5784,7 @@
       "steps": [],
       "fingerprint": "ae0ace7ca26543c71822718f42952191deab8626de508f97c6fd8f0b00f631dc",
       "awaitingExplanation": true,
-      "stale": false,
+      "stale": true,
       "kernelID": 21526318,
       "originalTitle": "Titanic - Machine Learning from Disaster"
     },
@@ -5797,9 +5798,9 @@
       "evidence": {
         "kind": "public",
         "rank": 39,
-        "teams": 4315,
+        "teams": 4327,
         "score": "0.00044",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -5832,9 +5833,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 811,
+        "teams": 814,
         "score": "1",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -5923,7 +5924,7 @@
       "steps": [],
       "fingerprint": "47cc6be3145212da2166a6cb0425fcc8b790ceac0a35101a090ae23dde5ce461",
       "awaitingExplanation": true,
-      "stale": false,
+      "stale": true,
       "kernelID": 22548626,
       "originalTitle": " Auto EDA "
     },
@@ -5958,7 +5959,7 @@
       "steps": [],
       "fingerprint": "5c9a408e09c309b8ad9dcc75220ed789a10a0ae61ca00071326708b3b46e6ad8",
       "awaitingExplanation": true,
-      "stale": false,
+      "stale": true,
       "kernelID": 23922643,
       "originalTitle": "notebook602c8b4de2"
     },
@@ -5993,7 +5994,7 @@
       "steps": [],
       "fingerprint": "161b17174a8c75cb1bad7b5bc2e871bd342cd2e9c38a2005c7e87b78391b7e5a",
       "awaitingExplanation": true,
-      "stale": false,
+      "stale": true,
       "kernelID": 24208582,
       "originalTitle": "※ Titanic - Real 1.0"
     },
@@ -6006,9 +6007,9 @@
       "evidence": {
         "kind": "public",
         "rank": 39,
-        "teams": 4315,
+        "teams": 4327,
         "score": "0.00044",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -8659,7 +8660,7 @@
         "rank": 1,
         "teams": 3734,
         "score": "0.96318",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -8715,7 +8716,7 @@
       },
       "stale": false,
       "llmReview": {
-        "lastDeepen": "2026-12-20T13:53:07Z"
+        "lastDeepen": "2026-12-22T15:22:32Z"
       }
     },
     {
@@ -8729,7 +8730,7 @@
         "rank": 3,
         "teams": 3543,
         "score": "87.22",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -9049,7 +9050,7 @@
         "rank": 1,
         "teams": 3543,
         "score": "91.25",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -9277,7 +9278,7 @@
         "rank": 1,
         "teams": 4923,
         "score": "72.56",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -9542,7 +9543,7 @@
         "rank": 2,
         "teams": 3543,
         "score": "90.00",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -9846,7 +9847,7 @@
         "rank": 3,
         "teams": 4923,
         "score": "59.30",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -10307,7 +10308,7 @@
         "en": "Mark one point in the first of three overlapping photos and trace it to the third via two paths. If the paths disagree, inspect occlusion, repeated texture and confidence. Record recovered cameras and errors before and after refinement, including failed scenes."
       },
       "llmReview": {
-        "lastDeepen": "2026-12-20T22:55:43Z"
+        "lastDeepen": "2026-12-22T15:22:32Z"
       }
     },
     {
@@ -10321,7 +10322,7 @@
         "rank": 2,
         "teams": 3768,
         "score": "0.95006",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -10528,7 +10529,7 @@
         "rank": 2,
         "teams": 4923,
         "score": "71.16",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -10573,7 +10574,7 @@
         "rank": 1,
         "teams": 7275,
         "score": "0.509",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -10618,7 +10619,7 @@
         "rank": 2,
         "teams": 7275,
         "score": "0.486",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -10661,7 +10662,7 @@
         "rank": 3,
         "teams": 7275,
         "score": "0.473",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -10884,7 +10885,7 @@
         "rank": 3,
         "teams": 7139,
         "score": "0.22",
-        "checked": "2026-12-22T01:55:23Z"
+        "checked": "2026-12-22T15:22:32Z"
       },
       "sources": [
         {
@@ -11646,7 +11647,7 @@
         "en": "Mark a short call on one spectrogram. Compare how many time positions remain in an intermediate feature map with first-layer strides of one and two. Smaller strides cost computation, so record inference time on the same hardware alongside validation quality."
       },
       "llmReview": {
-        "lastDeepen": "2026-12-20T13:53:07Z"
+        "lastDeepen": "2026-12-22T15:22:32Z"
       }
     },
     {
