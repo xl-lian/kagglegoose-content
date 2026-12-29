@@ -1,7 +1,7 @@
 import json
 import unittest
 from decimal import Decimal
-from refresh import CATALOG, public_scores, score_rank, bound_version
+from refresh import CATALOG, bound_version, keep_brief, public_scores, score_rank
 
 
 class EvidenceTests(unittest.TestCase):
@@ -50,6 +50,17 @@ class EvidenceTests(unittest.TestCase):
             self.assertTrue(lesson["sources"])
             for step in lesson["steps"]:
                 self.assertIn(step["source"], range(len(lesson["sources"])))
+
+    def test_written_brief_survives_the_next_crawl(self):
+        fresh = dict(summary="Rank risk", summaryEN="Rank risk")
+        keep_brief(fresh, dict(summary="预测乳腺癌风险。", summaryEN="Old text"))
+        self.assertEqual(fresh, dict(summary="预测乳腺癌风险。", summaryEN="Rank risk"))
+        by_hand = dict(summary="手工简介。", summaryEN="Rank risk")
+        keep_brief(by_hand, dict(summary="模型简介。"))
+        self.assertEqual(by_hand["summary"], "手工简介。")
+        new = dict(summary="Rank risk", summaryEN="Rank risk")
+        keep_brief(new, {})
+        self.assertEqual(new["summary"], "Rank risk")
 
     def test_bilingual_reading_material_stays_paired(self):
         catalog = json.loads(CATALOG.read_text())

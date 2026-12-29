@@ -1,4 +1,9 @@
 {
+  "novartis-breastcancer": ["根据晚期乳腺癌患者的病史和治疗前 99 天的记录，预测病情恶化风险的高低。", ["表格"]],
+  "petfinder-ai-fur-good": ["用数据科学或机器学习搭建线上募款系统，帮助 PetFinder.my、动物收容所和救助人筹款。", ["其他"]],
+  "5-day-ai-evaluation-intensive-course-with-google": ["Google 的 5 天免费线上课程，学习为自己的 AI 智能体搭建可用于生产环境的评测。", ["其他"]],
+  "playground-series-s6e12": ["根据员工数据预测离职概率。", ["表格"]],
+  "generalist-gaming-agent": ["开发一个离线智能体，只看画面、用键盘和鼠标实时游玩 32 款陌生的浏览器游戏。", ["智能体"]],
   "physical-engineerings-last-exam": ["构建能解决结构、土木、电气和机械工程题的智能体。", ["智能体", "NLP/LLM"]],
   "google-verifiable-quantum-circuit-compilation": ["在通过验证的前提下，减少量子应用所需的计算资源。", ["优化"]],
   "nfl-big-data-bowl-2027": ["从球员测试的传感器轨迹中找出与 NFL 常规赛表现有关的信号。", ["时间序列", "表格"]],

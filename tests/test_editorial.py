@@ -10,6 +10,7 @@ from editorial import (
     Editor,
     providers,
     enrich,
+    localize,
     cited,
     request_json,
     SCREEN,
@@ -19,6 +20,7 @@ from editorial import (
     appears,
     copied_decimals,
 )
+from kaggle_web import SourceUnavailable
 from refresh import sync_one
 
 RAW = "Cell 1:\ntrain = GroupKFold(5)\nCell 2:\nmodel.fit(train)"
@@ -256,6 +258,61 @@ class EditorialTests(unittest.TestCase):
             _, changed = sync_one(c, False, {"w-9": indexed}, "later")
             self.assertNotIn("llmReview", changed[0])
             self.assertTrue(changed[0]["awaitingExplanation"])
+
+
+class BriefTests(unittest.TestCase):
+    SOURCE = "# Description\nPredict breast cancer progression from the first 99 days."
+
+    def run_localize(self, comps, transport, configured=None, load=None, budget=8):
+        editor = Editor(KEYS if configured is None else configured, transport, budget)
+        with contextlib.redirect_stdout(io.StringIO()) as log:
+            written = localize(comps, load or (lambda _: self.SOURCE), editor)
+        return written, log.getvalue()
+
+    @staticmethod
+    def comps(*ids):
+        return {
+            i: dict(id=i, title=i, summary="English only", summaryEN="English only", start=i)
+            for i in ids
+        }
+
+    def test_new_competition_gets_one_chinese_summary(self):
+        comps = self.comps("a")
+        transport = Mock(return_value={"summary": "用前 99 天记录预测乳腺癌进展。"})
+        self.assertEqual(self.run_localize(comps, transport)[0], 1)
+        self.assertIn("乳腺癌", comps["a"]["summary"])
+        self.assertEqual(comps["a"]["summaryEN"], "English only")
+        self.assertEqual(transport.call_args.args[0].name, "deepseek")
+        self.run_localize(comps, transport)
+        self.assertEqual(transport.call_count, 1)
+
+    def test_bad_summaries_are_not_published(self):
+        for bad in ("Still English", "预测 100 天后的风险。", "见 https://x.test 说明", "长" * 101, None):
+            comps = self.comps("a")
+            written, log = self.run_localize(comps, Mock(return_value={"summary": bad}))
+            self.assertEqual((written, comps["a"]["summary"]), (0, "English only"))
+            self.assertIn("No Chinese summary yet: a", log)
+
+    def test_unreadable_page_or_missing_key_does_not_stop_the_run(self):
+        def load(comp):
+            if comp["id"] == "b":
+                raise SourceUnavailable("gone")
+            return self.SOURCE
+
+        comps = self.comps("a", "b")
+        transport = Mock(return_value={"summary": "预测乳腺癌进展。"})
+        self.assertEqual(self.run_localize(comps, transport, load=load)[0], 1)
+        self.assertEqual(comps["b"]["summary"], "English only")
+        written, log = self.run_localize(comps, transport, configured={})
+        self.assertEqual(written, 0)
+        self.assertIn("No Chinese summary yet: b", log)
+
+    def test_newest_first_within_budget(self):
+        comps = self.comps("2026-01", "2026-03", "2026-02")
+        transport = Mock(return_value={"summary": "预测乳腺癌进展。"})
+        self.run_localize(comps, transport, budget=2)
+        self.assertEqual(comps["2026-01"]["summary"], "English only")
+        self.assertEqual(transport.call_count, 2)
 
 
 class FindingTests(unittest.TestCase):

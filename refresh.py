@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from decimal import Decimal
 from pathlib import Path
 
-from editorial import Editor, enrich, providers
+from editorial import Editor, enrich, has_chinese, localize, providers
 from kaggle_web import ORIGIN, api, fetch, SourceUnavailable
 
 CATALOG = Path(__file__).parent / "site/v1/catalog.json"
@@ -56,6 +56,30 @@ def competition(c):
         deadline=c["deadline"],
         url=ORIGIN + "/competitions/" + c["competitionName"],
     )
+
+
+def keep_brief(comp, prior):
+    """Carry Chinese text written on an earlier run over to a freshly read competition."""
+    if prior.get("guide"):
+        comp.update({key: prior[key] for key in ("summary", "summaryEN", "guide")})
+    elif not has_chinese(comp["summary"]) and has_chinese(prior.get("summary")):
+        comp["summary"] = prior["summary"]
+
+
+def competition_source(comp):
+    """The abstract and description from a competition's public overview."""
+    found = api(
+        "competitions.CompetitionService/GetCompetition", competitionName=comp["id"]
+    )
+    pages = api("competitions.PageService/ListPages", competitionId=found["id"])["pages"]
+    parts = ["# Title", comp["title"], comp["summaryEN"]]
+    # Course and hackathon pages use their own titles, so only the legal text is left out.
+    skipped = ("rules", "foundational-rules", "timeline", "prizes", "judges", "faqs")
+    for page in sorted(pages, key=lambda p: p.get("name", "").lower() != "abstract"):
+        name, content = page.get("name", ""), page.get("content", "").strip()
+        if content and name.lower() not in skipped:
+            parts += ["# " + name, content[:6000]]
+    return "\n".join(parts)
 
 
 def list_competitions(option, order):
@@ -393,8 +417,9 @@ def editorial_only():
             >= cutoff
         )
     }
+    written = localize(comps, competition_source)
     enrich(eligible, comps, editorial_source, now, editor)
-    if any(v.get("llmReview", {}).get("lastAttempt") == now for v in eligible.values()):
+    if written or any(v.get("llmReview", {}).get("lastAttempt") == now for v in eligible.values()):
         catalog["updated"] = now
         save_catalog(catalog)
 
@@ -442,11 +467,7 @@ def main():
     with ThreadPoolExecutor(max_workers=3) as pool:
         for comp, items in pool.map(run, jobs):
             # Preserve edited bilingual briefs while updating dates, scores and categories.
-            prior = comps.get(comp["id"], {})
-            if prior.get("guide"):
-                comp.update(
-                    {key: prior[key] for key in ("summary", "summaryEN", "guide")}
-                )
+            keep_brief(comp, comps.get(comp["id"], {}))
             comps[comp["id"]] = comp
             lessons.update({v["id"]: v for v in items})
     if len(failures) == len(jobs):
@@ -454,6 +475,7 @@ def main():
     for v in previous.values():
         if v["competitionID"] in failures and v["evidence"]["kind"] == "public":
             lessons[v["id"]] = dict(v, stale=True)
+    localize(comps, competition_source)
     enrich(lessons, comps, editorial_source, now)
     catalog = dict(
         version=1,
