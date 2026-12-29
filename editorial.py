@@ -466,27 +466,39 @@ FACETS = ("why", "whyEN", "limit", "limitEN")
 def deepen_result(doc, text, notebook, published, allowed):
     """Detail for steps already published; titles and positions stay so reading progress holds.
 
-    Each step may only cite the passages listed for it in allowed."""
+    Each step may only cite the passages listed for it in allowed. A step that fails the
+    check stays as published (None here); the verified ones are still used."""
     steps = doc.get("steps")
     if not isinstance(steps, list) or len(steps) != len(published):
         raise ValueError("Deepened steps differ from the published ones")
-    details = []
-    for number, (old, part, ids) in enumerate(zip(published, steps, allowed), 1):
-        keys = ("body", "bodyEN") + FACETS
+    keys = ("body", "bodyEN") + FACETS
+
+    def problem(part, ids):
         if not isinstance(part, dict):
-            raise ValueError(f"Step {number} is not an object")
+            return "is not an object"
         missing = [k for k in keys if not nonempty(part.get(k))]
         if missing:
-            raise ValueError(f"Step {number} lacks {', '.join(missing)}")
+            return "lacks " + ", ".join(missing)
         if part.get("evidenceID") not in ids:
-            raise ValueError(f"Step {number} cites a passage outside its section")
-        if not cited(part, text, notebook):
-            raise ValueError(f"Step {number} has no matching passage")
+            return "cites a passage outside its section"
+        return None if cited(part, text, notebook) else "has no matching passage"
+
+    details, problems = [], []
+    for number, (old, part, ids) in enumerate(zip(published, steps, allowed), 1):
+        if reason := problem(part, ids):
+            problems.append(f"Step {number} {reason}")
+            details.append(None)
+            continue
         detail = {k: part[k] for k in keys}
         if not nonempty(old.get("titleEN")) and nonempty(part.get("titleEN")):
             detail["titleEN"] = part["titleEN"]
         details.append(detail)
-    return {"steps": details, "findings": findings_result(doc, text, notebook)}
+    if not any(details):
+        raise ValueError("; ".join(problems))
+    findings = findings_result(doc, text, notebook)
+    if problems:
+        print(f"::warning::Kept the published text ({'; '.join(problems)})", flush=True)
+    return {"steps": details, "findings": findings}
 
 
 class Editor:
@@ -578,7 +590,7 @@ class Editor:
             return
         value, writer = result
         for step, detail in zip(item["steps"], value["steps"]):
-            step.update(detail)
+            step.update(detail or {})
         item["findings"] = value["findings"]
         review["deepenedBy"] = writer
 

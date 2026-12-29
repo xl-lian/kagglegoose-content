@@ -496,6 +496,17 @@ class SectionTests(unittest.TestCase):
         self.assertNotIn("findings", item)
         self.assertIn("Step 1 cites a passage outside its section", log)
 
+    def test_one_refused_step_does_not_discard_the_others(self):
+        picks = iter([0, 1])
+        item, _, log = self.deepen("CV", "Model Training", choose=lambda ids: ids[0] + next(picks))
+        self.assertEqual(item["findings"], [])
+        self.assertEqual(item["steps"][0]["whyEN"], "Groups never span folds.")
+        self.assertEqual(
+            item["steps"][1],
+            dict(title="Model Training", body="短。", reference="Model Training", source=0),
+        )
+        self.assertIn("Step 2 cites a passage outside its section", log)
+
     def test_a_lost_section_spends_no_request(self):
         item, transport, log = self.deepen("CV", "Ensembling", choose=lambda ids: ids[0])
         self.assertEqual(transport.call_count, 0)
