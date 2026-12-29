@@ -77,7 +77,10 @@ class EvidenceTests(unittest.TestCase):
             self.assertTrue(all(step["bodyEN"] for step in lesson["steps"]))
             if lesson.get("readingMode") != "code":
                 self.assertTrue(lesson["titleEN"])
-                self.assertTrue(all(lesson["exercise"][lang] for lang in ("zh", "en")))
+                # The model may omit the exercise, but only when there are results to read.
+                self.assertTrue(lesson.get("exercise") or lesson["findings"])
+                if "exercise" in lesson:
+                    self.assertTrue(all(lesson["exercise"][lang] for lang in ("zh", "en")))
 
     def test_comparisons_reference_different_competitions_with_sources(self):
         catalog = json.loads(CATALOG.read_text())

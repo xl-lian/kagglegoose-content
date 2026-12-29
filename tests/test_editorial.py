@@ -365,6 +365,17 @@ class FindingTests(unittest.TestCase):
         self.assertTrue(copied_decimals("伪标签让堆叠下降 −0.13u。", REPORT))
         self.assertFalse(copied_decimals("Pseudo-labels added 0.13u.", REPORT))
 
+    def test_missing_exercise_only_blocks_a_lesson_without_results(self):
+        for exercise in (None, "对比各折。", {"zh": "对比各折。"}, {"zh": "对比各折。", "en": " "}):
+            doc = dict(write(finding(**self.CHART)), exercise=exercise)
+            with contextlib.redirect_stdout(io.StringIO()):
+                lesson = lesson_result(doc, REPORT, False)
+            self.assertNotIn("exercise", lesson)
+            self.assertEqual(len(lesson["findings"]), 1)
+            with self.assertRaisesRegex(ValueError, "both exercise and findings"):
+                lesson_result(dict(write(), exercise=exercise), REPORT, False)
+        self.assertEqual(lesson_result(write(), REPORT, False)["exercise"], LESSON["exercise"])
+
     def test_earlier_lessons_gain_detail_without_moving_steps(self):
         item = copy.deepcopy(ITEM)
         item.pop("awaitingExplanation")
