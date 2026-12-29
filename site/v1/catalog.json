@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T02:00:34Z",
+  "updated": "2026-12-29T02:11:36Z",
   "competitions": [
     {
       "id": "5-day-ai-evaluation-intensive-course-with-google",
@@ -801,9 +801,9 @@
       "evidence": {
         "kind": "public",
         "rank": 30,
-        "teams": 3399,
+        "teams": 3401,
         "score": "11602.83535",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -856,7 +856,7 @@
         "rank": 36,
         "teams": 4109,
         "score": "0.00044",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -890,7 +890,7 @@
         "rank": 183,
         "teams": 2298,
         "score": "0.81669",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -944,7 +944,7 @@
         "rank": 36,
         "teams": 4109,
         "score": "0.00044",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -979,7 +979,7 @@
         "rank": 36,
         "teams": 4109,
         "score": "0.00044",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1012,9 +1012,9 @@
       "evidence": {
         "kind": "public",
         "rank": 32,
-        "teams": 3399,
+        "teams": 3401,
         "score": "11671.53164",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1066,7 +1066,7 @@
         "rank": 185,
         "teams": 2298,
         "score": "0.81622",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1127,7 +1127,7 @@
         "rank": 183,
         "teams": 2298,
         "score": "0.81669",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1188,7 +1188,7 @@
         "rank": 184,
         "teams": 2298,
         "score": "0.81646",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1248,7 +1248,7 @@
         "rank": 1,
         "teams": 1419,
         "score": "1",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1284,7 +1284,7 @@
         "rank": 183,
         "teams": 2298,
         "score": "0.81669",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1353,7 +1353,7 @@
         "rank": 172,
         "teams": 2298,
         "score": "0.81903",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1428,7 +1428,7 @@
       ],
       "awaitingExplanation": true,
       "fingerprint": "02820c27440abc5291ea74c43d47989384e1fb85051068746082629609391e97",
-      "stale": false
+      "stale": true
     },
     {
       "id": "k-25668838",
@@ -1440,7 +1440,7 @@
         "rank": 1,
         "teams": 1419,
         "score": "1",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1477,7 +1477,7 @@
         "rank": 1,
         "teams": 812,
         "score": "1",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1512,7 +1512,7 @@
         "rank": 11,
         "teams": 128,
         "score": "0.98084",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1547,7 +1547,7 @@
         "rank": 8,
         "teams": 128,
         "score": "0.98222",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1580,9 +1580,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 3399,
+        "teams": 3401,
         "score": "11911.65105",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1649,9 +1649,9 @@
       "evidence": {
         "kind": "public",
         "rank": 27,
-        "teams": 3399,
+        "teams": 3401,
         "score": "11572.97803",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1710,9 +1710,9 @@
       "evidence": {
         "kind": "public",
         "rank": 72,
-        "teams": 3399,
+        "teams": 3401,
         "score": "12329.79076",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1746,7 +1746,7 @@
         "rank": 1,
         "teams": 812,
         "score": "1",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1806,9 +1806,9 @@
       "evidence": {
         "kind": "public",
         "rank": 37,
-        "teams": 3399,
+        "teams": 3401,
         "score": "11849.04818",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1869,7 +1869,7 @@
         "rank": 1,
         "teams": 812,
         "score": "1",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1902,9 +1902,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 3399,
+        "teams": 3401,
         "score": "0",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1939,7 +1939,7 @@
         "rank": 12,
         "teams": 133,
         "score": "0.94995",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -1973,7 +1973,7 @@
         "rank": 47,
         "teams": 515,
         "score": "0.82685",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2025,9 +2025,9 @@
       "evidence": {
         "kind": "public",
         "rank": 117,
-        "teams": 3399,
+        "teams": 3401,
         "score": "12675.54135",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2086,9 +2086,9 @@
       "evidence": {
         "kind": "public",
         "rank": 198,
-        "teams": 3399,
+        "teams": 3401,
         "score": "13312.15384",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2121,9 +2121,9 @@
       "evidence": {
         "kind": "public",
         "rank": 208,
-        "teams": 3399,
+        "teams": 3401,
         "score": "13387.46973",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2253,9 +2253,9 @@
       "evidence": {
         "kind": "public",
         "rank": 842,
-        "teams": 10105,
+        "teams": 10106,
         "score": "0.80143",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2290,7 +2290,7 @@
         "rank": 253,
         "teams": 3899,
         "score": "0.41",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2325,7 +2325,7 @@
         "rank": 36,
         "teams": 4109,
         "score": "0.00044",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2395,7 +2395,7 @@
         "rank": 319,
         "teams": 4109,
         "score": "0.11692",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2556,7 +2556,7 @@
         "rank": 60,
         "teams": 1419,
         "score": "0.99692",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2589,9 +2589,9 @@
       "evidence": {
         "kind": "public",
         "rank": 173,
-        "teams": 3399,
+        "teams": 3401,
         "score": "13084.55296",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2626,7 +2626,7 @@
         "rank": 301,
         "teams": 3207,
         "score": "0.83936",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2670,7 +2670,7 @@
         "rank": 34,
         "teams": 515,
         "score": "0.82669",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2705,7 +2705,7 @@
         "rank": 41,
         "teams": 2298,
         "score": "0.82861",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2740,7 +2740,7 @@
         "rank": 194,
         "teams": 3207,
         "score": "0.84496",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2881,7 +2881,7 @@
         "rank": 241,
         "teams": 3899,
         "score": "0.411",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2916,7 +2916,7 @@
         "rank": 152,
         "teams": 3207,
         "score": "0.84514",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2957,10 +2957,10 @@
       "published": "2026-12-26T02:28:03.173Z",
       "evidence": {
         "kind": "public",
-        "rank": 127,
-        "teams": 4656,
+        "rank": 129,
+        "teams": 4657,
         "score": "0.73",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -2992,10 +2992,10 @@
       "published": "2026-12-26T04:17:54.613Z",
       "evidence": {
         "kind": "public",
-        "rank": 127,
-        "teams": 4656,
+        "rank": 129,
+        "teams": 4657,
         "score": "0.73",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3027,10 +3027,10 @@
       "published": "2026-12-26T07:37:22.600Z",
       "evidence": {
         "kind": "public",
-        "rank": 127,
-        "teams": 4656,
+        "rank": 129,
+        "teams": 4657,
         "score": "0.73",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3062,10 +3062,10 @@
       "published": "2026-12-26T10:03:14.707Z",
       "evidence": {
         "kind": "public",
-        "rank": 127,
-        "teams": 4656,
+        "rank": 129,
+        "teams": 4657,
         "score": "0.73",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3097,10 +3097,10 @@
       "published": "2026-12-26T11:09:28.673Z",
       "evidence": {
         "kind": "public",
-        "rank": 127,
-        "teams": 4656,
+        "rank": 129,
+        "teams": 4657,
         "score": "0.73",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3220,7 +3220,7 @@
         "rank": 137,
         "teams": 3207,
         "score": "0.84515",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3378,10 +3378,10 @@
       "published": "2026-12-26T13:46:00.663Z",
       "evidence": {
         "kind": "public",
-        "rank": 127,
-        "teams": 4656,
+        "rank": 129,
+        "teams": 4657,
         "score": "0.73",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3416,7 +3416,7 @@
         "rank": 295,
         "teams": 3899,
         "score": "0.407",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3449,9 +3449,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3484,9 +3484,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3519,9 +3519,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3554,9 +3554,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3589,9 +3589,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3623,10 +3623,10 @@
       "published": "2026-12-27T04:22:06.207Z",
       "evidence": {
         "kind": "public",
-        "rank": 1095,
-        "teams": 11998,
+        "rank": 1098,
+        "teams": 11999,
         "score": "0.779",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3659,9 +3659,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3694,9 +3694,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3729,9 +3729,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3764,9 +3764,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3799,9 +3799,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3833,10 +3833,10 @@
       "published": "2026-12-27T09:06:20.117Z",
       "evidence": {
         "kind": "public",
-        "rank": 1095,
-        "teams": 11998,
+        "rank": 1098,
+        "teams": 11999,
         "score": "0.779",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3869,9 +3869,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3904,9 +3904,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -3953,10 +3953,10 @@
       "published": "2026-12-27T10:56:41.323Z",
       "evidence": {
         "kind": "public",
-        "rank": 127,
-        "teams": 4656,
+        "rank": 129,
+        "teams": 4657,
         "score": "0.73",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -4121,10 +4121,10 @@
       "published": "2026-12-27T15:27:53.847Z",
       "evidence": {
         "kind": "public",
-        "rank": 127,
-        "teams": 4656,
+        "rank": 129,
+        "teams": 4657,
         "score": "0.73",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -4157,9 +4157,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -4192,9 +4192,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -4207,15 +4207,30 @@
         }
       ],
       "title": "NTL four weq equal 780",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "summary": "成绩已核验，原文保留在索引中。",
+      "takeaway": "打开原文查看作者提交的资料。",
       "steps": [],
       "tags": [
         "Notebook"
       ],
       "awaitingExplanation": true,
       "fingerprint": "7ede9fb5af4ed47d5b7446c1f65430e19033fce369accd2ad167c6988a4cc44a",
-      "stale": false
+      "stale": false,
+      "llmReview": {
+        "lastAttempt": "2026-12-29T02:11:36Z",
+        "screenedBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        },
+        "reason": "原文依据不足以撰写两步讲解。",
+        "status": "skipped",
+        "assessedBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        }
+      },
+      "summaryEN": "The result is verified. The original source is indexed.",
+      "takeawayEN": "Open the original source for the author's material."
     },
     {
       "kernelID": 155549490,
@@ -4226,10 +4241,10 @@
       "published": "2026-12-27T19:17:59.517Z",
       "evidence": {
         "kind": "public",
-        "rank": 127,
-        "teams": 4656,
+        "rank": 129,
+        "teams": 4657,
         "score": "0.73",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -4347,9 +4362,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -4362,15 +4377,26 @@
         }
       ],
       "title": "ntl-780-gatewood-eq-r2",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "summary": "成绩已核验，原文保留在索引中。",
+      "takeaway": "打开原文查看作者提交的资料。",
       "steps": [],
       "tags": [
         "Notebook"
       ],
       "awaitingExplanation": true,
       "fingerprint": "c951ea085297494ba06cd4e466d2ebfea5404018c15662c4a09395049239db67",
-      "stale": false
+      "stale": false,
+      "llmReview": {
+        "lastAttempt": "2026-12-29T02:11:36Z",
+        "screenedBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        },
+        "reason": "该笔记以公开排行榜分数与致谢为主，核心推理依赖不可见的外部挂载权重与私有 checkpoint，多处使用 base64 压缩的存档文件，读者无法追溯建模、校准或推理决策的具体实现。",
+        "status": "skipped"
+      },
+      "summaryEN": "The result is verified. The original source is indexed.",
+      "takeawayEN": "Open the original source for the author's material."
     },
     {
       "kernelID": 155604988,
@@ -4382,9 +4408,9 @@
       "evidence": {
         "kind": "public",
         "rank": 87,
-        "teams": 3399,
+        "teams": 3401,
         "score": "12458.42043",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -4396,16 +4422,113 @@
           "url": "https://www.kaggle.com/competitions/home-data-for-ml-course/leaderboard"
         }
       ],
-      "title": "Housing Prices: Blending Linear & Boosting Models",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
+      "title": "房价预测：线性与提升模型平均融合流程",
+      "summary": "该任务用住宅属性预测房价，评估指标为平均绝对误差（MAE）。作者先剔除面积大于4000且售价低于300000的极端训练样本，并对售价做 log1p 变换；随后把训练集与测试集合并做一致的特征工程，包括缺失值处理、质量等级映射、面积与房龄等组合特征、偏态数值 log1p 和独热编码。模型阶段比较 LassoCV、ElasticNetCV、GradientBoosting、XGBoost 和 CatBoost，在 5 折交叉验证下评估各模型及等权平均融合的样本外预测。最后五个模型在全训练集重训，对测试集预测取均值并 expm1 还原为美元价格。",
+      "takeaway": "可复现的学习重点是严格在训练集上用交叉验证产生折外预测，并把模型比较与最终全量重训分开；融合采用等权平均，原文没有给出权重优化或各模型具体分数，因此不能据此宣称融合必然优于单模型。",
+      "steps": [
+        {
+          "title": "数据读取与极端样本剔除",
+          "titleEN": "Load data and remove extreme samples",
+          "body": "从竞赛数据目录读取 train.csv 和 test.csv。训练集中删除同时满足 GrLivArea > 4000 和 SalePrice < 300000 的行，随后 reset_index(drop=True)。目标列用 np.log1p 转换，记录 n_train 和 test_ids，并把去掉 Id、SalePrice 的训练特征与去掉 Id 的测试特征纵向拼接。",
+          "bodyEN": "Read train.csv and test.csv from the competition data path. Remove training rows where GrLivArea > 4000 and SalePrice < 300000 simultaneously, then reset_index(drop=True). Transform the target with np.log1p, record n_train and test_ids, and concatenate training features without Id and SalePrice with test features without Id.",
+          "reference": "Cell 2",
+          "why": "去除面积很大但价格异常低的记录可以减轻极端点对线性模型和误差指标的影响；log1p 目标用于压缩售价格的右偏分布，并让后续误差在 log 尺度上训练。",
+          "whyEN": "Removing very large-area listings with unusually low prices can reduce the influence of extreme points on linear models and error metrics; log1p compresses the right-skewed sale-price distribution and trains errors on a log scale.",
+          "limit": "这两条规则只针对训练集中的特定异常模式，并没有在测试集上筛除；log 变换后的预测必须用 expm1 还原，原文也没有提供这一步单独带来的数值收益。",
+          "limitEN": "These rules target a specific pattern in the training set and are not applied to the test set; predictions on the log scale must be restored with expm1, and the source provides no numerical evidence for this step's standalone benefit.",
+          "source": 0
+        },
+        {
+          "title": "缺失值处理与类别字段类型修正",
+          "titleEN": "Handle missing values and correct categorical types",
+          "body": "把 MSSubClass 和 MoSold 转成字符串。对 MSZoning、Electrical、KitchenQual、Exterior1st、Exterior2nd、SaleType、Functional、Utilities 用该列众数填充；其余非数值列用字符串 None 填充。LotFrontage 按 Neighborhood 分组，用组内中位数填充；GarageYrBlt 用 YearBuilt 填充；剩余数值列的缺失值填 0。",
+          "bodyEN": "Cast MSSubClass and MoSold to strings. Fill MSZoning, Electrical, KitchenQual, Exterior1st, Exterior2nd, SaleType, Functional, and Utilities with each column's mode; fill remaining categorical columns with the string None. Fill LotFrontage using the median within each Neighborhood group, fill GarageYrBlt with YearBuilt, and fill remaining numeric missing values with 0.",
+          "reference": "Cell 2",
+          "why": "先区分“少量缺失可用众数”和“缺失代表没有该设施”的类别，再对面积和车库年份使用条件填充，可以在保留类别语义的同时避免大量删除记录。",
+          "whyEN": "Distinguishing columns with a few missing values from columns where missingness means absence of the feature, and using conditional imputation for lot frontage and garage year, preserves categorical meaning while avoiding dropping many rows.",
+          "limit": "填充规则在拼接后的训练与测试数据上统一应用，复现时必须保持相同列集合；原文没有报告这些填充规则单独的验证收益。",
+          "limitEN": "Imputation rules are applied jointly to the concatenated train and test data, so reproducing them requires the same column set; the source does not report standalone validation gain from these rules.",
+          "source": 0
+        },
+        {
+          "title": "质量等级编码与组合特征构造",
+          "titleEN": "Encode quality levels and build combined features",
+          "body": "将 ExterQual、ExterCond、BsmtQual、BsmtCond、HeatingQC、KitchenQual、FireplaceQu、GarageQual、GarageCond、PoolQC 映射为 None=0、Po=1、Fa=2、TA=3、Gd=4、Ex=5；BsmtExposure 映射为 None=0、No=1、Mn=2、Av=3、Gd=4；BsmtFinType1 和 BsmtFinType2 按 None=0、Unf=1、LwQ=2、Rec=3、BLQ=4、ALQ=5、GLQ=6 映射。构造 TotalSF 为 TotalBsmtSF、1stFlrSF、2ndFlrSF 之和；TotalBath 由 FullBath、0.5*HalfBath、BsmtFullBath 和 0.5*BsmtHalfBath 相加；TotalPorchSF 汇总五个门廊面积字段；HouseAge 和 RemodAge 分别用 YrSold 减 YearBuilt、YearRemodAdd 并以 0 截断；另建 QualSF、HasGarage、HasBsmt。",
+          "bodyEN": "Map ExterQual, ExterCond, BsmtQual, BsmtCond, HeatingQC, KitchenQual, FireplaceQu, GarageQual, GarageCond, and PoolQC to None=0, Po=1, Fa=2, TA=3, Gd=4, Ex=5; map BsmtExposure to None=0, No=1, Mn=2, Av=3, Gd=4, and BsmtFinType1/BsmtFinType2 to None=0, Unf=1, LwQ=2, Rec=3, BLQ=4, ALQ=5, GLQ=6. Build TotalSF as the sum of TotalBsmtSF, 1stFlrSF, and 2ndFlrSF; TotalBath from FullBath, 0.5*HalfBath, BsmtFullBath, and 0.5*BsmtHalfBath; TotalPorchSF by summing five porch-area fields; HouseAge and RemodAge as YrSold minus YearBuilt or YearRemodAdd with lower clipping at 0; also create QualSF, HasGarage, and HasBsmt.",
+          "reference": "Cell 3",
+          "why": "有序映射保留质量等级的自然顺序，组合面积、浴室、门廊和房龄特征让模型直接使用更贴近住宅总规模与年代的信息。",
+          "whyEN": "Ordinal mappings preserve the natural ordering of quality levels, while combined area, bathroom, porch, and age features expose information closer to total house size and vintage directly to the models.",
+          "limit": "这些特征定义是作者的手工设定；原文没有做特征消融，不能从附件推断每个组合特征或映射方式的独立贡献。",
+          "limitEN": "These feature definitions are manual choices by the author; the source reports no feature ablation, so individual contributions of the engineered features or mappings cannot be inferred.",
+          "source": 0
+        },
+        {
+          "title": "偏态数值 log1p 与独热编码后切分",
+          "titleEN": "Log-transform skewed numerics, one-hot encode, and split",
+          "body": "对数值列计算绝对偏度，筛出绝对值大于 0.75 的列并统一做 np.log1p。随后对全表执行 pd.get_dummies(df).astype(float)，最后用 iloc[:n_train] 和 iloc[n_train:] 按原先 n_train 切回 X_train 与 X_test，并打印形状。",
+          "bodyEN": "Compute absolute skewness for numeric columns, select columns with absolute skewness greater than 0.75, and apply np.log1p to them. Then run pd.get_dummies(df).astype(float) on the full table and split back into X_train and X_test using iloc[:n_train] and iloc[n_train:] based on the earlier n_train, printing their shapes.",
+          "reference": "Cell 3",
+          "why": "对强偏态数值压缩长尾，并把类别转为列后，线性模型与树模型都能在当前特征表上使用统一表示；在合并表上编码后再切分可保证训练和测试列一致。",
+          "whyEN": "Compressing strongly skewed numeric columns and converting categories to columns give linear and tree models a unified representation; encoding before splitting the combined table keeps train and test columns aligned.",
+          "limit": "0.75 是原文写死的筛选阈值，且偏度统计与独热编码使用了包含测试行的合并数据；复现时需保持相同行顺序和阈值，原文未验证该阈值的收益。",
+          "limitEN": "The 0.75 cutoff is fixed in the code, and skew statistics plus one-hot encoding use the combined data containing test rows; reproduction must preserve row order and threshold, and the source does not validate this cutoff.",
+          "source": 0
+        },
+        {
+          "title": "固定 5 折交叉验证比较与折外平均",
+          "titleEN": "Compare models with fixed 5-fold cross-validation and average out-of-fold predictions",
+          "body": "用 KFold(n_splits=5, shuffle=True, random_state=42) 和 cross_val_predict 为五个模型生成折外预测：Lasso、ElasticNet、GradientBoosting、XGBoost、CatBoost。Lasso 和 ElasticNet 前接 RobustScaler；整体学习率等参数中，GradientBoosting 使用 loss=\"huber\"，XGBoost 和 CatBoost 固定各自的 random_state 或 random_seed=42。评估时把折外 log 预测经 np.expm1 还原后计算 MAE，同时另外计算 log 尺度 RMSE 用于打印；最后对五个模型的折外预测按轴等权求平均并调用同一评估函数。",
+          "bodyEN": "Use KFold(n_splits=5, shuffle=True, random_state=42) and cross_val_predict to produce out-of-fold predictions for Lasso, ElasticNet, GradientBoosting, XGBoost, and CatBoost. Lasso and ElasticNet are preceded by RobustScaler; GradientBoosting uses loss=\"huber\", and XGBoost and CatBoost use random_state or random_seed=42. For evaluation, restore out-of-fold log predictions with np.expm1 before computing MAE, while separately computing RMSE on the log scale for printing. Finally, average the five models' out-of-fold predictions equally along the sample axis and pass them to the same evaluation function.",
+          "reference": "Cell 4",
+          "why": "交叉验证的折外预测让每个模型都在未见过的折上被评估，再用同一评估函数检查等权平均，不需要单独的训练/验证切分。",
+          "whyEN": "Out-of-fold predictions let every model be evaluated on unseen folds, and applying the same evaluation function to the equal average tests the blend without requiring a separate train/validation split.",
+          "limit": "原文的代码块给出了模型配置和评估流程，但附件中没有打印出的 MAE 或 RMSE 数值，也没有与其他融合权重比较；因此不能报告榜单结果或推断平均必然优于单模型。",
+          "limitEN": "The source code defines the model configurations and evaluation flow, but the attachment contains no printed MAE or RMSE values and no comparison with other blend weights; leaderboard results or superiority of averaging over single models cannot be inferred.",
+          "source": 0
+        },
+        {
+          "title": "全训练集重训、等权融合并生成提交",
+          "titleEN": "Refit on full training set, average test predictions, and write submission",
+          "body": "在同一 models 字典上，对每个模型执行 model.fit(X_train, y) 并收集其测试集预测。将五个预测按样本等权平均，再对平均值执行 np.expm1，得到 final_price。最后构造包含 Id 和 SalePrice 两列的 submission DataFrame，保存为 submission.csv，并打印形状与前几行。",
+          "bodyEN": "For each model in the same models dictionary, run model.fit(X_train, y) and collect test predictions. Average the five predictions equally per sample, then apply np.expm1 to the average to obtain final_price. Build a submission DataFrame with columns Id and SalePrice, save it as submission.csv, and print its shape and first rows.",
+          "reference": "Cell 5",
+          "why": "模型选择完成后，用全部训练行重新拟合可利用交叉验证之外的全部训练样本；先在 log 尺度平均再 expm1，与前面的评估路径保持一致。",
+          "whyEN": "After model comparison, refitting on all training rows uses all samples retained beyond cross-validation; averaging on the log scale before expm1 keeps the final path consistent with the earlier evaluation.",
+          "limit": "测试阶段的融合权重固定为等权，没有用折外结果调权或选择子模型；最终提交分数未出现在原文中，不能据此替换为具体 MAE。",
+          "limitEN": "The test-stage blend weights are fixed as equal weights, with no weight tuning or subset selection on out-of-fold predictions; final submission scores are absent, so they cannot be reported as a specific MAE.",
+          "source": 0
+        }
       ],
-      "awaitingExplanation": true,
+      "tags": [
+        "feature engineering",
+        "log target transform",
+        "cross-validation",
+        "model averaging",
+        "gradient boosting"
+      ],
       "fingerprint": "e4d125d3fbca4799f65a53992b8c3858df2382407e32972961f5db7263f50784",
-      "stale": false
+      "stale": false,
+      "llmReview": {
+        "lastAttempt": "2026-12-29T02:11:36Z",
+        "screenedBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        },
+        "reason": "该笔记本完整可复现地给出了数据清洗与缺失值分组填补、基于偏度阈值的log1p特征变换、特征构造、5折交叉验证下多模型对比及等权融合预测的流程，读者能追踪每一步建模与验证决策。",
+        "status": "published",
+        "writtenBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        }
+      },
+      "titleEN": "Housing Prices: Linear and Boosting Model Averaging Pipeline",
+      "summaryEN": "The task predicts house prices from residential attributes and is evaluated by Mean Absolute Error. The author first removes extreme training samples with GrLivArea above 4000 and SalePrice below 300000, then applies log1p to SalePrice. Train and test rows are concatenated for consistent feature engineering, including missing-value imputation, ordinal quality mappings, combined area and age features, log1p on skewed numeric columns, and one-hot encoding. The modeling stage compares LassoCV, ElasticNetCV, GradientBoosting, XGBoost, and CatBoost using 5-fold cross-validation to evaluate each model and an equal-weight average blend. Finally, all five models are refit on the full training set, their test predictions are averaged, and expm1 converts results back to dollars.",
+      "takeawayEN": "The reproducible learning point is to generate out-of-fold predictions strictly on the training set for model comparison and keep that separate from the final full-data refit. The blend uses equal-weight averaging, and the source provides no weights optimization or concrete model scores, so it does not establish that blending outperforms individual models.",
+      "findings": [],
+      "exercise": {
+        "zh": "在固定同一份特征矩阵和同一 KFold(n_splits=5, shuffle=True, random_state=42) 的前提下，记录五种模型各自的折外 MAE 与等权平均 MAE；不要改动评分集，也不要依据测试集调参。",
+        "en": "Using the same feature matrix and the same KFold(n_splits=5, shuffle=True, random_state=42), record each of the five models' out-of-fold MAE and the equal-average MAE; do not alter the evaluation setup or tune against the test set."
+      }
     },
     {
       "kernelID": 155607598,
@@ -4417,9 +4540,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -4461,9 +4584,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -4569,9 +4692,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -4618,10 +4741,10 @@
       "published": "2026-12-28T08:31:51.963Z",
       "evidence": {
         "kind": "public",
-        "rank": 127,
-        "teams": 4656,
+        "rank": 129,
+        "teams": 4657,
         "score": "0.73",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -4662,10 +4785,10 @@
       "published": "2026-12-28T08:58:43.177Z",
       "evidence": {
         "kind": "public",
-        "rank": 127,
-        "teams": 4656,
+        "rank": 129,
+        "teams": 4657,
         "score": "0.73",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -4795,9 +4918,9 @@
       "evidence": {
         "kind": "public",
         "rank": 248,
-        "teams": 11998,
+        "teams": 11999,
         "score": "0.78",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -4840,10 +4963,10 @@
       "published": "2026-12-28T13:40:41.923Z",
       "evidence": {
         "kind": "public",
-        "rank": 73,
+        "rank": 75,
         "teams": 3207,
         "score": "0.84583",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -5030,10 +5153,10 @@
       "published": "2026-12-28T14:38:20.997Z",
       "evidence": {
         "kind": "public",
-        "rank": 127,
-        "teams": 4656,
+        "rank": 129,
+        "teams": 4657,
         "score": "0.73",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -5194,9 +5317,9 @@
       "evidence": {
         "kind": "public",
         "rank": 29,
-        "teams": 4656,
+        "teams": 4657,
         "score": "0.74",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -5225,7 +5348,8 @@
         },
         "reason": "该笔记本包含多个可复用且可追溯的方法：自实现的带L2惩罚Cox模型（Breslow ties + L-BFGS）、分折内的中位数填补/缺失指示/分位数裁剪/标准化的预处理状态保存流程、以及按患者重采样评估不确定性与隐藏就诊做分布偏移压力测试的验证设计，且提供官方排序一致性指标的实现与单元测试，可追踪建模、验证与优化决策。",
         "status": "selected"
-      }
+      },
+      "stale": false
     },
     {
       "kernelID": 155790382,
@@ -5236,10 +5360,10 @@
       "published": "2026-12-28T16:18:10.120Z",
       "evidence": {
         "kind": "public",
-        "rank": 520,
+        "rank": 529,
         "teams": 5955,
         "score": "34.01007",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -5365,10 +5489,10 @@
       "published": "2026-12-29T00:02:33.670Z",
       "evidence": {
         "kind": "public",
-        "rank": 335,
+        "rank": 337,
         "teams": 5955,
         "score": "34.01013",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -5412,9 +5536,9 @@
       "evidence": {
         "kind": "public",
         "rank": 29,
-        "teams": 4656,
+        "teams": 4657,
         "score": "0.74",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -5540,7 +5664,8 @@
           "caveat": "每折约 229–230 名患者，折数较少，未报告种子或标准误。",
           "caveatEN": "About 229–230 patients per fold, few folds, and no seeds or standard errors are reported."
         }
-      ]
+      ],
+      "stale": false
     },
     {
       "kernelID": 10864074,
@@ -5552,9 +5677,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10105,
+        "teams": 10106,
         "score": "1",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -5608,7 +5733,7 @@
       "steps": [],
       "fingerprint": "d461ce662c1353325eb762997cad07a8837fe72e6e54d5d6af56b6fa89e20022",
       "awaitingExplanation": true,
-      "stale": false,
+      "stale": true,
       "kernelID": 11098601,
       "originalTitle": "Digit recognizer easy compare"
     },
@@ -5659,7 +5784,7 @@
         "rank": 12,
         "teams": 128,
         "score": "0.98035",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -5694,7 +5819,7 @@
         "rank": 1,
         "teams": 812,
         "score": "1",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -5760,9 +5885,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 1428,
+        "teams": 1419,
         "score": "1",
-        "checked": "2026-12-28T18:16:15Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -5783,7 +5908,7 @@
       "steps": [],
       "fingerprint": "eb3ebe785487825be65dba8da98f5e6d7a88bc526db3b0220578e2f90d8dabb5",
       "awaitingExplanation": true,
-      "stale": true,
+      "stale": false,
       "kernelID": 11792160,
       "originalTitle": "Digit recognizer-v2.0"
     },
@@ -5799,7 +5924,7 @@
         "rank": 36,
         "teams": 4109,
         "score": "0.00044",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -5869,7 +5994,7 @@
         "rank": 36,
         "teams": 4109,
         "score": "0.00044",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -5900,9 +6025,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10105,
+        "teams": 10106,
         "score": "1",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -5939,7 +6064,7 @@
         "rank": 1,
         "teams": 812,
         "score": "1",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -5974,7 +6099,7 @@
         "rank": 36,
         "teams": 4109,
         "score": "0.00044",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -6005,9 +6130,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10105,
+        "teams": 10106,
         "score": "1",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -6044,7 +6169,7 @@
         "rank": 36,
         "teams": 4109,
         "score": "0.00044",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -6079,7 +6204,7 @@
         "rank": 36,
         "teams": 4109,
         "score": "0.00044",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -6153,7 +6278,7 @@
       "fingerprint": "63e2699ca6c5b62338efe58b09b96962d2726696f798499e2219351b488bda8c",
       "summaryEN": "The source contains calls to get_dummies, RandomForestClassifier. Follow the cited cells to trace the pipeline. The leaderboard score belongs to the complete submission.",
       "takeawayEN": "Trace inputs, outputs and data splits in the cited cells, then change one item on the same validation set.",
-      "stale": false
+      "stale": true
     },
     {
       "kernelID": 20617021,
@@ -6167,7 +6292,7 @@
         "rank": 36,
         "teams": 4109,
         "score": "0.00044",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -6198,9 +6323,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10105,
+        "teams": 10106,
         "score": "1",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -6276,7 +6401,7 @@
       ],
       "readingMode": "code",
       "fingerprint": "f3e31b9e3c0e72fe5b4926ca94d937ebe70a08086751e014f3100c8ef7ec51b4",
-      "stale": false
+      "stale": true
     },
     {
       "kernelID": 21003177,
@@ -6288,9 +6413,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10105,
+        "teams": 10106,
         "score": "1",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -6360,7 +6485,7 @@
         "rank": 36,
         "teams": 4109,
         "score": "0.00044",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -6395,7 +6520,7 @@
         "rank": 1,
         "teams": 812,
         "score": "1",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -6569,7 +6694,7 @@
         "rank": 36,
         "teams": 4109,
         "score": "0.00044",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -6766,24 +6891,39 @@
       "steps": [
         {
           "title": "数据处理",
-          "body": "作者结合时长、上传者与主要鸟种标签筛查重复录音，并手动移除部分重复项。",
+          "body": "作者在 2023 竞赛数据上处理样本时，首先将只有单个代表的物种样本拆成 2 份，以确保至少有一个折中该物种同时出现在训练集与验证集。接着手动移除部分重复样本，并按“duration、author、primary_label 都相同”的规则删除重复。后续还用“author + primary_label”过滤了 2023 训练集的重复数据。",
           "reference": "Training Data",
           "source": 0,
-          "bodyEN": "Duration, uploader and primary species labels were used to screen for duplicates. The author removed a subset manually."
+          "bodyEN": "When processing samples from the 2023 competition data, the author first split samples of species with only one representative into 2 splits, so that at least one fold has that species in both train and validation. Next, some duplicates were removed manually, and duplicates were also removed by the rule that two samples share the same duration, author, and primary_label. Later, 2023 training duplicates were also filtered by 'author + primary_label'.",
+          "why": "作者这样做是为了让验证更稳健，减少重复录音造成的泄漏，并保证稀有物种能在交叉验证中被评估。",
+          "whyEN": "The author did this to make validation more robust, reduce leakage from duplicate recordings, and ensure rare species can be evaluated in cross-validation.",
+          "limit": "这些规则依赖元数据，例如 author 和 duration，可能无法覆盖所有真实重复；拆成 2 份的做法也会改变样本量。原文没有给出清理前后的具体收益数值。",
+          "limitEN": "These rules rely on metadata such as author and duration and may miss some true duplicates; splitting single-representative species into 2 also changes sample counts. The original text gives no specific gain numbers for the cleaning.",
+          "titleEN": "Data processing"
         },
         {
           "title": "验证设计",
-          "body": "作者用五折分层交叉验证评估模型，并围绕比赛采用的 cmAP 指标比较实验。",
+          "body": "作者采用 5 折分层交叉验证，并在每个样本上先对每个 5 秒片段取时间上的最大概率，再跨所有样本评估 padded cmAP。作者特别强调，对 padded cmAP 应按折取平均，而不是做 Out Of Fold。原文报告最佳 CV 为 0.9083368282233681，最佳 Public LB 为 0.84444，最佳 Private LB 为 0.76392。",
           "reference": "Validation: Be soft like cmAP",
           "source": 0,
-          "bodyEN": "Models were evaluated with five-fold stratified cross-validation and compared against the competition’s cmAP metric."
+          "bodyEN": "The author used 5-fold stratified cross-validation, taking the maximum probability over time for each 5-second clip of each sample before evaluating padded cmAP across all samples. The author emphasizes that for padded cmAP one should average across folds, not use Out Of Fold. The original text reports best CV 0.9083368282233681, best Public LB 0.84444, and best Private LB 0.76392.",
+          "why": "作者希望验证方式贴近鸟声竞赛的 cmAP 指标，并避免在训练数据与 soundscape 数据之间另行选择阈值等复杂方案。",
+          "whyEN": "The author wanted validation to match the competition's cmAP metric and avoid complicated schemes such as selecting thresholds between training data and soundscape data.",
+          "limit": "CV 与 LB 的绝对数值不同，尽管作者称两者排名相关性较好；原文没有提供系统的折数、种子或相关性统计来验证稳定性。",
+          "limitEN": "CV and LB absolute numbers differ, even though the author says rank correlation was pretty good; the original text does not provide systematic fold/seed or correlation statistics to verify stability.",
+          "titleEN": "Validation design"
         },
         {
           "title": "推理与融合",
-          "body": "把注意力声音事件检测的预测与各时刻的最大预测组合。原文将该调整的增益描述为较小。",
+          "body": "在推理阶段，作者使用了温度式均值变换：`pred = (pred**2).mean(axis=0) ** 0.5`。随后将 Attention SED 概率乘以 0.75，再加上按时间取最大概率并乘以 0.25 的结果。最终提交是 3 个 SED 模型的集成，其中使用了 eca_nfnet_l0、convnext_small 和 convnextv2_tiny 等骨干网络。",
           "reference": "Small inference tricks",
           "source": 0,
-          "bodyEN": "Attention-based sound-event predictions were combined with the maximum prediction over time. The author describes the gain from this adjustment as small."
+          "bodyEN": "At inference, the author applied a temperature-like mean transform: `pred = (pred**2).mean(axis=0) ** 0.5`. Then Attention SED probabilities were multiplied by 0.75 and added to max-timewise probabilities multiplied by 0.25. The final submission was an ensemble of 3 SED models using backbones such as eca_nfnet_l0, convnext_small, and convnextv2_tiny.",
+          "why": "作者在计算资源受限、无法简单堆叠更多网络层的情况下，尝试用这些推理后处理提升输出质量。",
+          "whyEN": "With limited computational resources and without simply stacking more layers, the author tried these inference post-processing steps to improve output quality.",
+          "limit": "作者只说这些技巧带来了边际提升，原文没有报告具体增益数值或单独消融，因此不能量化每一部分的作用；复现时还需匹配各骨干网络的起始学习率等训练设置。",
+          "limitEN": "The author only reports marginal improvements and gives no specific gain numbers or separate ablations, so each component's contribution cannot be quantified; reproduction also needs to match settings such as starting learning rates for each backbone.",
+          "titleEN": "Inference and ensembling"
         }
       ],
       "sources": [
@@ -6812,8 +6952,13 @@
         "en": "Listen to two clips with the same duration and species before calling them duplicates. Assign folds at recording level and save per-species scores before and after cleaning. Then enable inference blending and inspect whether the same species benefit."
       },
       "llmReview": {
-        "lastDeepen": "2026-12-29T01:02:52Z"
-      }
+        "lastDeepen": "2026-12-29T02:11:36Z",
+        "deepenedBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        }
+      },
+      "findings": []
     },
     {
       "id": "w-11537",
@@ -6830,24 +6975,39 @@
       "steps": [
         {
           "title": "验证设计",
-          "body": "不同折的信号强度分布不同。团队比较标准差、能量等统计量，检查为什么某一折表现特别好。",
+          "body": "只使用2024年的 `train_audio` 和伪标注的 `unlabeled_soundscapes` 作为最终训练数据，训练前先丢弃重复音频。作者发现随机 fold0 的得分明显高于其他折，于是计算信号强度统计量 `T = std + var + rms + pwr`，发现 fold0 的统计值偏低，因此集成时使用 fold0 与统计量 `T` 的 0.8 分位，而不是 fold0 到 fold4。`train_audio` 的音频块还会用 Google 鸟鸣分类器过滤：若其最大预测与主标签不符则丢弃该块，若与次标签相符则用次标签替换主标签；同时按 0.5 权重给主标签、其余 0.5 均分给次标签。声景用 Google 分类器与仅用 `train_audio` 训练的最佳模型集成为伪标签，并以 0.05 的系数混入标签中。",
           "reference": "Data/labels preprocessing.",
           "source": 0,
-          "bodyEN": "Signal strengths varied across folds. The team examined standard deviation and energy to explain why one fold was unusually easy."
+          "bodyEN": "The final training data use only 2024 data: `train_audio` and pseudo-labeled `unlabeled_soundscapes`; duplicate audio files are discarded first. The authors noticed that randomly chosen fold0 scored much better than other folds, so they computed the signal-strength statistic `T = std + var + rms + pwr` and found fold0 had lower values; for ensembles they therefore used fold0 plus the 0.8 quantile of `T`, instead of folds0-4. Chunks in `train_audio` are filtered with a Google bird-vocalization classifier: if its max prediction mismatches the primary label, the chunk is dropped; if it matches a secondary label, the secondary label replaces the primary label. Labels are weighted 0.5 for the primary label, with the remaining 0.5 split evenly among secondary labels; soundscapes are pseudo-labeled by an ensemble of the Google classifier and the best models trained only on `train_audio`, and those pseudo labels are added with coefficient 0.05.",
+          "why": "作者想解释折间得分差异并避免模型受噪声大、音量过高的音频影响，同时用分类器清洗和扩展标签，让无标签声景也能参与训练。",
+          "whyEN": "The authors wanted to explain the fold-to-fold score gap, avoid noisy or overly loud audio harming models, and use a classifier to clean and extend labels so that unlabeled soundscapes could also be used for training.",
+          "limit": "原文没有为折统计量策略和 Google 分类器过滤单独报告数值收益；用 Google 分类器伪标签声景、替换次标签以及丢弃符不符块都存在分类器偏差风险，并且上述权重和系数需要与后续 0.05 伪标签系数一并复现。",
+          "limitEN": "The original text reports no isolated numeric gain for the fold-statistic strategy or Google-classifier filtering. Pseudo-labeling soundscapes, replacing labels with secondary labels, and dropping mismatched chunks all risk classifier bias, and the weights and coefficients above must be reproduced together with the later 0.05 pseudo-label coefficient.",
+          "titleEN": "Validation design"
         },
         {
           "title": "输入与训练",
-          "body": "将 10 秒音频转成 128 个 Mel 频带的频谱图，配合预训练的 EfficientNet-B0 等卷积网络识别鸟种。",
+          "body": "模型输入是由两个相邻的5秒块拼接成的10秒块，标签取两块的平均值；这样可以把5秒切块切割到的完整鸣叫或整个鸣叫周期纳入一段输入。梅尔频谱参数为 `n_fft = 1024`、`hop_length = 500`、`n_mels = 128`、`fmin = 40`、`fmax = 15000`、`power = 2`，10秒音频转换为 `1x128x640`。训练使用 `efficientnet_b0` 和 `regnety_008`（均为 ImageNet 预训练）、CrossEntropyLoss、AdamW、CosineAnnealingLR，初始学习率 1e-3...3e-3，训练 7–12 epochs，batch size = 96；单个模型在 Kaggle P100 上训练至多 2 小时。数据增强包括随机音频段、XY masking 和 horizontal cutmix，音频按 X 秒切段时尝试了 `X = {20, 30, 60}`，以平衡 `train_audio` 与 `unlabeled_soundscapes`；过短的音频采用 cyclic padding。",
           "reference": "Model input",
           "source": 0,
-          "bodyEN": "Ten seconds of audio were converted into a 128-band Mel spectrogram. Pretrained convolutional models including EfficientNet-B0 then recognized species."
+          "bodyEN": "The model input is a 10-second chunk made of two adjacent 5-second chunks, with labels averaged; this lets one input cover full chirps or chirp periods that a 5-second crop might split. Mel parameters are `n_fft = 1024`, `hop_length = 500`, `n_mels = 128`, `fmin = 40`, `fmax = 15000`, and `power = 2`, producing `1x128x640` for 10 seconds. Training uses `efficientnet_b0` and `regnety_008` pretrained on ImageNet, CrossEntropyLoss, AdamW, CosineAnnealingLR, initial learning rate 1e-3...3e-3, 7–12 epochs, and batch size = 96; one model trains for up to 2 hours on a Kaggle P100. Augmentations are random audio segment, XY masking, and horizontal cutmix. Audio is divided into X-second segments with `X = {20, 30, 60}` to balance `train_audio` and `unlabeled_soundscapes`, and too-short audio uses cyclic padding.",
+          "why": "10秒上下文用于完整覆盖鸟鸣周期，随机片段和两种掩码/cutmix 用于增强多样性，分段则缓解 `train_audio` 小文件多、声景大文件少带来的长度不均衡。",
+          "whyEN": "The 10-second context aims to cover full bird-call periods; random segments and masking/cutmix add diversity; segmentation addresses the imbalance between many small `train_audio` files and few large soundscape files.",
+          "limit": "原文说明 BCE 显著差于 CE，因此这里只用 CE，但推理时改用 sigmoid 会带来噪声，后续需依赖平均与 `min()` 集成缓解。训练只在 Kaggle kernel 上完成，未尝试更大模型；`X = {20, 30, 60}` 的对比只描述为大 步长下的 epoch 数不同，并未给出各 X 的独立得分。",
+          "limitEN": "The authors report that BCE is significantly worse than CE, so only CE is used; however, switching to sigmoid at inference adds noise, which later relies on averaging and `min()` ensembling. Training was done only on Kaggle kernels and larger models were not explored; the `X = {20, 30, 60}` comparison is only described as changing the epoch count, with no independent score for each X.",
+          "titleEN": "Input and training"
         },
         {
           "title": "推理与复现",
-          "body": "作者提供了多种融合及耗时对照。先跑公开推理 Notebook 的单模型，再复现均值融合，分别记录耗时和榜分。",
+          "body": "推理时对块 n 取10秒输入：本块5秒，加前后各2.5秒，并对块结果做平均；模型训练时 logits 经 softmax，推理时却使用 sigmoid。集成采用 `min()` 归约，因为 CE 训练模型配 sigmoid 会产生噪声，`min()` 可压低不确定预测。最终提交由6个 `efficientnet_b0` 模型按 `min` 集成，另比较了3个 `efficientnet_b0` 与3个 `regnety_008` 的集成方式。推理优化包括用 OpenVINO 编译固定输入、用 joblib 并行计算梅尔频谱并把频谱留在内存中：单个模型在 Kaggle CPU kernel 上处理全部测试数据约18分钟，含频谱生成的6模型集成约2小时。原文还报告最终流水线基线为 private 0.544028、public 0.599798，逐步改进后入选的 6 个 `efficientnet_b0` 的 min 集成达到 private 0.689146、public 0.738566。",
           "reference": "Main steps to success",
           "source": 0,
-          "bodyEN": "The writeup compares ensembles and inference time. Start with one public inference model, then reproduce mean blending while recording runtime and score separately."
+          "bodyEN": "At inference, chunk n uses 10 seconds: its own 5 seconds plus 2.5 seconds before and after, and chunk predictions are averaged; models train with softmax on logits but infer with sigmoid. Ensembling uses `min()` reduction because sigmoid predictions from CE-trained models are noisy and `min()` lowers uncertain predictions. The selected submission is a `min` ensemble of six `efficientnet_b0` models; the authors also compared mean ensembles combining three `efficientnet_b0` and three `regnety_008` models. Inference optimization uses OpenVINO compilation for fixed input, joblib-parallel mel-spectrogram computation, and stores all spectrograms in RAM: one model processes all test data in ~18 minutes on a Kaggle CPU kernel, and the six-model ensemble including spectrogram creation takes ~2 hours. The original reports a baseline of private 0.544028 and public 0.599798, while the selected `min` ensemble of six `efficientnet_b0` models reaches private 0.689146 and public 0.738566.",
+          "why": "使用 sigmoid 并配合块平均和 `min()` 集成是为了在 CE 训练下降低不确定预测的噪声；OpenVINO、并行频谱和内存缓存是为在有限 CPU 推理时间内完成多模型集成。",
+          "whyEN": "Sigmoid with chunk averaging and `min()` ensembling is intended to suppress noisy, uncertain predictions from CE-trained models; OpenVINO, parallel spectrogram computation, and memory caching make the multi-model ensemble feasible within limited CPU inference time.",
+          "limit": "`min()` 的收益只在作者报告中体现，且原文没有给出其单独的数值证明；推理图和后续流程需要固定输入形状和内存管理才能复现约18分钟/模型与约2小时的耗时。提交使用6个 `efficientnet_b0` 的 `min()` 集成，而3+3的 `regnety` 组合按 mean 处理，二者不要混淆。",
+          "limitEN": "The gain from `min()` is only described by the authors, without an isolated numeric proof; reproducing ~18 minutes per model and ~2 hours for the ensemble requires matching the fixed input shape and memory handling. The submission uses a `min()` ensemble of six `efficientnet_b0` models, whereas the 3+3 `regnety` combination is reported as a mean, so the two should not be conflated.",
+          "titleEN": "Inference and reproducibility"
         }
       ],
       "sources": [
@@ -6880,8 +7040,95 @@
         "en": "Align a soundscape with the model’s time-indexed predictions. Listen to one confident call and one background segment. Pseudo-labels come from a model that can mistake noise for a bird. Hold training epochs and validation recordings fixed, toggle pseudo-labels, and track quiet-segment false positives alongside per-species AUC."
       },
       "llmReview": {
-        "lastDeepen": "2026-12-29T01:02:52Z"
-      }
+        "lastDeepen": "2026-12-29T02:11:36Z",
+        "deepenedBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        }
+      },
+      "findings": [
+        {
+          "claim": "从基线出发，依次加入推理端 sigmoid、随机5秒块、XY masking、horizontal cutmix、声景伪标签、60秒分段、次标签、Google 分类器过滤、10秒输入和6个模型集成后，private/public 分数从 0.544028/0.599798 提升到 0.689146/0.738566。",
+          "claimEN": "Starting from the baseline, adding inference-time sigmoid, random 5-second chunks, XY masking, horizontal cutmix, soundscape pseudo labels, 60-second segmentation, secondary labels, Google-classifier filtering, 10-second input, and a six-model ensemble raises private/public scores from 0.544028/0.599798 to 0.689146/0.738566.",
+          "setup": "以 `efficientnet_b0`、CEloss、推理 softmax、每个文件前5秒及去重后的 `train_audio` fold0 为基线，逐项比较各改动后的私有与公开分数。",
+          "setupEN": "Baseline uses `efficientnet_b0`, CEloss, softmax at inference, the first 5 seconds of each file, and deduplicated `train_audio` fold0; each change is compared by private and public scores.",
+          "reference": "### baseline",
+          "source": 0,
+          "caveat": "这是逐步对照表，不是严格的单变量消融；public 与 private 分数相关系数为 0.96，但未报告折数、种子或标准误。",
+          "caveatEN": "This is a sequential comparison table rather than a strict single-variable ablation; public/private correlation is 0.96, but fold count, seeds, and standard errors are not reported."
+        },
+        {
+          "claim": "最终的6个 `efficientnet_b0` 的 min 集成在 private 上为 0.689146、public 上为 0.738566，高于 mean[min(3 `efficientnet_b0`), min(3 `regnety`)] 的 0.691749/0.733836 这一组在 public 上较低，但 private 反而更高，说明两种集成差异并非一致。",
+          "claimEN": "The final `min` ensemble of six `efficientnet_b0` models reaches private 0.689146 and public 0.738566, compared with 0.691749/0.733836 for mean[min(3 `efficientnet_b0`), min(3 `regnety`)]; the latter is lower on public but higher on private, so the comparison is not consistent.",
+          "setup": "比较6个 `efficientnet_b0` 的 min 集成、3个 `efficientnet_b0` 与3个 `regnety` 的 mean 集成、以及 mean[min(3 `efficientnet_b0`), min(3 `regnety`)] 在 private 和 public 上的分数。",
+          "setupEN": "Compares the `min` ensemble of six `efficientnet_b0`, the mean ensemble of three `efficientnet_b0` plus three `regnety`, and mean[min(3 `efficientnet_b0`), min(3 `regnety`)] on private and public scores.",
+          "reference": "### baseline",
+          "source": 0,
+          "caveat": "原文只报告 single public/private 数值，没有报告折数、种子或标准误；public 与 private 分数相关系数为 0.96。",
+          "caveatEN": "Only single public/private values are reported, with no fold count, seeds, or standard errors; public/private score correlation is 0.96.",
+          "chart": {
+            "kind": "bar",
+            "unit": "ROC AUC",
+            "better": "higher",
+            "labels": [
+              {
+                "zh": "6个efficientnet_b0 min",
+                "en": "min 6 `efficientnet_b0`"
+              },
+              {
+                "zh": "3 efficientnet_b0 + 3 regnety mean",
+                "en": "mean[3 `efficientnet_b0`, 3 `regnety`]"
+              },
+              {
+                "zh": "min(3 efficientnet_b0), min(3 regnety) mean",
+                "en": "mean[min(3 `efficientnet_b0`), min(3 `regnety`)]"
+              }
+            ],
+            "series": [
+              {
+                "name": {
+                  "zh": "Private",
+                  "en": "Private"
+                },
+                "values": [
+                  {
+                    "text": "0.689146",
+                    "value": 0.689146
+                  },
+                  {
+                    "text": "0.690391",
+                    "value": 0.690391
+                  },
+                  {
+                    "text": "0.691749",
+                    "value": 0.691749
+                  }
+                ]
+              },
+              {
+                "name": {
+                  "zh": "Public",
+                  "en": "Public"
+                },
+                "values": [
+                  {
+                    "text": "0.738566",
+                    "value": 0.738566
+                  },
+                  {
+                    "text": "0.729178",
+                    "value": 0.729178
+                  },
+                  {
+                    "text": "0.733836",
+                    "value": 0.733836
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "w-115849",
@@ -9278,7 +9525,7 @@
         "rank": 1,
         "teams": 3734,
         "score": "0.96318",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -9348,7 +9595,7 @@
         "rank": 3,
         "teams": 3543,
         "score": "87.22",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -9668,7 +9915,7 @@
         "rank": 1,
         "teams": 3543,
         "score": "91.25",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -9896,7 +10143,7 @@
         "rank": 1,
         "teams": 4923,
         "score": "72.56",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -10161,7 +10408,7 @@
         "rank": 2,
         "teams": 3543,
         "score": "90.00",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -10465,7 +10712,7 @@
         "rank": 3,
         "teams": 4923,
         "score": "59.30",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -10981,7 +11228,7 @@
         "rank": 2,
         "teams": 3768,
         "score": "0.95006",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -11188,7 +11435,7 @@
         "rank": 2,
         "teams": 4923,
         "score": "71.16",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -11233,7 +11480,7 @@
         "rank": 1,
         "teams": 7275,
         "score": "0.509",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -11278,7 +11525,7 @@
         "rank": 2,
         "teams": 7275,
         "score": "0.486",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -11321,7 +11568,7 @@
         "rank": 3,
         "teams": 7275,
         "score": "0.473",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -11544,7 +11791,7 @@
         "rank": 3,
         "teams": 7139,
         "score": "0.22",
-        "checked": "2026-12-29T02:00:34Z"
+        "checked": "2026-12-29T02:11:36Z"
       },
       "sources": [
         {
@@ -12350,24 +12597,39 @@
       "steps": [
         {
           "title": "验证设计",
-          "body": "按 GameId 做 5 折 GroupKFold，验证时仅评估 2018 赛季样本。作者报告该设置与公开榜相关性较好。",
+          "body": "作者采用 5-fold GroupKFold，按 GameId 分组，但验证折只保留 2018 年数据，同时在训练中包含 2017 年数据。为了配合最终提交的 bagging，每个验证折又用不同随机种子重复 4 次 bagging，因此 CV 是 5 折、每折 4 个 bag 的结构。作者报告这种 CV 与 public LB 有很强的相关性，并提到 2018 年数据与 2019 年数据比 2017 年更相似。",
           "reference": "CV",
           "source": 0,
-          "bodyEN": "They used five-fold GroupKFold by GameId and evaluated only 2018-season examples during validation. The authors reported good agreement with the public board."
+          "bodyEN": "The authors used 5-fold GroupKFold grouped by GameId, but restricted validation folds to 2018 data while keeping 2017 data in training. To match the bagging used for the final submission, each validation fold was bagged 4 times with different random seeds, so the CV consists of 5 folds with 4 bags per fold. The authors report a very strong correlation between this CV and public LB and note that 2018 data is more similar to 2019 data than 2017 data.",
+          "why": "把验证集限制在 2018 年并保留 2017 年用于训练，是为了更贴近 public LB 的 2019 年数据分布，同时利用 2017 年数据带来的训练收益；多 bag 验证则减少随机种子带来的波动。",
+          "whyEN": "Restricting validation to 2018 while keeping 2017 in training is intended to better match the 2019 public LB distribution while still using 2017 data for training; multi-bag validation reduces variance from random seeds.",
+          "limit": "该 CV 只基于 2018 年验证折，不能直接证明对 2019 年 private LB 的泛化；作者也说明 2019 数据仅在 private rerun 中加入训练。5 折 × 4 bag 的配置来自作者报告，复现时若改变分组方式、年份过滤或 bag 数量，CV 与 LB 的相关性可能不同。",
+          "limitEN": "This CV is based only on 2018 validation folds and does not directly establish generalization to the 2019 private LB; the authors note that 2019 data was added to training only in the private rerun. The 5-fold × 4-bag setup is as reported; changing grouping, year filtering, or bag count may alter the CV–LB correlation.",
+          "titleEN": "Validation Design"
         },
         {
           "title": "数据处理",
-          "body": "同一次跑动包含攻守双方的多名球员。构造相对位置时保持跑动方向一致，让表示可在回合之间比较。",
+          "body": "作者把每档冲球统一调整为从左向右，并在训练时把目标裁剪到 -30 到 50。X、Y 和 Dir 不需要其他调整，但 S 和 A 存在时间帧不一致问题：S 被替换为 Dis * 10，A 则乘以 (Dis / S) / 0.1 以按类似方式缩放。作者指出 2017 年数据中 A 似乎存在某种泄漏，调整后 A 的信号很小，可以直接丢弃。由于模型依赖相对特征，作者没有再做其他标准化。",
           "reference": "Data processing",
           "source": 0,
-          "bodyEN": "Each rushing play contains several offensive and defensive players. A consistent running direction makes relative positions comparable across plays."
+          "bodyEN": "The authors orient every rushing play from left to right and clip the training target to -30 and 50. X, Y, and Dir need no other adjustment, but S and A have frame-timing issues: S is replaced with Dis * 10, and A is multiplied by (Dis / S) / 0.1 to scale it similarly. The authors note that A appears to have some form of leak in 2017 data; after adjustment it has only a tiny signal and can be dropped. Because the model relies on relative features, no other standardization is applied.",
+          "why": "统一方向与裁剪目标使不同档次的冲球可比并限制极端目标；用 Dis 重写 S、对 A 做近似缩放，是为了修正不同档次时间帧不一致带来的速度与加速度失真，并降低 2017 年 A 泄漏的影响。",
+          "whyEN": "Orienting plays and clipping targets makes rushing plays comparable and limits extreme targets; rewriting S with Dis and scaling A addresses timing inconsistencies in speed and acceleration and reduces the impact of the 2017 A leak.",
+          "limit": "目标裁剪会改变极端推进档的监督信号；S 和 A 的调整是基于作者经验的近似，并非原始测量值。A 的泄漏问题只在 2017 年数据中被作者提及，复现时若未做同样处理，可能得到不同结果；作者没有验证这些处理各自的收益。",
+          "limitEN": "Target clipping changes supervision for extreme rushing plays; the S and A adjustments are empirical approximations rather than original measurements. The A leak is mentioned only for 2017 data, and reproducing without the same treatment may give different results; the authors do not validate the benefit of each processing choice separately.",
+          "titleEN": "Data Processing"
         },
         {
           "title": "推理与复现",
-          "body": "对横坐标方向以外的横场 Y 轴做镜像，并同步变换派生特征。分别预测原始与镜像阵形再融合。",
+          "body": "作者对 Y 坐标加入镜像增强和 TTA：训练时以 50% 概率翻转 Y 坐标及所有随之产生的相对特征；推理时对翻转与未翻转的预测做 50-50 混合。其依据是假设在镜像世界中同样的冲球会得到相同结果。该做法与前述训练和推理流程配合使用，作者报告它“效果很好”。",
           "reference": "Augmentation & TTA",
           "source": 0,
-          "bodyEN": "They reflected the sideline-to-sideline Y axis and adjusted derived features consistently. Predictions from the original and mirrored formations were blended."
+          "bodyEN": "The authors add mirror augmentation and TTA on the Y coordinate: during training they flip Y and all corresponding relative features with 50% probability, and during inference they blend flipped and non-flipped predictions 50-50. The assumption is that the same rushing outcome would occur in a mirrored world. This is used with the training and inference pipeline described above, and the authors report that it worked really well.",
+          "why": "冲球结果不应因左右镜像而改变，翻转 Y 及相对特征可以把这种对称性作为数据增强和测试时集成，减少模型对绝对左右位置的依赖。",
+          "whyEN": "Rushing outcomes should not change under left-right mirroring, so flipping Y and relative features provides symmetry-based augmentation and test-time ensembling, reducing reliance on absolute left-right position.",
+          "limit": "原文没有给出加入该增强/TTA 前后的具体分数对比，因此不能据此量化收益。复现时必须同时翻转 Y 以及所有由 Y 派生的相对特征，并保证推理混合比例一致；作者假设镜像后结果相同，但原文未单独验证这一假设。",
+          "limitEN": "The write-up gives no specific before/after score comparison for this augmentation/TTA, so the benefit cannot be quantified from it. Reproduction must flip Y and all relative features derived from Y together and keep the inference blend ratio consistent; the authors assume mirrored outcomes are identical but do not validate that assumption separately.",
+          "titleEN": "Inference & Reproduction"
         }
       ],
       "sources": [
@@ -12396,8 +12658,54 @@
         "en": "Plot the ball carrier and nearest defender before and after reflection. Their distance should stay constant while lateral velocity changes sign. Check these invariants first, then compare cumulative predictions from original, mirrored and blended inputs."
       },
       "llmReview": {
-        "lastDeepen": "2026-12-29T01:02:52Z"
-      }
+        "lastDeepen": "2026-12-29T02:11:36Z",
+        "deepenedBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        }
+      },
+      "findings": [
+        {
+          "claim": "最终 2018 年验证 CV 约为 0.012150，作者估计理论 public LB 分数低于 0.01200。",
+          "claimEN": "The final 2018 validation CV was around 0.012150, and the authors estimated a theoretical public LB score below 0.01200.",
+          "setup": "使用 5-fold GroupKFold（按 GameId）且验证折只取 2018 年数据；CV 为 5 折、每折 4 个 bag。作者在 CV 与 LB 相关性图中估计理论 public LB。",
+          "setupEN": "Validation used 5-fold GroupKFold by GameId with validation folds restricted to 2018 data; the CV was 5 folds with 4 bags per fold. The theoretical public LB was estimated from the CV–LB correlation plot.",
+          "reference": "###CV",
+          "source": 0,
+          "caveat": "0.012150 是最终 2018 年 CV，低于 0.01200 是作者对未提交模型的估计而非实测 LB。",
+          "caveatEN": "0.012150 is the final 2018 CV, while below 0.01200 is the authors' estimate for unsubmitted models rather than an observed LB score."
+        },
+        {
+          "claim": "只使用冲球手和防守球员、忽略 10 名进攻球员的模型，public LB 已接近 0.013。",
+          "claimEN": "A model using only the rusher and defenders, ignoring the 10 other offensive players, already reached close to 0.013 on public LB.",
+          "setup": "模型仅围绕冲球手和防守球员构建，不使用 10 名进攻球员的数据；作者报告此时 public LB 已接近 0.013。",
+          "setupEN": "The model was built around the rusher and defenders only, without data from the 10 other offensive players; the authors report public LB was already close to 0.013.",
+          "reference": "###Solution motivation",
+          "source": 0,
+          "caveat": "原文未给出该模型的精确 LB 数值、CV 数值或与完整模型的严格消融对比。",
+          "caveatEN": "The write-up does not give the exact LB score, CV score, or a strict ablation against the full model."
+        },
+        {
+          "claim": "最终两个提交的 public LB 分别为 0.01205 和 0.01201。",
+          "claimEN": "The two final submissions had public LB scores of 0.01205 and 0.01201.",
+          "setup": "第一个提交是在 8 折上拟合的最佳模型，按 CV 选择最佳 epoch，训练使用 2018 和 2019 年数据（rerun 中仅 2018 年进入 public LB）；第二个提交用全部数据并以固定 epoch 拟合，不使用早停。",
+          "setupEN": "The first submission was the best model fitted on an 8-fold setup with epochs selected by CV, using 2018 and 2019 data (only 2018 in public LB during the rerun); the second submission used all data with fixed epochs and no early stopping.",
+          "reference": "###Final subs",
+          "source": 0,
+          "caveat": "这两个是 public LB 分数；作者未报告对应的最终 CV 或 private LB 分数。",
+          "caveatEN": "These are public LB scores; the authors do not report corresponding final CV or private LB scores."
+        },
+        {
+          "claim": "最终提交各拟合 8 个模型，总运行时间低于 8500 秒。",
+          "claimEN": "Each final submission fitted 8 models, with total runtime below 8500 seconds.",
+          "setup": "在 Kaggle kernel 的 2 CPU、4 核（2 实核加 2 虚拟核）环境中，禁用 Python 多线程与多进程，按 bag 级手动并行，以同时拟合 4 个模型；每个最终提交拟合 8 个模型。",
+          "setupEN": "On a Kaggle kernel with 2 CPUs and 4 cores (2 physical plus 2 virtual), Python multithreading and multiprocessing were disabled and manual bag-level multiprocessing was used to fit 4 models at once; each final submission fitted 8 models.",
+          "reference": "###Code optimization",
+          "source": 0,
+          "caveat": "该数值是作者内核环境下的总运行时间，硬件、并发方式和模型数量不同会改变耗时。",
+          "caveatEN": "This runtime is from the authors' kernel environment; different hardware, concurrency, or model count would change it."
+        }
+      ]
     }
   ],
   "comparisons": [
