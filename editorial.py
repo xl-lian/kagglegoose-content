@@ -510,7 +510,7 @@ class Editor:
         def deepened(doc, text, notebook):
             return deepen_result(doc, text, notebook, item["steps"])
 
-        result = self.ask("openai", DEEPEN, document, deepened, 8000)
+        result = self.ask("deepseek", DEEPEN, document, deepened, 8000)
         if result is None:
             return
         value, writer = result
@@ -536,7 +536,7 @@ class Editor:
             if not decision["selected"]:
                 mark_index(item)
                 return
-        result = self.ask("openai", WRITE, document, lesson_result, 8000)
+        result = self.ask("deepseek", WRITE, document, lesson_result, 8000)
         if result is None:
             return
         lesson, writer = result

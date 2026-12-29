@@ -15,7 +15,7 @@ gh secret set DEEPSEEK_API_KEY --repo xl-lian/kagglegoose-content
 gh secret set OPENAI_API_KEY --repo xl-lian/kagglegoose-content
 ```
 
-两项都配置时，DeepSeek 阅读已核验来源，筛选具有可复现步骤的方案；OpenAI 为入选方案撰写中英讲解和复现实验。只配一家时由该服务完成两步。默认模型分别为 `deepseek-v4-flash`、`gpt-6.2-sol`，可用同名仓库变量 `DEEPSEEK_MODEL` 和 `OPENAI_MODEL` 覆盖。两个服务各用自己的官方 HTTPS 接口。模型故障或引用验证失败时可切换另一家，每次运行最多为讲解发起 8 次模型请求，费用计入提供密钥的账号。
+默认由 DeepSeek 阅读已核验来源，筛选具有可复现步骤的方案，并为入选方案撰写中英讲解和复现实验。两项都配置时，OpenAI 只在 DeepSeek 失败时备用；只配一家时由该服务完成全部步骤。默认模型分别为 `deepseek-v4-flash`、`gpt-6.2-sol`，可用同名仓库变量 `DEEPSEEK_MODEL` 和 `OPENAI_MODEL` 覆盖。两个服务各用自己的官方 HTTPS 接口。每次运行最多为讲解发起 8 次模型请求，费用计入提供密钥的账号。
 
 每步必须给出原文章节或代码单元及可在其中匹配的原文摘录。验证通过后才发布总结。原文指纹、筛选结果及采用的服务与模型随目录保存。未入选条目保留已验分索引；网络失败或当轮预算用完的条目留待后续处理。已有完整讲解继续保留，待讲解记录与已有源码导读都可进入筛选队列。
 

@@ -122,7 +122,7 @@ class EditorialTests(unittest.TestCase):
 
     def test_both_providers_and_independent_leaderboard(self):
         for keys, expected in [
-            (KEYS, ["deepseek", "openai"]),
+            (KEYS, ["deepseek", "deepseek"]),
             ({"openai": KEYS["openai"]}, ["openai", "openai"]),
             ({"deepseek": KEYS["deepseek"]}, ["deepseek", "deepseek"]),
         ]:
@@ -388,7 +388,7 @@ class FindingTests(unittest.TestCase):
         self.assertEqual(item["steps"][1]["titleEN"], "Results")
         self.assertEqual(item["steps"][1]["whyEN"], "Fit on training folds.")
         self.assertEqual(len(item["findings"]), 1)
-        self.assertEqual(item["llmReview"]["deepenedBy"]["provider"], "openai")
+        self.assertEqual(item["llmReview"]["deepenedBy"]["provider"], "deepseek")
         with contextlib.redirect_stdout(io.StringIO()):
             enrich({item["id"]: item}, {"comp": COMP}, lambda _: REPORT, "later", editor)
         self.assertEqual(transport.call_count, 1)
