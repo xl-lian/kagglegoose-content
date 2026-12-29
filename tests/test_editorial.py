@@ -16,6 +16,7 @@ from editorial import (
     SCREEN,
     bind_references,
     source_blocks,
+    step_blocks,
     lesson_result,
     appears,
     copied_decimals,
@@ -107,8 +108,8 @@ def finding(**chart):
 
 def write(*findings):
     doc = copy.deepcopy(LESSON)
-    for step, ref in zip(doc["steps"], ("## Setup", "## Results")):
-        step.update(reference=ref, quote=REPORT.split(ref + "\n")[1][:12])
+    for number, (step, ref) in enumerate(zip(doc["steps"], ("## Setup", "## Results")), 1):
+        step.update(evidenceID=number, reference=ref, quote=REPORT.split(ref + "\n")[1][:12])
     doc["findings"] = list(findings)
     return doc
 
@@ -420,3 +421,83 @@ class FindingTests(unittest.TestCase):
             enrich(waiting, {"comp": COMP}, lambda l: REPORT if l is item else RAW, "later", Editor(KEYS, transport, 8))
         self.assertEqual(item["findings"], [])
         self.assertEqual(transport.call_count, 8)
+
+
+class SectionTests(unittest.TestCase):
+    """Published steps name their section loosely; these are the forms found in real writeups."""
+
+    WRITEUP = (
+        "Hello everyone.\n"
+        "**Model Training**\nTrained for ten epochs.\n"
+        "###CV\nFive folds by group.\n"
+        "# 2.1 Pair Construction &amp; Merge\nPairs come from retrieval.\n"
+        "## Details\nThe top 20 neighbours are kept.\n"
+        "# Validation: Be soft, do not be hard\nPadded cmAP.\n"
+        "# Data\nThe first corpus.\n"
+        "# Data augmentation\nMixup is used.\n"
+        "Read **this** and #1 is ordinary text."
+    )
+
+    def passages(self, reference):
+        blocks = source_blocks(self.WRITEUP, False)
+        return [blocks[i]["passage"].split("\n")[0] for i in step_blocks(reference, blocks)]
+
+    def test_published_names_find_their_section(self):
+        for reference, first in (
+            ("CV", "Five folds by group."),
+            ("Model Training", "Trained for ten epochs."),
+            ("Validation: Be soft", "Padded cmAP."),
+            ("## Data", "The first corpus."),
+        ):
+            self.assertEqual(self.passages(reference), [first])
+        self.assertEqual(
+            self.passages("Pair Construction & Merge"),
+            ["Pairs come from retrieval.", "The top 20 neighbours are kept."],
+        )
+
+    def test_unknown_or_ambiguous_names_find_nothing(self):
+        self.assertEqual(self.passages("Ensembling"), [])
+        self.assertEqual(self.passages("Valid"), [])
+        blocks = source_blocks("# Model one\nFirst model.\n# Model two\nSecond model.", False)
+        self.assertEqual(step_blocks("Model", blocks), [])
+
+    def test_every_block_can_be_cited(self):
+        for block in source_blocks(self.WRITEUP, False).values():
+            part = {"reference": block["reference"], "quote": block["passage"][:180]}
+            self.assertTrue(cited(part, self.WRITEUP, False), block)
+
+    def deepen(self, *references, choose):
+        item = copy.deepcopy(ITEM)
+        item.pop("awaitingExplanation")
+        item["fingerprint"] = hashlib.sha256(self.WRITEUP.encode()).hexdigest()
+        item["evidence"] = {"kind": "final", "rank": 2}
+        item["steps"] = [dict(title=r, body="短。", reference=r, source=0) for r in references]
+
+        def answer(provider, prompt, document, tokens):
+            detail = write()
+            for step, published in zip(detail["steps"], document["lesson"]["steps"]):
+                step["evidenceID"] = choose(published["evidenceIDs"])
+            return bind_references(detail, source_blocks(document["source"], False), False)
+
+        transport = Mock(side_effect=answer)
+        with contextlib.redirect_stdout(io.StringIO()) as log:
+            enrich({item["id"]: item}, {"comp": COMP}, lambda _: self.WRITEUP, "now",
+                   Editor({"deepseek": KEYS["deepseek"]}, transport, 8))
+        return item, transport, log.getvalue()
+
+    def test_a_subsection_supports_its_step(self):
+        item, _, _ = self.deepen("CV", "Pair Construction & Merge", choose=lambda ids: ids[-1])
+        self.assertEqual(item["findings"], [])
+        self.assertEqual(item["steps"][1]["reference"], "Pair Construction & Merge")
+        self.assertEqual(item["steps"][1]["whyEN"], "Fit on training folds.")
+
+    def test_another_section_is_refused(self):
+        item, _, log = self.deepen("CV", "Model Training", choose=lambda ids: ids[0] + 1)
+        self.assertNotIn("findings", item)
+        self.assertIn("Step 1 cites a passage outside its section", log)
+
+    def test_a_lost_section_spends_no_request(self):
+        item, transport, log = self.deepen("CV", "Ensembling", choose=lambda ids: ids[0])
+        self.assertEqual(transport.call_count, 0)
+        self.assertNotIn("findings", item)
+        self.assertIn("Ensembling", log)
