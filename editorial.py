@@ -736,14 +736,28 @@ def enrich(lessons, competitions, load, now, editor=None):
     def exhausted(floor=0):
         return editor.remaining <= floor or len(editor.disabled) == len(editor.providers)
 
-    for item in queue[: editor.remaining]:
-        if exhausted(reserve):
-            break
-        attempt(item, editor.review, "lastAttempt")
-    for item in earlier[: editor.remaining]:
-        if exhausted():
-            break
-        attempt(item, editor.deepen, "lastDeepen")
+    waiting = queue[: editor.remaining]
+
+    def write_lessons(kept):
+        while waiting and not exhausted(kept):
+            # Screening and writing are one request each, and either may fall back once per service.
+            stages = 1 if waiting[0].get("llmReview", {}).get("status") == "selected" else 2
+            most = stages * (len(editor.providers) - len(editor.disabled))
+            if kept and editor.remaining - most < kept:
+                break
+            attempt(waiting.pop(0), editor.review, "lastAttempt")
+
+    def add_detail(items):
+        for item in items:
+            if exhausted():
+                break
+            attempt(item, editor.deepen, "lastDeepen")
+
+    # New lessons first, without touching the reserve; whatever is left over goes back to them.
+    write_lessons(reserve)
+    add_detail(earlier[:reserve])
+    write_lessons(0)
+    add_detail(earlier[reserve:][: editor.remaining])
     print(
         f"LLM editorial queue: {len(queue)} candidates; {sum(l.get('llmReview',{}).get('status')=='published' for l in queue)} published this run; "
         f"{sum('findings' in l for l in earlier)} of {len(earlier)} earlier lessons gained findings.",

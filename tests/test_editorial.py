@@ -261,6 +261,54 @@ class EditorialTests(unittest.TestCase):
             self.assertTrue(changed[0]["awaitingExplanation"])
 
 
+class BudgetTests(unittest.TestCase):
+    def run_queue(self, new, earlier, keys, budget=8, answer=None):
+        """Which lessons were reviewed and deepened, in order, and the requests spent."""
+        lessons, calls = {}, []
+        for n in range(new):
+            lessons[f"k-{n}"] = dict(copy.deepcopy(ITEM), id=f"k-{n}")
+        for n in range(earlier):
+            item = dict(copy.deepcopy(ITEM), id=f"w-{n}", evidence={"kind": "final", "rank": 2})
+            item.pop("awaitingExplanation")
+            item["fingerprint"] = hashlib.sha256(REPORT.encode()).hexdigest()
+            item["steps"] = [
+                dict(title=r, body="短。", reference=r, source=0) for r in ("Setup", "Results")
+            ]
+            lessons[item["id"]] = item
+
+        def reply(provider, prompt, document, tokens):
+            calls.append(document["id"])
+            if answer:
+                return answer(prompt)
+            if prompt == SCREEN:
+                return YES
+            return write() if document["id"].startswith("w-") else LESSON
+
+        load = lambda item: REPORT if item["id"].startswith("w-") else RAW
+        with contextlib.redirect_stdout(io.StringIO()):
+            enrich(lessons, {"comp": COMP}, load, "now", Editor(keys, reply, budget))
+        return lessons, calls
+
+    ONE = {"deepseek": KEYS["deepseek"]}
+
+    def test_the_last_earlier_lesson_gets_its_turn(self):
+        lessons, calls = self.run_queue(12, 1, self.ONE)
+        self.assertIn("findings", lessons["w-0"])
+        self.assertEqual(len(calls), 8)
+
+    def test_fallbacks_do_not_use_up_the_reserve(self):
+        for keys in (self.ONE, KEYS):
+            _, calls = self.run_queue(12, 3, keys, answer=lambda prompt: {})
+            self.assertTrue(any(c.startswith("w-") for c in calls))
+            self.assertEqual(len(calls), 8)
+
+    def test_leftover_requests_are_not_wasted(self):
+        lessons, calls = self.run_queue(0, 5, self.ONE)
+        self.assertEqual(sum("findings" in l for l in lessons.values()), 5)
+        _, calls = self.run_queue(12, 0, self.ONE, budget=7)
+        self.assertEqual(len(calls), 7)
+
+
 class BriefTests(unittest.TestCase):
     SOURCE = "# Description\nPredict breast cancer progression from the first 99 days."
 
