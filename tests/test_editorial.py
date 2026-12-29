@@ -19,7 +19,8 @@ from editorial import (
     step_blocks,
     lesson_result,
     appears,
-    copied_decimals,
+    figure,
+    invented_decimals,
 )
 from kaggle_web import SourceUnavailable
 from refresh import sync_one
@@ -410,8 +411,17 @@ class FindingTests(unittest.TestCase):
         self.assertTrue(appears("668,665", "rows: 668,665 train"))
         self.assertFalse(appears("665", "rows: 668,665 train"))
         self.assertFalse(appears("1", "gain 1.62u"))
-        self.assertTrue(copied_decimals("伪标签让堆叠下降 −0.13u。", REPORT))
-        self.assertFalse(copied_decimals("Pseudo-labels added 0.13u.", REPORT))
+        self.assertEqual(invented_decimals("伪标签让堆叠下降 −0.13u。", REPORT), [])
+        self.assertEqual(invented_decimals("Pseudo-labels added 0.13u.", REPORT), ["0.13"])
+
+    def test_a_dropped_leading_zero_is_the_same_number(self):
+        source = "scores .92687 public / 0.92546 private, a change of -.004, over 10.927 hours."
+        for number in ("0.92687", ".92687", "0.92546", ".92546", "-0.004", "-.004", "10.927"):
+            self.assertTrue(appears(number, source), number)
+        for number in ("0.9268", "0.926870", "0.927", ".927", "0.004", "1.92687", "0.26"):
+            self.assertFalse(appears(number, source), number)
+        self.assertEqual(invented_decimals("由 .92546 升到 0.92687，再到 .931。", source), [".931"])
+        self.assertEqual(figure(".92687", source), {"text": ".92687", "value": 0.92687})
 
     def test_missing_exercise_only_blocks_a_lesson_without_results(self):
         for exercise in (None, "对比各折。", {"zh": "对比各折。"}, {"zh": "对比各折。", "en": " "}):

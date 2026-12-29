@@ -292,14 +292,17 @@ def cited(part, text, notebook):
     return (quote if notebook else " ".join(quote.split())) in passage
 
 
-NUMBER = re.compile(r"[+\-−]?\d[\d,]*(?:\.\d+)?(?:[eE][+\-−]?\d+)?%?")
+NUMBER = re.compile(r"[+\-−]?(?:\d[\d,]*(?:\.\d+)?|\.\d+)(?:[eE][+\-−]?\d+)?%?")
 
 
 def appears(literal, passage):
-    """True when a number occurs in the passage as a whole token with the same sign."""
+    """True when a number occurs in the passage as a whole token with the same sign.
+
+    Scores are often written without the zero, so 0.927 and .927 are the same number."""
     digits = literal.lstrip("+-−")
     negative = literal[:1] in ("-", "−")
-    pattern = r"(?<![\d.,])" + re.escape(digits) + r"(?!\d|\.\d|,\d)"
+    number = r"0?" + re.escape(digits[digits.index(".") :]) if re.match(r"0?\.\d", digits) else re.escape(digits)
+    pattern = r"(?<![\d.,])" + number + r"(?!\d|\.\d|,\d)"
     for match in re.finditer(pattern, passage):
         before = passage[match.start() - 1 : match.start()]
         if negative == (before in ("-", "−")):
@@ -307,9 +310,10 @@ def appears(literal, passage):
     return False
 
 
-def copied_decimals(prose, text):
-    """Decimals in model prose are where invented metrics hide; each one must occur in the source."""
-    return all(appears(d, text) for d in re.findall(r"[+\-−]?\d+\.\d+", prose or ""))
+def invented_decimals(prose, text):
+    """Decimals in model prose are where invented metrics hide; list those the source lacks."""
+    found = re.findall(r"[+\-−]?(?:\d+|(?<![\w.]))\.\d+", prose or "")
+    return [d for d in found if not appears(d, text)]
 
 
 def figure(raw, passage):
@@ -372,12 +376,14 @@ def findings_result(doc, text, notebook):
             or not cited(part, text, notebook)
         ):
             raise ValueError("Unverified finding")
-        if not all(
-            copied_decimals(part.get(k), text)
+        invented = [
+            number
             for k in keys + ("caveat", "caveatEN")
             if isinstance(part.get(k), str)
-        ):
-            raise ValueError("Finding quotes a number absent from the source")
+            for number in invented_decimals(part[k], text)
+        ]
+        if invented:
+            raise ValueError("Finding quotes a number absent from the source: " + invented[0])
         reference = part["reference"].removesuffix(":") if notebook else part["reference"]
         finding = {k: part[k].strip() for k in keys}
         finding.update(reference=reference, source=0)
