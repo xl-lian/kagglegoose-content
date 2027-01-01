@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31T15:51:24Z",
+  "updated": "2027-01-01T00:59:55Z",
   "competitions": [
     {
       "id": "5-day-ai-evaluation-intensive-course-with-google",
@@ -554,6 +554,19 @@
       }
     },
     {
+      "id": "playground-predict-rental-price",
+      "title": "Predict Rental Price",
+      "summary": "根据欧洲短租房源的房型、位置、评价等特征，预测房源租金价格。",
+      "summaryEN": "Predict rental price.",
+      "categories": [
+        "表格"
+      ],
+      "metric": "Mean Columnwise Root Mean Squared Error",
+      "start": "2027-01-01T00:00:00Z",
+      "deadline": "2027-01-31T23:59:00Z",
+      "url": "https://www.kaggle.com/competitions/playground-predict-rental-price"
+    },
+    {
       "id": "playground-series-s6e10",
       "title": "Predicting Airline Satisfaction",
       "summary": "根据乘机体验相关特征预测旅客是否满意。",
@@ -801,9 +814,9 @@
       "evidence": {
         "kind": "public",
         "rank": 32,
-        "teams": 3451,
+        "teams": 3436,
         "score": "11602.83535",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -854,9 +867,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 4065,
+        "teams": 4061,
         "score": "0.00044",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -887,10 +900,10 @@
       "published": "2023-02-02T14:51:07.413Z",
       "evidence": {
         "kind": "public",
-        "rank": 186,
-        "teams": 2245,
+        "rank": 187,
+        "teams": 2246,
         "score": "0.81669",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -942,9 +955,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 4065,
+        "teams": 4061,
         "score": "0.00044",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -977,9 +990,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 4065,
+        "teams": 4061,
         "score": "0.00044",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1012,9 +1025,9 @@
       "evidence": {
         "kind": "public",
         "rank": 35,
-        "teams": 3451,
+        "teams": 3436,
         "score": "11671.53164",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1063,10 +1076,10 @@
       "published": "2023-07-21T08:08:13.443Z",
       "evidence": {
         "kind": "public",
-        "rank": 188,
-        "teams": 2245,
+        "rank": 189,
+        "teams": 2246,
         "score": "0.81622",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1124,10 +1137,10 @@
       "published": "2023-07-21T08:13:50.863Z",
       "evidence": {
         "kind": "public",
-        "rank": 186,
-        "teams": 2245,
+        "rank": 187,
+        "teams": 2246,
         "score": "0.81669",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1185,10 +1198,10 @@
       "published": "2023-07-21T08:21:17.393Z",
       "evidence": {
         "kind": "public",
-        "rank": 187,
-        "teams": 2245,
+        "rank": 188,
+        "teams": 2246,
         "score": "0.81646",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1246,9 +1259,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 1426,
+        "teams": 1424,
         "score": "1",
-        "checked": "2026-12-30T00:59:06Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1269,7 +1282,7 @@
       "steps": [],
       "fingerprint": "5c97b87046d7eb8504010e3f31cfbecb5e042299c63eecc3b58ef62cb883f985",
       "awaitingExplanation": true,
-      "stale": true,
+      "stale": false,
       "kernelID": 4552907,
       "originalTitle": "MNIST: CNN + External data = Perfect score"
     },
@@ -1281,10 +1294,10 @@
       "published": "2024-03-26T14:46:44.880Z",
       "evidence": {
         "kind": "public",
-        "rank": 186,
-        "teams": 2245,
+        "rank": 187,
+        "teams": 2246,
         "score": "0.81669",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1350,10 +1363,10 @@
       "published": "2024-06-12T06:46:18.243Z",
       "evidence": {
         "kind": "public",
-        "rank": 176,
-        "teams": 2245,
+        "rank": 177,
+        "teams": 2246,
         "score": "0.81903",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1407,7 +1420,7 @@
         "rank": 12,
         "teams": 143,
         "score": "0.97956",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1440,9 +1453,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 1422,
+        "teams": 1424,
         "score": "1",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1473,9 +1486,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 1422,
+        "teams": 1424,
         "score": "1",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1512,7 +1525,7 @@
         "rank": 1,
         "teams": 831,
         "score": "1",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1547,7 +1560,7 @@
         "rank": 10,
         "teams": 143,
         "score": "0.98084",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1582,7 +1595,7 @@
         "rank": 9,
         "teams": 143,
         "score": "0.98222",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1614,10 +1627,10 @@
       "published": "2025-12-13T23:41:58.407Z",
       "evidence": {
         "kind": "public",
-        "rank": 44,
-        "teams": 3451,
+        "rank": 45,
+        "teams": 3436,
         "score": "11911.65105",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1684,9 +1697,9 @@
       "evidence": {
         "kind": "public",
         "rank": 29,
-        "teams": 3451,
+        "teams": 3436,
         "score": "11572.97803",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1744,10 +1757,10 @@
       "published": "2026-01-13T02:48:43.897Z",
       "evidence": {
         "kind": "public",
-        "rank": 76,
-        "teams": 3451,
+        "rank": 77,
+        "teams": 3436,
         "score": "12329.79076",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1781,7 +1794,7 @@
         "rank": 1,
         "teams": 831,
         "score": "1",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1841,9 +1854,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 3451,
+        "teams": 3436,
         "score": "11849.04818",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1904,7 +1917,7 @@
         "rank": 1,
         "teams": 831,
         "score": "1",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1937,9 +1950,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 3451,
+        "teams": 3436,
         "score": "0",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -1974,7 +1987,7 @@
         "rank": 12,
         "teams": 138,
         "score": "0.94995",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -2008,7 +2021,7 @@
         "rank": 50,
         "teams": 516,
         "score": "0.82685",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -2059,10 +2072,10 @@
       "published": "2026-11-17T23:46:36.413Z",
       "evidence": {
         "kind": "public",
-        "rank": 121,
-        "teams": 3451,
+        "rank": 123,
+        "teams": 3436,
         "score": "12675.54135",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -2120,10 +2133,10 @@
       "published": "2026-11-27T21:07:44.097Z",
       "evidence": {
         "kind": "public",
-        "rank": 197,
-        "teams": 3451,
+        "rank": 196,
+        "teams": 3436,
         "score": "13312.15384",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -2155,10 +2168,10 @@
       "published": "2026-11-29T05:36:05.693Z",
       "evidence": {
         "kind": "public",
-        "rank": 207,
-        "teams": 3451,
+        "rank": 206,
+        "teams": 3436,
         "score": "13387.46973",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -2288,9 +2301,9 @@
       "evidence": {
         "kind": "public",
         "rank": 838,
-        "teams": 10132,
+        "teams": 10122,
         "score": "0.80143",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -2322,10 +2335,10 @@
       "published": "2026-12-05T08:33:04.597Z",
       "evidence": {
         "kind": "public",
-        "rank": 279,
-        "teams": 4127,
+        "rank": 281,
+        "teams": 4169,
         "score": "0.41",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -2358,9 +2371,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 4065,
+        "teams": 4061,
         "score": "0.00044",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -2427,10 +2440,10 @@
       "published": "2026-12-16T12:48:45.300Z",
       "evidence": {
         "kind": "public",
-        "rank": 333,
-        "teams": 4065,
+        "rank": 334,
+        "teams": 4061,
         "score": "0.11692",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -2589,9 +2602,9 @@
       "evidence": {
         "kind": "public",
         "rank": 63,
-        "teams": 1422,
+        "teams": 1424,
         "score": "0.99692",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -2623,10 +2636,10 @@
       "published": "2026-12-19T05:30:13.900Z",
       "evidence": {
         "kind": "public",
-        "rank": 175,
-        "teams": 3451,
+        "rank": 174,
+        "teams": 3436,
         "score": "13084.55296",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -2661,7 +2674,7 @@
         "rank": 38,
         "teams": 516,
         "score": "0.82669",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -2694,9 +2707,9 @@
       "evidence": {
         "kind": "public",
         "rank": 43,
-        "teams": 2245,
+        "teams": 2246,
         "score": "0.82861",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -2720,147 +2733,6 @@
       "stale": false
     },
     {
-      "kernelID": 154570400,
-      "id": "k-387317498",
-      "competitionID": "playground-series-s6e12",
-      "originalTitle": "0.84496 | Target Encoding Meets NARWHAL",
-      "author": "Kirill Tushin",
-      "published": "2026-12-24T06:34:46.257Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 272,
-        "teams": 3484,
-        "score": "0.84496",
-        "checked": "2026-12-31T15:51:24Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/neibyr/0-84496-target-encoding-meets-narwhal?scriptVersionId=387317498"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/playground-series-s6e12/leaderboard"
-        }
-      ],
-      "title": "单次拟合的目标编码分类器与 NARWHAL 排名融合",
-      "summary": "作者在员工流失预测任务上，用一个 `TargetEncodingClassifier` 对 699,689 行、100 个特征的训练集做一次拟合，先得到独立预测，再设法把该预测中“五个公开参考预测未覆盖的部分”注入已有的 NARWHAL V20 排名。关键难点在于两个模型即使各自有效，也可能给出几乎相同的排序，因此作者先把分数转成正态秩，再用最小二乘估计参考栈能解释的部分，并只把残差按风险分位加权叠加回基准排名。作者报告单独的目标编码器公开 ROC AUC 为 0.83805，而基准 NARWHAL V20 为 0.84496，融合后在 Kaggle 显示精度下与基准持平，中位相对排名变化 241 位。",
-      "takeaway": "融合的价值不在于把两个分数直接相加，而在于先剔除参考模型已经解释掉的部分，再按风险分位加权注入残差；本案例中该改动只改变排名而未在公开榜显示精度下提升分数。",
-      "steps": [
-        {
-          "title": "构建带整数分箱与交互键的特征",
-          "titleEN": "Build features with integer bands and interaction keys",
-          "body": "从 `train.csv` 与 `test.csv` 读取数据，用 `features(df)` 选定 18 个基础列，并把 `monthly_income` 整除 100、对 `total_working_years` 和 `years_at_company` 取整。随后对 `salary_hike_pct`、`overtime_hours_per_week`、`years_since_promotion` 拆出整数部分和小数十分位，对四个 `_score` 列按 `floor` 生成 `_band`，并按 3 小时、3 个百分点切出 `overtime_band` 与 `raise_band`。作者还构造了 22 组交互键，用 `100 * left + right` 的整数编码把两列组合压成单个特征。",
-          "bodyEN": "Read `train.csv` and `test.csv`, select 18 base columns in `features(df)`, integer-divide `monthly_income` by 100, and round `total_working_years` and `years_at_company`. Then split `salary_hike_pct`, `overtime_hours_per_week`, and `years_since_promotion` into integer parts and tenths digits, create `_band` columns with `floor` for the four `_score` columns, and cut `overtime_band` and `raise_band` by 3 hours and 3 percentage points. The author also builds 22 interaction keys, encoding each pair as a single integer feature via `100 * left + right`.",
-          "reference": "Cell 5",
-          "why": "原始连续分数能区分 7.3 与 7.9，但按整数分箱后,这两者会在与加班、绩效等字段组合时落入同一组，从而让目标编码器学到更稳定的组级修正；交互键则把成对类别直接暴露给编码器。",
-          "whyEN": "Raw continuous scores distinguish 7.3 from 7.9, but integer banding pools them when combined with overtime or performance, letting the target encoder learn more stable group-level corrections; the interaction keys expose paired categories directly to the encoder.",
-          "limit": "作者说明薪资和调查分数的取整模式可能是这些合成数据生成器特有的，迁移到真实数据时这些分箱和 `_digit` 特征未必有效；且原文没有对单个特征或交互键做逐项消融。",
-          "limitEN": "The author notes that rounding patterns in salary and survey values may be specific to this synthetic generator, so the bands and `_digit` features may not transfer to real data; no per-feature or per-interaction ablation is reported.",
-          "source": 0
-        },
-        {
-          "title": "用额外上下文组合扩大交互覆盖",
-          "titleEN": "Expand interaction coverage with contextual combinations",
-          "body": "`extra_features(x)` 把 `num_prior_companies` 裁剪到 4，再与 `total_working_years // 6`、`years_since_promotion // 2.0`、`years_at_company // 6` 组合成 `move_experience`、`move_promotion`、`move_tenure`。它还把 `engagement_score` 与 `manager_support_score` 的十分位缩成 `engagement`、`support`，生成 `survey_fraction`、`fraction_stress`、`fraction_stage` 等键；对四个评分列按 `floor(x + 0.5)` 生成偏移分箱 `shift0`–`shift3` 及其与 `performance_rating` 的 `review0`–`review3`。最后 `design(rows)` 把 `features` 与 `extra_features` 横向拼接，断言 `X.shape[1] == 100`。",
-          "bodyEN": "`extra_features(x)` clips `num_prior_companies` at 4 and combines it with `total_working_years // 6`, `years_since_promotion // 2.0`, and `years_at_company // 6` into `move_experience`, `move_promotion`, and `move_tenure`. It also reduces the tenths digits of `engagement_score` and `manager_support_score` into `engagement` and `support`, builds keys such as `survey_fraction`, `fraction_stress`, and `fraction_stage`, and creates shifted bins `shift0`–`shift3` via `floor(x + 0.5)` with `review0`–`review3` paired with `performance_rating`. Finally `design(rows)` horizontally concatenates `features` and `extra_features` and asserts `X.shape[1] == 100`.",
-          "reference": "Cell 7",
-          "why": "作者指出“三家前雇主”在四年工作经验与二十年工作经验下含义不同，因此把职业阶段与前雇主数组合；偏移半点的分箱则让同一个切点不必每次都以相同方式切开相似员工。",
-          "whyEN": "The author argues that three prior employers mean something different after four years than after twenty, so career stage is combined with prior-employer count; shifting cut points by half a point prevents the same boundary from always splitting similar employees the same way.",
-          "limit": "这些组合是作者的假设性特征工程，原文只报告了最终 100 列特征的整体效果，没有逐一验证 `shift*` 或 `move_*` 特征的收益。",
-          "limitEN": "These combinations are the author's hypothesized feature engineering; the text only reports the overall result of the final 100 features and does not verify the gain of individual `shift*` or `move_*` features.",
-          "source": 0
-        },
-        {
-          "title": "一次拟合目标编码分类器",
-          "titleEN": "Fit the target-encoding classifier once",
-          "body": "作者为七个交互对设置 `interaction_alpha=2000`，即 `last_two_digits`×`income_hundreds`、`last_two_digits`×`monthly_income`、`income_tens`×`monthly_income`、`department_group`×`overtime_group`、`department_group`×`raise_group`、`risk_band`×`work_mode`、`risk_band`×`age_band`。模型其余参数为 `max_bins=192`、`n_iter=56`、`used_features=8`、`learning_rate=1.15`、`alpha=900`、`n_jobs=3`。对 `design(train)` 与二值目标 `attrition == \"Yes\"` 调用 `model.fit`，再用 `model.predict_proba(X_test)[:, 1]` 得到测试概率并在本地记录耗时。",
-          "bodyEN": "The author sets `interaction_alpha=2000` for seven interaction pairs: `last_two_digits`×`income_hundreds`, `last_two_digits`×`monthly_income`, `income_tens`×`monthly_income`, `department_group`×`overtime_group`, `department_group`×`raise_group`, `risk_band`×`work_mode`, and `risk_band`×`age_band`. Other settings are `max_bins=192`, `n_iter=56`, `used_features=8`, `learning_rate=1.15`, `alpha=900`, and `n_jobs=3`. It calls `model.fit` on `design(train)` with binary target `attrition == \"Yes\"`, then obtains test probabilities via `model.predict_proba(X_test)[:, 1]` while timing the run.",
-          "reference": "Cell 9",
-          "why": "分类器从整体流失率出发，每一步把相似行分组并从已有误差中学习平滑后的修正；交互对共享样本更少，所以作者用更大的 `interaction_alpha=2000` 加强平滑。",
-          "whyEN": "The classifier starts from the overall attrition rate and, at each step, groups similar rows and learns a smoothed correction from the errors so far; interaction pairs have fewer shared samples, so the author uses a larger `interaction_alpha=2000` for stronger smoothing.",
-          "limit": "这是单次全量拟合，没有折外预测或交叉验证，因此 `p` 在训练集上的拟合程度高于测试集；且作者使用的是自己维护的 `target-encoding==2.0.0`，复现需固定该版本。",
-          "limitEN": "This is a single full-data fit without out-of-fold predictions or cross-validation, so `p` is more fitted on train than on test; the author uses their own `target-encoding==2.0.0`, so reproduction requires pinning that version.",
-          "source": 0
-        },
-        {
-          "title": "把残差按风险分位注入基准排名",
-          "titleEN": "Inject the residual into the base ranking by risk decile",
-          "body": "读取 NARWHAL V20 提交与五个参考预测，用 `normal_rank` 把原始分数转成正态分位分数，并用固定的最小二乘系数对五个参考预测加权求和为 `shared`。基准 `H = normal_rank(base)`，目标编码器分数 `T = normal_rank(p)`，参考栈为 `S = refs[\"stack_test_logit\"]`，调整公式为 `H_new = H + 0.15 * Phi(-S) * (T - shared)`；其中 `Phi(-S)` 在参考栈中位数处给出 0.075 的乘数，并朝低风险端增长到 0.15。最后按 `argsort(adjusted)` 把原基准分数重新排序，得到 `scores`。",
-          "bodyEN": "Load the NARWHAL V20 submission and five reference predictions, convert raw scores to normal quantile scores with `normal_rank`, and form `shared` as a fixed least-squares weighted sum of the five references. With base `H = normal_rank(base)`, target-encoder score `T = normal_rank(p)`, and reference stack `S = refs[\"stack_test_logit\"]`, the adjustment is `H_new = H + 0.15 * Phi(-S) * (T - shared)`; `Phi(-S)` gives a multiplier of 0.075 at the reference-stack median and grows toward 0.15 at the low-risk end. The original base scores are then reordered according to `argsort(adjusted)` to produce `scores`.",
-          "reference": "Cell 11",
-          "why": "作者想让目标编码器只在其他模型预测不到的地方发声，同时保留基准的总体排序；按参考栈风险位置加权，使调整集中在低风险端而不是平均地改动整个排名。",
-          "whyEN": "The author wants the target encoder to contribute only where other models do not already predict, while preserving the base overall ordering; weighting by the reference-stack risk position concentrates the adjustment at the low-risk end rather than changing the whole ranking uniformly.",
-          "limit": "五个系数是作者在编码器训练集折外预测上做最小二乘得到的固定值，而代理模型本身的 `p` 并非折外预测，因此这一步的校准可能不完全一致；原文也未做多随机划分检验。",
-          "limitEN": "The five coefficients are fixed values obtained by least squares on the encoder's training-set out-of-fold predictions, while the proxy model's own `p` is not out-of-fold, so calibration may be inconsistent; no repeated random splits are reported.",
-          "source": 0
-        },
-        {
-          "title": "检查排名移动并生成提交",
-          "titleEN": "Inspect rank movement and write the submission",
-          "body": "在 `BLEND=True` 时，作者按参考栈 `prior` 分成十分位，用 `pd.Series(movement).groupby(decile).median()` 计算各分位的排名移动中位数，确认第二风险十分位中位移动 514 位、最高十分位仅 10 位，全体中位移动 241 位。最后读入 `sample_submission.csv`，断言 id 对齐、`scores` 有限且落在 `[0, 1]`，写入 `attrition` 列并用 `float_format=\"%.17g\"` 保存。",
-          "bodyEN": "With `BLEND=True`, the author bins `prior` into deciles and computes median rank movement per decile with `pd.Series(movement).groupby(decile).median()`, finding a median move of 514 places in the second risk decile and only 10 places in the highest, with an overall median of 241. Finally, the notebook reads `sample_submission.csv`, asserts aligned ids and finite `scores` in `[0, 1]`, writes the `attrition` column, and saves with `float_format=\"%.17g\"`.",
-          "reference": "Cell 14",
-          "why": "排名移动量用于确认调整确实集中在低风险端，而不是均匀改动；写出前检查分数范围与 id 对齐可避免提交格式错误。",
-          "whyEN": "Rank movement confirms that the adjustment is concentrated at the low-risk end rather than uniformly applied; checking score range and id alignment before writing avoids submission-format errors.",
-          "limit": "作者明确说明仅凭移动幅度无法判断新排序是否更好；该融合在 Kaggle 显示精度下与基准持平，且 NARWHAL 使用了公开榜信息，其分数未必能迁移到私有切分。",
-          "limitEN": "The author explicitly notes that movement alone cannot show whether the new order is better; the blend ties the base at Kaggle's displayed precision, and NARWHAL used public-leaderboard information, so its score may not carry over to the private split.",
-          "source": 0
-        }
-      ],
-      "tags": [
-        "target encoding",
-        "interaction features",
-        "rank blending",
-        "normal score transform",
-        "residual injection"
-      ],
-      "fingerprint": "4cf0931258df839469d88d203c206b4de40d077e45ed17b81acec4e7b92e7fb7",
-      "stale": false,
-      "llmReview": {
-        "lastAttempt": "2026-12-24T23:50:02Z",
-        "screenedBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        },
-        "reason": "该笔记提供了可复现的特征工程（分箱、十位数字位、类别组合键）、目标编码分类器配置（交互对与平滑参数）以及基于正态秩变换与OLS拟合残差的混合改进入栈方法，且能追踪融合公式与排序调整的具体实现，满足至少两个可解释步骤的方法要求。",
-        "status": "published",
-        "writtenBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        }
-      },
-      "titleEN": "A single-fit target-encoding classifier and NARWHAL rank blending",
-      "summaryEN": "On the employee-attrition task, the author fits a `TargetEncodingClassifier` once on 699,689 rows with 100 features, obtains a standalone prediction, and then injects only the part of that prediction not explained by five public reference predictions into the existing NARWHAL V20 ranking. The main difficulty is that two individually useful models can still rank employees almost identically, so both predictions are converted to normal scores and the reference-explained component is estimated by least squares before the residual is added back to the base ranking. The author reports a standalone public ROC AUC of 0.83805, versus 0.84496 for NARWHAL V20, and a blended score that ties the base at Kaggle's displayed precision, with a median rank movement of 241 places.",
-      "takeawayEN": "Blending is more about removing what the reference models already explain and injecting only the residual, weighted by risk position, than adding two scores; here the change reshuffled ranks without improving the displayed public score.",
-      "exercise": {
-        "zh": "用自己的数据或本任务数据复现残差注入：把 `BLEND = False` 运行一次得到单独目标编码器的公开分数；再分别用 `0`、`0.075`、`0.15` 作为 `Phi(-S)` 的固定乘数，或在 `0.15` 前加不同权重如 `0.05`、`0.1`，比较 OOF AUC 与排名移动中位数。同时做一次不含 `shift*` 分箱的对照，检验作者所说的半点偏移是否真的有收益。",
-        "en": "Reproduce the residual injection on your own or this task's data: run with `BLEND = False` to get the standalone target encoder's score; then compare a fixed `Phi(-S)` multiplier of `0` versus `0.075` and `0.15`, or scale `0.15` by `0.05` and `0.1`, tracking OOF AUC and median rank movement. Also run a control without the `shift*` bins to test whether the author's half-point offsets actually help."
-      },
-      "findings": [
-        {
-          "claim": "单独使用目标编码器得到的公开 ROC AUC 为 0.83805，低于 NARWHAL V20 的 0.84496；将编码器残差注入基准后为 0.84496，与基准在 Kaggle 显示精度下持平。",
-          "claimEN": "The standalone target encoder reaches a public ROC AUC of 0.83805, below NARWHAL V20's 0.84496; injecting the residual into the base reaches 0.84496, tying the base at Kaggle's displayed precision.",
-          "setup": "比较三种预测：单个目标编码器；NARWHAL V20 基准；NARWHAL 加上五个参考预测未解释的编码器残差。",
-          "setupEN": "Compare three predictions: the single target encoder, the NARWHAL V20 base, and NARWHAL plus the encoder residual unexplained by five reference predictions.",
-          "reference": "Cell 1",
-          "source": 0,
-          "caveat": "融合结果只报告了 Kaggle 显示精度，未给出更多小数位或置信区间；基准使用了公开榜信息。",
-          "caveatEN": "The blend is only reported at Kaggle's displayed precision with no extra decimals or confidence interval; the base used public-leaderboard information."
-        },
-        {
-          "claim": "融合后测试排名中位移动 241 位，按参考栈风险十分位看，第二十分位中位移动 514 位，最高十分位仅 10 位。",
-          "claimEN": "After blending, the median test-rank movement is 241 places; by reference-stack risk decile, the second decile moves a median of 514 places while the highest decile moves only 10.",
-          "setup": "比较 NARWHAL 基准排名与融合后 `scores` 的排名，并按 `prior` 的十分位分组计算中位绝对移动。",
-          "setupEN": "Compare the NARWHAL base ranking with the blended `scores`, grouping absolute movement by `prior` deciles and taking medians.",
-          "reference": "Cell 14",
-          "source": 0,
-          "caveat": "移动幅度只反映排名变化，不说明新排序是否更优。",
-          "caveatEN": "Movement measures rank change only and does not indicate whether the new order is better."
-        }
-      ]
-    },
-    {
       "kernelID": 154883545,
       "id": "k-387894063",
       "competitionID": "generalist-gaming-agent",
@@ -2869,10 +2741,10 @@
       "published": "2026-12-25T10:30:09.983Z",
       "evidence": {
         "kind": "public",
-        "rank": 265,
-        "teams": 4127,
+        "rank": 266,
+        "teams": 4169,
         "score": "0.411",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -2896,50 +2768,6 @@
       "stale": false
     },
     {
-      "kernelID": 155002665,
-      "id": "k-388117934",
-      "competitionID": "playground-series-s6e12",
-      "originalTitle": "Can Target Encoding Improve a GPT-2 Blend?",
-      "author": "Kirill Tushin",
-      "published": "2026-12-25T21:23:37.710Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 245,
-        "teams": 3484,
-        "score": "0.84514",
-        "checked": "2026-12-31T15:51:24Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/neibyr/can-target-encoding-improve-a-gpt-2-blend?scriptVersionId=388117934"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/playground-series-s6e12/leaderboard"
-        }
-      ],
-      "title": "Can Target Encoding Improve a GPT-2 Blend?",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "46150d26eee4ec9d789e96c7d0649016eb4672fc38db40e5411517504b0d516f",
-      "llmReview": {
-        "lastAttempt": "2026-12-25T23:36:38Z",
-        "screenedBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        },
-        "reason": "笔记本给出了可复现的特征工程、目标编码分类器配置，以及用固定对照隔离并量化TE混合贡献的推理与评估流程，读者可追踪建模与融合决策。",
-        "status": "selected"
-      },
-      "stale": false
-    },
-    {
       "kernelID": 155058518,
       "id": "k-388211065",
       "competitionID": "novartis-breastcancer",
@@ -2948,10 +2776,10 @@
       "published": "2026-12-26T02:28:03.173Z",
       "evidence": {
         "kind": "public",
-        "rank": 503,
-        "teams": 5229,
+        "rank": 519,
+        "teams": 5289,
         "score": "0.73",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -2983,10 +2811,10 @@
       "published": "2026-12-26T04:17:54.613Z",
       "evidence": {
         "kind": "public",
-        "rank": 503,
-        "teams": 5229,
+        "rank": 519,
+        "teams": 5289,
         "score": "0.73",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -3018,10 +2846,10 @@
       "published": "2026-12-26T10:03:14.707Z",
       "evidence": {
         "kind": "public",
-        "rank": 503,
-        "teams": 5229,
+        "rank": 519,
+        "teams": 5289,
         "score": "0.73",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -3053,10 +2881,10 @@
       "published": "2026-12-26T11:09:28.673Z",
       "evidence": {
         "kind": "public",
-        "rank": 503,
-        "teams": 5229,
+        "rank": 519,
+        "teams": 5289,
         "score": "0.73",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -3165,167 +2993,6 @@
       "stale": false
     },
     {
-      "kernelID": 155177045,
-      "id": "k-388427624",
-      "competitionID": "playground-series-s6e12",
-      "originalTitle": "S6E12 Part 4 | 265 OOF + GenTF Bag | LB 0.84505",
-      "author": "yummyummy",
-      "published": "2026-12-26T12:12:34.947Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 236,
-        "teams": 3484,
-        "score": "0.84515",
-        "checked": "2026-12-31T15:51:24Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/yummyummy/s6e12-part-4-265-oof-gentf-bag-lb-0-84505?scriptVersionId=388427624"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/playground-series-s6e12/leaderboard"
-        }
-      ],
-      "title": "S6E12 Part 4：265 个 OOF 的 GenTF Bag 与嵌套逻辑回归堆叠",
-      "summary": "该笔记是 Predicting Employee Attrition（S6E12）第四部分，核心是构建一个包含 265 个成员预测的异构模型堆叠，其中包括阶梯 GAM Boosting、值级目标编码树模型、按行列拆分的 RealMLP 与 Token Transformer 等。作者发现员工流失率随 burnout 等 1–10 打分在整数处呈“台阶式”跳变（如 burnout 4.9→5.0 流失率增加 9.6 个百分点），并借此设计了按完整数值、整数词元、小数词元及月收入 3 位分块进行编码/切分的特征方案。所有成员共享同一套 5 折 StratifiedKFold（seed=42）划分，使 OOF 预测可以堆叠；最终用标准化 logits 的 LogisticRegression(C=0.01) 在第二个 5 折划分（seed=7）上做嵌套评估，并全量拟合后对测试集预测，公开 LB 达 0.84505。",
-      "takeaway": "在共享折划分的 OOF 预测上，用标准化 logits 做五折嵌套评估的 LogisticRegression 堆叠，并把所有入选成员保留而非在同一批行上做选择，可以避免乐观偏差；同时，针对阶梯型打分的整数/小数词元切分对神经网络成员收益明显，而对树模型几乎无用。",
-      "steps": [
-        {
-          "title": "统一 5 折切分与轻量成员加载",
-          "titleEN": "Unified 5-fold split and light member loading",
-          "body": "作者定义 5 折 StratifiedKFold(shuffle=True, random_state=42) 作为所有成员的共享切分，保证 OOF 预测行对齐。重 GPU 成员（如部分 RealMLP、Token Transformer）从公开的 S6E12 attrition series artifacts 数据集读取已保存的 OOF 与测试预测，完整训练代码保留在 Section 2，仅在 RETRAIN_* 标志开启时重跑。SPECS 列表登记了每个成员的来源、OOF/测试文件名、单模 CV AUC 等元数据，共 265 个成员进入后续堆叠。",
-          "bodyEN": "A single StratifiedKFold(5, shuffle=True, random_state=42) split is shared by all members so their OOF rows align. Heavy GPU members load saved OOF and test predictions from the public S6E12 attrition series artifacts dataset; full training code still lives in Section 2 and only runs when RETRAIN_* flags are enabled. The SPECS list records each member's source, OOF/test filenames and single-model CV AUC, and all 265 members feed the later stack.",
-          "reference": "Cell 4",
-          "why": "所有成员在同一折划分上产生 OOF，是后续无偏堆叠的前提；复用已保存的预测可以避免为几十个重模型重复训练，便于实验快速迭代。",
-          "whyEN": "Producing every member's OOF on the same split is the prerequisite for unbiased stacking, and reusing saved predictions avoids retraining dozens of heavy models on each iteration.",
-          "limit": "该做法依赖公开数据集中的预测文件与作者当前版本一致；堆叠结果无法从单成员训练代码端到端复现到数值精度，若文件更新或缺失则 SPECS 记录失效。",
-          "limitEN": "It depends on the pinned artifact files matching the author's current versions; the stack is not end-to-end reproducible to numerical precision from member code alone, and an updated or missing file invalidates the SPECS record.",
-          "source": 0
-        },
-        {
-          "title": "诊断阶梯效应并设计值级/词元特征",
-          "titleEN": "Diagnosing the staircase effect and designing value/token features",
-          "body": "作者按 burnout_score 分组计算流失率，结果显示整数边界（4.9→5.0）流失率跃升约 9.6 个百分点，而同一整数区间内（4.0→4.9）仅变化 5.9 个百分点。进一步对比单列 OOF 目标编码发现，仅用整数部分已能保留大部分信号，但完整数值编码效果仍最好，说明小数词元并非纯噪声；因此模型同时编码完整值。对 monthly_income 则测试了完整值、除以 10、除以 100、前导 3 位分块和末位数字等键，用于判断收入应按何种粒度切分。",
-          "bodyEN": "Grouping by burnout_score shows attrition jumps about 9.6 points at the integer boundary (4.9 → 5.0) versus 5.9 points inside the step (4.0 → 4.9). Single-column OOF target encoding finds the integer part alone keeps most of the signal, but the full value encodes best, so the models encode full values. For monthly_income the author compares keys built from the full value, value // 10, value // 100, the leading 3-digit chunk and the last digit to decide the income split granularity.",
-          "reference": "Cell 17",
-          "why": "这些诊断把数据生成过程（数值以文本词元写出、标签主要绑定整数词元）转化成了具体的编码假设，使后续的 GAM、树模型和 Transformer 特征设计有据可依。",
-          "whyEN": "These diagnostics turn the suspected data generation process — numbers written as text tokens with labels tied mostly to the integer token — into concrete encoding hypotheses that guide the GAM, trees and Transformer features.",
-          "limit": "阶梯效应是在本训练数据上按 burnout 分组观察到的现象，未在独立数据或测试集上验证；不同打分列的台阶强度可能不同，直接推广到所有列表需重新检查。",
-          "limitEN": "The staircase is observed on this training data by grouping burnout and is not verified on hold-out or test data; the step strength may differ across score columns, so generalizing to every column needs re-checking.",
-          "source": 0
-        },
-        {
-          "title": "按值目标编码与 GBDT 的折内 OOF 训练",
-          "titleEN": "Per-value target encoding and fold-wise GBDT training",
-          "body": "add_te 对每个数值列按完整值做目标编码，训练部分使用内部 StratifiedKFold 的 OOF 统计，验证/测试部分用全量统计，平滑系数 smooth=20，先验为 y.mean()。run_gbdt 为 LightGBM 或 XGBoost 成员在 5 折循环中逐折加入 TE 特征，用 eval_metric=\"auc\" 与 early_stopping(300)，并记录 best_iteration；随后可选用 100% 数据重训，迭代数取各折平均 best 的 1.2 倍（n_iter_mult=1.2）再加 1。",
-          "bodyEN": "add_te builds target encoding for each numeric column at the full-value level: the training part uses inner StratifiedKFold OOF statistics and the validation/test part uses full statistics, with smoothing smooth=20 and prior y.mean(). run_gbdt trains a LightGBM or XGBoost member inside the 5-fold loop, adding TE features per fold, with eval_metric=\"auc\" and early_stopping(300), recording best_iteration; an optional 100% refit uses the mean best iteration multiplied by n_iter_mult=1.2 plus 1.",
-          "reference": "Cell 33",
-          "why": "把完整值作为编码键直接利用阶梯中含有的小数信息；折内统计避免目标编码泄露，早停和固定倍率重训则平衡每次折内拟合与最终全量模型的迭代次数。",
-          "whyEN": "Encoding the full value exploits the decimal information inside the staircase; fold-inner statistics prevent TE leakage, while early stopping and a fixed refit multiplier balance per-fold fitting against the final full-data model's iteration count.",
-          "limit": "TE 的平滑系数 20 和重训倍率 1.2 是作者在该数据上的选择，并非通过本笔记中的消融确定；折内 TE 虽然降低泄露，但仍使用训练标签本身，跨折分布变化时其不稳定性没有单独量化。",
-          "limitEN": "The smoothing value 20 and refit multiplier 1.2 are author choices not established by an ablation in this notebook; fold-inner TE reduces leakage but still uses training labels, and its instability under fold distribution shifts is not separately quantified.",
-          "source": 0
-        },
-        {
-          "title": "GAM 与 Token Transformer 的按值/词元编码",
-          "titleEN": "GAM and Token Transformer with per-value and token encodings",
-          "body": "gam_codes(nb=256) 为每个特征生成一个整数码：离散类别用类别码，数值若不同取值不超过 256 则直接用原值，否则用最多 256 个分位箱；随后 gam_fit 用全批量 L-BFGS 拟合带 L2 惩罚（l2=1e-4，iters=300）的 logistic GAM，每个特征值对应一个权重。Token Transformer 的 tokenize 把每个一行样本拆成 [完整值、整数词元、小数词元] 三元组，对 FLOATS 用 floor 和小数位，对 monthly_income 按 ≥10000 与否取前导 3 位块或末位/末 2 位，再输入 d=96、3 层、4 头的 pre-norm Transformer 编码器加 CLS token。",
-          "bodyEN": "gam_codes(nb=256) assigns one integer code per feature: categories use category codes, numeric fields with no more than 256 distinct values use the raw value, otherwise up to 256 quantile bins; gam_fit then fits a penalized logistic GAM (l2=1e-4, iters=300) by full-batch L-BFGS with one weight per (feature, value). tokenize splits each row into [value, integer token, decimal token] triples, using floor/decimal digits for FLOATS and a leading 3-digit chunk or tail for monthly_income above 10000, fed into a d=96, 3-layer, 4-head pre-norm Transformer encoder with a CLS token.",
-          "reference": "Cell 39",
-          "why": "每个特征值独立权重是线性可加模型对阶梯效应的直接表达；把数值拆成整数和小数词元则让不能自行在整数边界切分原始数字的神经网络获得与阶梯结构匹配的输入表示。",
-          "whyEN": "A separate weight per feature value lets the additive model express the staircase directly; splitting numbers into integer and decimal tokens gives neural networks, which cannot cut raw numbers at integer boundaries, an input representation aligned with the step structure.",
-          "limit": "GAM 的全量 L-BFGS 拟合依赖 GPU 设备，且每个值的权重在低样本值上方差较大；tokenize 的切分规则（小数位、收入 ≥10000 阈值）是针对本数据集的假设，换数据需要重新验证。",
-          "limitEN": "The full-batch L-BFGS GAM depends on a GPU device, and per-value weights are high-variance for rarely observed values; the tokenize split rules (decimal digit, income ≥10000 threshold) are dataset-specific assumptions that need re-validation elsewhere.",
-          "source": 0
-        },
-        {
-          "title": "在共享 OOF 上做嵌套 Logistic 堆叠",
-          "titleEN": "Nested logistic stacking on shared OOF predictions",
-          "body": "堆叠输入为全部 265 个成员的 OOF 预测，先做标准化 logits 变换，再用 LogisticRegression(C=0.01) 求解到收敛（newton-cholesky，tol 1e-8）。为无偏估计堆叠性能，在第二个 5 折划分（seed=7）上做嵌套评估，最终堆叠器在全部 OOF 行上拟合后应用于测试预测。作者保留全部成员不做选择，理由是同一批行上的选择会产生乐观偏差；最终 v3 的 submission_stack.csv 经哈希校验复用，而非本地重算。",
-          "bodyEN": "The stack takes the OOF predictions of all 265 members, applies a standardized-logit transform and fits LogisticRegression(C=0.01) to convergence with newton-cholesky and tol 1e-8. To estimate stacking performance without bias it is scored on a second 5-fold split (seed 7), then the final stacker is fit on all OOF rows and applied to test predictions. All members are kept with no selection because selection on the same rows is optimistic; the v3 submission_stack.csv is hash-checked and reused rather than recomputed locally.",
-          "reference": "Cell 10",
-          "why": "标准化 logits 让不同校准程度的成员概率可比，小 C 的正则逻辑回归对 265 个高度相关成员更稳健；嵌套评估隔离了堆叠器的评估行，避免把同一批 OOF 既用于拟合又用于打分。",
-          "whyEN": "Standardized logits make members with different calibration comparable, and low-C regularized logistic regression is robust with 265 highly correlated members; nested evaluation holds out the stacker's scoring rows so OOF data is not used for both fitting and scoring.",
-          "limit": "嵌套评估只在 seed=7 的第二个 5 折划分上进行，未报告多 seed 方差；不选择成员保留了相关成员，堆叠权重可解释性弱；复现到浮点精度依赖作者的 v3 文件而非重训。",
-          "limitEN": "The nested evaluation uses only a single second 5-fold split (seed 7) with no multi-seed variance reported; keeping all members retains correlated models and weakens weight interpretability; exact reproduction relies on the author's v3 file rather than retraining.",
-          "source": 0
-        }
-      ],
-      "tags": [
-        "模型堆叠",
-        "目标编码",
-        "Token Transformer",
-        "广义可加模型 GAM",
-        "交叉验证"
-      ],
-      "fingerprint": "f371c9911a16e82c852800a00bd3656ed0d88e94f34c9001e5a916106ec8e74a",
-      "llmReview": {
-        "lastAttempt": "2026-12-26T14:31:02Z",
-        "screenedBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        },
-        "reason": "该笔记公开了可复用的具体方法：按整数位/小数位拆分的值级目标编码（含内层折 OOF 防泄漏实现）、LightGBM/XGBoost 五折 OOF 与全量重训流程、逐值 logistic GAM 及 token Transformer 特征构造，并用嵌套五折 Logistic 堆叠与固定种子验证，读者可追溯建模与验证决策。",
-        "status": "published",
-        "writtenBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        }
-      },
-      "titleEN": "S6E12 Part 4 | 265 OOFs, GenTF Bag and Nested Logistic Stack (LB 0.84505)",
-      "summaryEN": "This notebook is Part 4 of the Predicting Employee Attrition (S6E12) series. Its main contribution is a heterogeneous stack of 265 member predictions, including a staircase GAM Boost, value-level target-encoded tree models, a row-tokenized RealMLP and a Token Transformer. The author observes that attrition rises in steps at integer boundaries on 1–10 scores such as burnout (4.9 → 5.0 adds 9.6 percentage points), and turns this into encodings for full values, integer tokens, decimal tokens and 3-digit chunks of monthly income. All members share one StratifiedKFold(5, shuffle=True, random_state=42) split so their OOF predictions can be stacked; the final stack uses standardized logits with LogisticRegression(C=0.01), evaluated on a second 5-fold split (seed 7) and then refit on all OOF rows for test prediction, reaching public LB 0.84505.",
-      "takeawayEN": "Stacking with standardized logits and a nested 5-fold evaluation, keeping all members instead of selecting on the same OOF rows, avoids optimistic bias; meanwhile, integer/decimal token splitting helps neural members clearly on staircase-like scores but is nearly irrelevant for tree models.",
-      "exercise": {
-        "zh": "取任意一个 1–10 连续打分的流失数据集，先按打分分组画出流失率曲线确认是否存在整数台阶，再分别用 OOF 目标编码比较整数部分、小数部分和完整值三种键的单列 AUC；随后在同一个 5 折划分上训练一个 LightGBM 和一个 MLP，分别对比“原始数值”与“整数+小数词元”特征，并把这些成员的 OOF 用嵌套五折的 LogisticRegression(C=0.01) 堆叠，检查选择成员与保留全部成员在嵌套 CV 上的差异。",
-        "en": "On any attrition dataset with a 1–10 score, first plot attrition rate by score to confirm integer steps, then compare single-column OOF target-encoding AUC for integer part, decimal part and full value. Next train a LightGBM and an MLP on the same 5-fold split, comparing raw numeric features against integer+decimal token features, and stack their OOFs with a nested 5-fold LogisticRegression(C=0.01), checking nested CV when selecting members versus keeping all."
-      },
-      "findings": [
-        {
-          "claim": "burnout 打分在整数边界处流失率明显跳变：4.9→5.0 增加 9.6 个百分点，而同一整数区间内 4.0→4.9 仅增加 5.9 个百分点。",
-          "claimEN": "Attrition jumps at integer boundaries on the burnout score: 4.9 → 5.0 adds 9.6 percentage points, while 4.0 → 4.9 within the same integer step adds only 5.9.",
-          "setup": "在训练数据上按 burnout_score 分组计算平均流失率，对比整数边界两侧与区间内部的差值，未使用模型。",
-          "setupEN": "Attrition rate computed by grouping burnout_score on the training data, comparing boundary and in-step differences without any model.",
-          "reference": "Cell 17",
-          "source": 0,
-          "caveat": "仅为训练集上的分组统计，未报告各组样本量或置信区间。",
-          "caveatEN": "Descriptive grouping on the training data only; sample sizes and confidence intervals are not reported."
-        },
-        {
-          "claim": "把数值行拆成整数/小数词元对 RealMLP 有明显提升：0.835487 提升到 0.836160，且该成员成为堆叠中权重最大者；对树模型几乎无变化（0.836349 对 0.836319）。",
-          "claimEN": "Row tokenization lifts RealMLP from 0.835487 to 0.836160 and makes it the stack's largest weight, while tree models barely move (0.836349 vs 0.836319).",
-          "setup": "将 RealMLP 与 4 叶、学习率 0.1 的 LightGBM 分别在原始特征和加词元特征下比较 OOF AUC，其余设定相同。",
-          "setupEN": "RealMLP and a LightGBM with 4 leaves at learning rate 0.1 compared on raw versus tokenized features under otherwise identical settings, using OOF AUC.",
-          "reference": "Cell 42",
-          "source": 0,
-          "caveat": "原文未给出折数、随机种子或重复次数，差异均为单次 OOF AUC。",
-          "caveatEN": "The notebook does not report fold count, seeds or repeats; the differences are single OOF AUC values."
-        },
-        {
-          "claim": "作者报告 Part 1 堆叠公开 LB 为 0.83830，嵌套 CV 为 0.83686，最佳单成员 CV 为 0.83648（LightGBM 3 叶 + 值级 TE）。",
-          "claimEN": "In Part 1 the stack reports public LB 0.83830, nested CV 0.83686 and best single member CV 0.83648 (LightGBM 3 leaves + value TE).",
-          "setup": "Part 1 堆叠使用 6 个自训练成员，嵌套 CV 为 5 折且每行不由见过它的堆叠器打分。",
-          "setupEN": "The Part 1 stack used 6 self-trained members; nested CV was 5-fold with no row scored by a stacker that saw it.",
-          "reference": "Cell 17",
-          "source": 0,
-          "caveat": "这是 v1 的 6 成员堆叠结果，与当前 265 成员 v3 结果不同；未报告多 seed 方差。",
-          "caveatEN": "This is the v1 6-member stack, distinct from the current 265-member v3 result; no multi-seed variance is reported."
-        },
-        {
-          "claim": "作者注意到公开成员的 RealMLP 在 notebook 重跑后 OOF AUC 从 0.835603 变为 0.835605，导致本地重训的 216 成员无法逐位复现 v3 提交。",
-          "claimEN": "The author notes that a public member's RealMLP changed its OOF AUC from 0.835603 to 0.835605 after a re-run, so refitting the first 216 members cannot reproduce the v3 submission bit-for-bit.",
-          "setup": "对比 Arizal Muluk 的 notebook 在 v3 之后重跑所得的 RealMLP bag OOF AUC，以及由此重训 216 成员堆叠与 v3 文件的差异。",
-          "setupEN": "Comparing the RealMLP bag OOF AUC before and after Arizal Muluk's notebook was re-run after v3, and the resulting 216-member refit against the v3 file.",
-          "reference": "Cell 10",
-          "source": 0,
-          "caveat": "差异仅在第五位小数级别，但足以影响逐位复现；原文未说明变化来自代码还是随机性。",
-          "caveatEN": "The difference is at the fifth decimal but enough to break bit-exact reproduction; the notebook does not explain whether the change came from code or randomness."
-        }
-      ],
-      "stale": false
-    },
-    {
       "kernelID": 155179611,
       "id": "k-388465516",
       "competitionID": "novartis-breastcancer",
@@ -3334,10 +3001,10 @@
       "published": "2026-12-26T13:46:00.663Z",
       "evidence": {
         "kind": "public",
-        "rank": 503,
-        "teams": 5229,
+        "rank": 519,
+        "teams": 5289,
         "score": "0.73",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -3369,10 +3036,10 @@
       "published": "2026-12-26T15:51:02.427Z",
       "evidence": {
         "kind": "public",
-        "rank": 322,
-        "teams": 4127,
+        "rank": 325,
+        "teams": 4169,
         "score": "0.407",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -3404,10 +3071,10 @@
       "published": "2026-12-27T10:56:41.323Z",
       "evidence": {
         "kind": "public",
-        "rank": 503,
-        "teams": 5229,
+        "rank": 519,
+        "teams": 5289,
         "score": "0.73",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -3572,10 +3239,10 @@
       "published": "2026-12-27T15:27:53.847Z",
       "evidence": {
         "kind": "public",
-        "rank": 503,
-        "teams": 5229,
+        "rank": 519,
+        "teams": 5289,
         "score": "0.73",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -3738,10 +3405,10 @@
       "published": "2026-12-28T00:54:00.277Z",
       "evidence": {
         "kind": "public",
-        "rank": 92,
-        "teams": 3451,
+        "rank": 93,
+        "teams": 3436,
         "score": "12458.42043",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -3870,10 +3537,10 @@
       "published": "2026-12-28T08:31:51.963Z",
       "evidence": {
         "kind": "public",
-        "rank": 503,
-        "teams": 5229,
+        "rank": 519,
+        "teams": 5289,
         "score": "0.73",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -3914,10 +3581,10 @@
       "published": "2026-12-28T08:58:43.177Z",
       "evidence": {
         "kind": "public",
-        "rank": 503,
-        "teams": 5229,
+        "rank": 519,
+        "teams": 5289,
         "score": "0.73",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -4038,196 +3705,6 @@
       "findings": []
     },
     {
-      "kernelID": 155759979,
-      "id": "k-389500569",
-      "competitionID": "playground-series-s6e12",
-      "originalTitle": "🏁 S6E12 · Who Actually Moved? The 0.00001 Race",
-      "author": "AlekseiProvorov",
-      "published": "2026-12-28T13:40:41.923Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 197,
-        "teams": 3484,
-        "score": "0.84583",
-        "checked": "2026-12-31T15:51:24Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/leoprovorov/s6e12-who-actually-moved-the-0-00001-race?scriptVersionId=389500569"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/playground-series-s6e12/leaderboard"
-        }
-      ],
-      "title": "0.00001 的竞速：公开榜提升有多少来自选中噪声",
-      "summary": "这个笔记不是重新训练模型，而是检验公开榜 micro-step 是否可信。作者以 25 日文件为旧的“1.25 外推”基准、以 28 日 OOF Ensemble Lab 文件为新文件，逐行比较 299,867 个测试样本的预测排序变化，并检查两个文件的身份和 sha256。随后作者在带标签训练集上构造 225 个 OOF 成员的嵌套逻辑回归栈（OOF AUC 0.837784），用 100 次 20/80 随机切分模拟“公开榜”与“私有榜”：对 30 个成员、三种剂量 d∈{1%,3%,10%} 做排序-正态空间中的混入扰动，并记录每次选公开最好扰动后的私有变化。模拟显示，按公开切分挑出的最佳扰动在三种剂量下私有变化均为负；作者据此提醒，1e-5 级别的公开差异不构成模型优劣证据。",
-      "takeaway": "当两个近邻文件的公开 AUC 差只有 1e-5 时，先做文件与行级排序核对；任何“往里混 1%–10%”的选择都应按公开切分里挑最佳的做法来检验其私有后果，作者的模拟中最优公开扰动在三种剂量下私有变化均为负。",
-      "steps": [
-        {
-          "title": "核对两个提交文件并量化行级排序位移",
-          "titleEN": "Verify both submission files and quantify per-row ranking movement",
-          "body": "作者用大小与 sha256 验证两份输入文件：旧的 race_1p25_dec25.csv（8,540,542 字节）和新的 dennis6886 submission.csv（8,153,726 字节，sha256 为 b4ca6a3c5c27c2d923e247300c95b7b5b51cf125dad56c7172bbfd8b359ba872），再把新文件原样写为提交。随后断言两份文件 id 与 sample_submission 一致、299,867 个 id/prediction 均唯一、预测值有限且落在 [0,1]。最后用 np.argsort 的稳定排序把两列预测转成名次，计算 movement=|r_final−r1|，并统计中位位移、进入前 10% 的新员工数，以及按起始十分位分组的 50/90 分位位移。",
-          "bodyEN": "The author verifies both inputs by size and sha256: the older race_1p25_dec25.csv (8,540,542 bytes) and the newer dennis6886 submission.csv (8,153,726 bytes, sha256 b4ca6a3c5c27c2d923e247300c95b7b5b51cf125dad56c7172bbfd8b359ba872), then writes the new file unchanged as the submission. It asserts that ids match sample_submission, that 299,867 ids, predictions and old predictions are all unique, and that predictions are finite within [0,1]. Finally it converts both prediction columns to ranks with stable argsort, computes movement=|r_final−r1|, and reports median movement, the number of new employees entering the top 10%, and 50/90-percentile movement by starting decile.",
-          "reference": "Cell 2",
-          "why": "这一步回答“新文件到底改了多少人”，把 0.84515→0.84583 这种极小的公开分差翻译成可解释的行级名次位移，同时保证提交内容与上游文件逐字节一致。",
-          "whyEN": "This step answers how many people the new file actually moved, translating a tiny public gap of 0.84515→0.84583 into interpretable per-row rank movement, while guaranteeing the submitted bytes match the upstream file.",
-          "limit": "位移只说明排名变化，不说明变化是否正确；而且公开榜只覆盖约 20% 测试行，全量名次位移不能直接读出公开分差的含义。作者未对“移动是否正确”做任何标签检验。",
-          "limitEN": "Movement only quantifies rank change, not whether the change is correct; the public board covers about 20% of test rows, so full-test movement cannot be read directly as the meaning of the public gap. The author performs no label-based check of whether the moves are right.",
-          "source": 0
-        },
-        {
-          "title": "在 225 个 OOF 成员上重建嵌套逻辑回归栈",
-          "titleEN": "Rebuild the nested logistic stack on 225 OOF members",
-          "body": "成员取自 goodpjw2008 Part 4 的 SPECS 列表，全部共用同一个 StratifiedKFold(5, shuffle=True, random_state=42) 切分；225 个成员来自公开数据集，另外 40 个在 notebook 输出里被跳过，装载时每个成员 OOF AUC 与记录值核对到 2e-6。作者把成员 OOF 与测试预测转为 logit，按列标准化后，用 LogisticRegression(C=0.01, max_iter=3000, tol=1e-8, solver=\"newton-cholesky\") 拟合。为防泄漏，栈内又做一次 StratifiedKFold(5, shuffle=True, random_state=7) 的嵌套评分，得到 0.837784；完整 265 成员为 0.837787，作者称缺失成员约值 3e-6。",
-          "bodyEN": "Members come from goodpjw2008 Part 4's SPECS list and share one StratifiedKFold(5, shuffle=True, random_state=42) split; 225 members are loaded from public datasets and 40 living in notebook outputs are skipped, with each member's OOF AUC checked against the recorded value to 2e-6. The author converts member OOF and test predictions to logits, standardises them, and fits LogisticRegression(C=0.01, max_iter=3000, tol=1e-8, solver=\"newton-cholesky\"). To avoid leakage a second StratifiedKFold(5, shuffle=True, random_state=7) scores the stack nested, giving 0.837784; the full 265 members give 0.837787 and the author states the missing 40 are worth about 3e-6.",
-          "reference": "Cell 8",
-          "why": "需要一个每一行都由未见模型打分的、可信的基准分布，才能在带标签数据上重演“公开榜挑最佳”的游戏；共享同一切分并用嵌套折评分，正是为避免 stacker 在训练行上过拟合而抬高基准。",
-          "whyEN": "A trustworthy baseline whose every row is scored by unseen models is needed to replay the 'pick the best on public' game on labelled data; the shared split plus nested scoring avoids a stacker overfitting its training rows and inflating the baseline.",
-          "limit": "该栈只是模拟的基准分布，并不是最终提交文件；作者也没有报告重训练任何成员，只做加载与校验。栈的数值（0.837784）与公开榜（0.84583）不是同一量，不能直接比较。",
-          "limitEN": "This stack is only the simulation baseline, not the submitted file; the author refits no members, only loads and verifies them. Its value (0.837784) is not on the same scale as the public board (0.84583) and must not be compared directly.",
-          "source": 0
-        },
-        {
-          "title": "用 20/80 切分模拟公开榜挑选扰动",
-          "titleEN": "Simulate public-board nudging selection with 20/80 splits",
-          "body": "在 rank-normal 空间 z(v)=norm.ppf(rankdata(v)/(len(v)+1)) 中，作者把栈预测作为基 z(S)，对随机抽出的 30 个成员做扰 z'=z(S)+d(z(member)−z(S))，剂量 d∈{0.01,0.03,0.1}，共 90 个扰动。对 699,689 行标签做 100 次随机 20% 切分，把 20% 当作“公开”、80% 当作“私有”，对每个扰动用一次全局排序后的累积和计算两侧 AUC 变化。三种剂量分别记录：真实变化的绝对值中位、公开变化跨切分的标准差、每折公开最佳扰动的公开增益，以及同一扰动在另一 80% 上的变化。",
-          "bodyEN": "In rank-normal space z(v)=norm.ppf(rankdata(v)/(len(v)+1)), the stack prediction is the base z(S); 30 randomly chosen members are nudged as z'=z(S)+d(z(member)−z(S)) with doses d in {0.01, 0.03, 0.1}, giving 90 nudges. Over 699,689 labelled rows, 100 random 20% splits treat the 20% part as 'public' and the 80% part as 'private', with AUC changes computed from one global sort per score via cumulative sums. For each dose it records the median absolute true change, the SD of the public change across splits, the mean public gain of the best public nudge per split, and that same nudge's change on the complementary 80%.",
-          "reference": "Cell 10",
-          "why": "公开榜只反映约 20% 的行，而榜单上常见的操作是“混入一点再保留公开分上涨的结果”。只有把挑选规则原样搬到带标签数据上，才能看到公开提升里有多少是切分噪声。",
-          "whyEN": "The public board reflects only about 20% of rows, while the common board move is 'mix in a little and keep whatever raises public score'. Only by replaying the same selection rule on labelled data can one see how much of a public gain is split noise.",
-          "limit": "随机 20/80 切分不是真实固定公开集；作者指出这“不改变图景”，但模拟中的 0.02e-5 级真实变化与真实公开微步并未做逐例对齐。剂量和成员数（30）是作者设定的，并非穷举。",
-          "limitEN": "The random 20/80 splits are not the real fixed public set; the author says this 'does not change the picture', but simulated 0.02e-5-scale true changes are not aligned case-by-case with real public micro-steps. Doses and the 30-member sample are author choices, not exhaustive.",
-          "source": 0
-        },
-        {
-          "title": "解读模拟：公开最佳扰动为何在私有上变差",
-          "titleEN": "Read the simulation: why the best public nudge loses in private",
-          "body": "作者发现 1% 和 3% 剂量下扰动的真实变化（0.02e-5、0.10e-5）远小于公开切分的波动（0.14e-5、0.43e-5），所以公开变化近似掷硬币。按公开挑出 30 个里最好的一个，三种剂量的公开增益分别是 +0.27e-5、+0.69e-5、+1.18e-5，而同一扰动在另一 80% 上的变化分别为 −0.04e-5、−0.19e-5、−0.73e-5。作者还解释公开与私有是同一批行的互补部分，故同一真实变化在两者间的斜率约为 −1/4，按公开挑选恰好会选到这些抽样。",
-          "bodyEN": "The author finds that at 1% and 3% doses the true change (0.02e-5, 0.10e-5) is far below the public-split spread (0.14e-5, 0.43e-5), so the public change is close to a coin toss. Picking the best of 30 on public gives public gains of +0.27e-5, +0.69e-5, +1.18e-5 for the three doses, while the same nudge changes the complementary 80% by −0.04e-5, −0.19e-5, −0.73e-5. The author also explains that public and private are complementary views of the same rows, so a fixed true change has a slope of about −1/4 between them and selecting on public selects exactly those lucky draws.",
-          "reference": "Cell 4",
-          "why": "这是整篇的核心动机：把榜单上的 1e-5 台阶放到可检验的框架里，说明它更像选择效应而非真实模型改进。",
-          "whyEN": "This is the notebook's core motivation: it places 1e-5 board steps in a testable frame and argues they look like a selection effect rather than genuine model improvement.",
-          "limit": "作者给出的结论是“at every dose”私有为负，但表中只报了三个剂量、100 次切分和 30 个成员的平均，没有标准误或置信区间；因此应视为趋势证据而非严格显著检验。真实固定公开集也未逐例校准。",
-          "limitEN": "The stated conclusion is negative private change 'at every dose', but the tables report only three doses, 100 splits and 30 members as averages, with no standard errors or intervals; treat this as directional evidence, not a significance test. The real fixed public set is not calibrated case by case.",
-          "source": 0
-        },
-        {
-          "title": "生成器依赖树与三种贝叶斯成员的失败对照",
-          "titleEN": "Generator dependency tree and three Bayesian members that failed",
-          "body": "作者用条件互信息 I(Xi;Xj|attrition) 构建 Chow-Liu 最大生成树：每个字段至多 16 个分位箱，用 plug-in 估计加 Miller-Madow 偏置修正；作者指出若不粗化，851 个取值的 income 分块会仅因估计偏差赢得所有配对。数据令牌化沿用 goodpjw2008 Part 1，monthly_income 拆成前 3 位与尾部。之后在相同令牌上构建三种计数型成员：value-token 朴素贝叶斯 OOF 0.825184，16-bin 父节点、α=30 的 TAN 为 0.819290，16-bin 超级父、α=30 的 AODE 为 0.826120。",
-          "bodyEN": "The author builds a Chow-Liu maximum spanning tree from conditional mutual information I(Xi;Xj|attrition), coarsening each field to at most 16 quantile bins and using a plug-in estimate with Miller-Madow bias correction; without coarsening, the 851-value income chunk would win every pair from estimation bias alone. Tokenisation follows goodpjw2008 Part 1, with monthly_income split into its leading 3-digit chunk and the tail. Three count-only members are then built on the same tokens: value-token naive Bayes OOF 0.825184, TAN with 16-bin parents and α=30 at 0.819290, and AODE with 16-bin super-parents and α=30 at 0.826120.",
-          "reference": "Cell 14",
-          "why": "作者想换一个与树模型、加性模型都不同的视角，直接问生成器把哪些字段一起写，并检验这种树依赖结构是否能为栈带来新的信息。",
-          "whyEN": "The author wanted a view distinct from trees and additive models, asking which fields the generator writes together, and testing whether that tree dependency structure adds new information to the stack.",
-          "limit": "这三种成员都不是最终文件的组成部分；作者明确说明栈里已有用更好平滑学到同一联合分布的 transformer，新增它们没有帮助。树的边权只是对粗化后数据的估计，不能反推生成器的真实分布。",
-          "limitEN": "None of the three members is part of the final file; the author states the stack already contains transformers that learn the same joint distribution with far better smoothing, so adding these does not help. Tree edge weights are estimates on coarsened data and do not recover the generator's true distribution.",
-          "source": 0
-        }
-      ],
-      "tags": [
-        "OOF stacking",
-        "public/private split simulation",
-        "rank-normal nudge",
-        "Chow-Liu tree",
-        "best-of-K selection bias"
-      ],
-      "fingerprint": "c3619bf3dc5dc406adb819e116247f2755917aa4b04c118084aca2c60df6e2b5",
-      "llmReview": {
-        "lastAttempt": "2026-12-28T18:16:15Z",
-        "screenedBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        },
-        "reason": "除提交搬运外，包含可复用的方法：基于OOF嵌套logistic stacking（标准化logit、C=0.01、第二重5折）与逐成员记录的AUC校验；以及用3000余次随机20/80切分模拟“best-of-30 public选择效应”的诊断实验，量化public增益与private损失，并给出Chow-Liu/CMI依赖树构建与TAN/AODE计数模型的失败对照，均可逐步复现。",
-        "status": "published",
-        "writtenBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        }
-      },
-      "titleEN": "The 0.00001 Race: How Much of a Public-Leaderboard Gain Is Selection Noise?",
-      "summaryEN": "This notebook does not retrain models; it audits whether public micro-steps are trustworthy. Using the 25 December file as an older '1.25 extrapolation' baseline and the 28 December OOF Ensemble Lab file as the new file, the author compares per-row ranking movements over 299,867 test rows and verifies file identity and sha256. The author then builds a nested logistic-regression stack over 225 OOF bank members with labelled training data (OOF AUC 0.837784) and runs 100 random 20/80 splits to mimic public/private boards: for 30 members and three doses d in {1%, 3%, 10%}, it nudges the base in rank-normal space and follows the best public nudge onto the 80% split. The simulation shows that the public-selected best nudge loses on the simulated private split at every dose, implying that 1e-5-level public gaps are not evidence of a better model.",
-      "takeawayEN": "When two near-neighbour files differ by only 1e-5 public AUC, first verify file identity and per-row ranking movement; any '1%–10% mix' selection should be tested for its private consequence in the same best-of-30-on-public way, where the author's simulation finds negative private change at every dose.",
-      "exercise": {
-        "zh": "复现作者的切分模拟：在你的 OOF 预测和一组候选成员上，分别用 1%、3%、10% 的剂量在 rank-normal 空间做扰，对 100 次随机 20/80 切分统计“公开最好的那个”在剩余 80% 上的变化均值，并观察它是否随剂量转为正值。",
-        "en": "Replay the author's split simulation: on your OOF prediction and a set of candidate members, nudge in rank-normal space at doses 1%, 3% and 10%, then over 100 random 20/80 splits compute the mean change of the 'public-best' nudge on the remaining 80% and check whether it ever turns positive as the dose grows."
-      },
-      "findings": [
-        {
-          "claim": "在 30 个成员和 100 次随机 20/80 切分的模拟中，按公开切分挑出的最佳扰动在三种剂量下私有变化都为负。",
-          "claimEN": "In the 30-member, 100-split random 20/80 simulation, the public-selected best nudge has negative private change at every dose.",
-          "setup": "同一嵌套逻辑回归栈作为基分布，对 30 个成员以剂量 1%、3%、10% 做 rank-normal 空间的扰，并在 100 次随机 20/80 切分中比较“公开最佳”扰动的公开增益与同一扰动在剩余 80% 上的变化。",
-          "setupEN": "The same nested logistic stack is the base; 30 members are nudged in rank-normal space at doses 1%, 3% and 10%, and 100 random 20/80 splits compare the public gain of the public-best nudge with that same nudge's change on the remaining 80%.",
-          "reference": "Cell 4",
-          "source": 0,
-          "caveat": "100 次随机切分、30 个成员、单次设定的剂量；表中是平均值，未给标准误或置信区间；真实公开集是固定的 20% 而非随机切分。",
-          "caveatEN": "100 random splits, 30 members, one dose setting; values are averages with no standard errors or intervals; the real public set is a fixed 20%, not random splits."
-        },
-        {
-          "claim": "Chow-Liu 树上的三种计数型贝叶斯成员单独 OOF AUC 最高为 0.826120，加入 225 成员栈后嵌套 AUC 最多只从 0.8377841 降到 0.8377804 或 0.8377827。",
-          "claimEN": "The best of three count-based Bayesian members on the Chow-Liu tree reaches 0.826120 single OOF AUC, and adding it to the 225-member stack leaves nested AUC at 0.8377804 or 0.8377827 versus 0.8377841 without it.",
-          "setup": "在 goodpjw2008 的同一 5 折切分和相同 value-token 上比较三种成员：naive Bayes、TAN（16-bin 父节点，α=30）和 AODE（16-bin 超级父，α=30），并分别与 225 成员嵌套逻辑回归栈合并。",
-          "setupEN": "On goodpjw2008's same 5-fold split and identical value tokens, three members are compared: naive Bayes, TAN with 16-bin parents at α=30, and AODE with 16-bin super-parents at α=30, each merged into the 225-member nested logistic stack.",
-          "reference": "Cell 14",
-          "source": 0,
-          "caveat": "作者把结果描述为“没有任何帮助”；表中没有报告方差、多次运行的均值或更细的 α 扫描。",
-          "caveatEN": "The author describes the result as 'none helped'; the table reports no variance, repeated-run means or finer alpha sweep.",
-          "chart": {
-            "kind": "bar",
-            "unit": "OOF AUC",
-            "better": "higher",
-            "labels": [
-              {
-                "zh": "朴素贝叶斯",
-                "en": "Naive Bayes"
-              },
-              {
-                "zh": "TAN, α=1",
-                "en": "TAN, α=1"
-              },
-              {
-                "zh": "TAN, 16-bin α=30",
-                "en": "TAN, 16-bin α=30"
-              },
-              {
-                "zh": "AODE, 16-bin α=30",
-                "en": "AODE, 16-bin α=30"
-              }
-            ],
-            "series": [
-              {
-                "name": {
-                  "zh": "单独 OOF AUC",
-                  "en": "Single OOF AUC"
-                },
-                "values": [
-                  {
-                    "text": "0.825184",
-                    "value": 0.825184
-                  },
-                  {
-                    "text": "0.769953",
-                    "value": 0.769953
-                  },
-                  {
-                    "text": "0.819290",
-                    "value": 0.81929
-                  },
-                  {
-                    "text": "0.826120",
-                    "value": 0.82612
-                  }
-                ]
-              }
-            ]
-          }
-        }
-      ],
-      "stale": false
-    },
-    {
       "kernelID": 155772224,
       "id": "k-389524115",
       "competitionID": "novartis-breastcancer",
@@ -4236,10 +3713,10 @@
       "published": "2026-12-28T14:38:20.997Z",
       "evidence": {
         "kind": "public",
-        "rank": 503,
-        "teams": 5229,
+        "rank": 519,
+        "teams": 5289,
         "score": "0.73",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -4399,10 +3876,10 @@
       "published": "2026-12-28T14:38:44.100Z",
       "evidence": {
         "kind": "public",
-        "rank": 329,
-        "teams": 5229,
+        "rank": 343,
+        "teams": 5289,
         "score": "0.74",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -4443,10 +3920,10 @@
       "published": "2026-12-29T00:03:40.360Z",
       "evidence": {
         "kind": "public",
-        "rank": 329,
-        "teams": 5229,
+        "rank": 343,
+        "teams": 5289,
         "score": "0.74",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -4584,10 +4061,10 @@
       "published": "2026-12-29T11:04:17.403Z",
       "evidence": {
         "kind": "public",
-        "rank": 608,
-        "teams": 12430,
+        "rank": 998,
+        "teams": 12492,
         "score": "0.785",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -4619,10 +4096,10 @@
       "published": "2026-12-29T13:50:32.447Z",
       "evidence": {
         "kind": "public",
-        "rank": 608,
-        "teams": 12430,
+        "rank": 998,
+        "teams": 12492,
         "score": "0.785",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -4654,10 +4131,10 @@
       "published": "2026-12-29T14:02:28.363Z",
       "evidence": {
         "kind": "public",
-        "rank": 608,
-        "teams": 12430,
+        "rank": 998,
+        "teams": 12492,
         "score": "0.785",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -4689,10 +4166,10 @@
       "published": "2026-12-29T15:26:29.850Z",
       "evidence": {
         "kind": "public",
-        "rank": 608,
-        "teams": 12430,
+        "rank": 998,
+        "teams": 12492,
         "score": "0.785",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -4759,10 +4236,10 @@
       "published": "2026-12-29T17:57:21.587Z",
       "evidence": {
         "kind": "public",
-        "rank": 608,
-        "teams": 12430,
+        "rank": 998,
+        "teams": 12492,
         "score": "0.785",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -4809,10 +4286,10 @@
       "published": "2026-12-30T02:51:09.783Z",
       "evidence": {
         "kind": "public",
-        "rank": 608,
-        "teams": 12430,
+        "rank": 998,
+        "teams": 12492,
         "score": "0.785",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -4844,10 +4321,10 @@
       "published": "2026-12-30T03:15:35.330Z",
       "evidence": {
         "kind": "public",
-        "rank": 608,
-        "teams": 12430,
+        "rank": 998,
+        "teams": 12492,
         "score": "0.785",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -4879,10 +4356,10 @@
       "published": "2026-12-30T04:26:18.213Z",
       "evidence": {
         "kind": "public",
-        "rank": 608,
-        "teams": 12430,
+        "rank": 998,
+        "teams": 12492,
         "score": "0.785",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -5011,10 +4488,10 @@
       "published": "2026-12-30T04:35:24.790Z",
       "evidence": {
         "kind": "public",
-        "rank": 608,
-        "teams": 12430,
+        "rank": 998,
+        "teams": 12492,
         "score": "0.785",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -5130,10 +4607,10 @@
       "published": "2026-12-30T07:03:37.263Z",
       "evidence": {
         "kind": "public",
-        "rank": 608,
-        "teams": 12430,
+        "rank": 998,
+        "teams": 12492,
         "score": "0.785",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -5180,10 +4657,10 @@
       "published": "2026-12-30T14:49:46.277Z",
       "evidence": {
         "kind": "public",
-        "rank": 329,
-        "teams": 5229,
+        "rank": 343,
+        "teams": 5289,
         "score": "0.74",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -5207,41 +4684,6 @@
       "stale": false
     },
     {
-      "kernelID": 156351469,
-      "id": "k-390564879",
-      "competitionID": "playground-series-s6e12",
-      "originalTitle": "S6E12 | 0.84625 • Two GPT-2 Orders, One Rank Blend",
-      "author": "ANGJustinl",
-      "published": "2026-12-30T15:16:38.923Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 118,
-        "teams": 3484,
-        "score": "0.84625",
-        "checked": "2026-12-31T15:51:24Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/angjustinl/s6e12-0-84625-two-gpt-2-orders-one-rank-blend?scriptVersionId=390564879"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/playground-series-s6e12/leaderboard"
-        }
-      ],
-      "title": "S6E12 | 0.84625 • Two GPT-2 Orders, One Rank Blend",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "f8196ee1ced114c5e4b1eca93dd6c6248776d7349790f88ca7624b8093bbbd19",
-      "stale": false
-    },
-    {
       "kernelID": 156396677,
       "id": "k-390648304",
       "competitionID": "name-that-llm",
@@ -5250,10 +4692,10 @@
       "published": "2026-12-30T19:05:51.567Z",
       "evidence": {
         "kind": "public",
-        "rank": 608,
-        "teams": 12430,
+        "rank": 998,
+        "teams": 12492,
         "score": "0.785",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -5294,10 +4736,10 @@
       "published": "2026-12-30T21:04:01.733Z",
       "evidence": {
         "kind": "public",
-        "rank": 393,
-        "teams": 12430,
+        "rank": 691,
+        "teams": 12492,
         "score": "0.795",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -5317,50 +4759,7 @@
         "Notebook"
       ],
       "awaitingExplanation": true,
-      "fingerprint": "f1fdd5c80c656d08df3583b91078463012c4696bb41e71c69a3e5acb7fc337f8"
-    },
-    {
-      "kernelID": 156435714,
-      "id": "k-390719132",
-      "competitionID": "google-verifiable-quantum-circuit-compilation",
-      "originalTitle": "34.03343 OpenSalt Fork: Salt Check",
-      "author": "平野陽大",
-      "published": "2026-12-30T23:17:58.153Z",
-      "evidence": {
-        "kind": "public",
-        "rank": 610,
-        "teams": 6162,
-        "score": "34.03343",
-        "checked": "2026-12-31T15:51:24Z"
-      },
-      "sources": [
-        {
-          "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/youdai0429/34-03343-opensalt-fork-salt-check?scriptVersionId=390719132"
-        },
-        {
-          "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
-        }
-      ],
-      "title": "34.03343 OpenSalt Fork: Salt Check",
-      "summary": "本版本已通过公开榜成绩核验。",
-      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
-      "steps": [],
-      "tags": [
-        "Notebook"
-      ],
-      "awaitingExplanation": true,
-      "fingerprint": "479b6d6852a504a5183404fb3877537e1bee00c3b629d2e040c3ab96ad0b5e57",
-      "llmReview": {
-        "lastAttempt": "2026-12-31T00:43:03Z",
-        "screenedBy": {
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash"
-        },
-        "reason": "该notebook包含多个可复用、可检验的编译优化方法：基于符号模拟的Toffoli窥孔替换（CCX由GF(2)跨度或HMR+CZ替代）、非重叠寄存器合并、旋转角LP重拟合与贪心删除、以及块-Moebius XOR oracle的化学加载器综合与SLSQP词级重拟合，且每步均以官方验证器通过且代价下降为保留条件，读者可追踪建模/优化决策。",
-        "status": "selected"
-      },
+      "fingerprint": "f1fdd5c80c656d08df3583b91078463012c4696bb41e71c69a3e5acb7fc337f8",
       "stale": false
     },
     {
@@ -5372,10 +4771,10 @@
       "published": "2026-12-31T04:27:35.360Z",
       "evidence": {
         "kind": "public",
-        "rank": 176,
-        "teams": 12430,
+        "rank": 229,
+        "teams": 12492,
         "score": "0.796",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -5499,7 +4898,8 @@
       "exercise": {
         "zh": "在一个公开数据集上复现四回复与六回复两种输入槽位，固定同样的模型与fold，记录每个样本是否翻转，并单独记录writer模型每行输出的log p(passage | \"Model: <author>\", ...)及截止时未读行数。再比较“仅投票”“投票后writer模型”“投票后GLM/Kimi复核”三种流程，核对每次改判的基线是否正确、改判是否正确以及额外推理时间。若无法获得上述答案标签，只比较预测一致性，不要把公开榜单分数当作因果证据。",
         "en": "On a public dataset, reproduce both four-slot and six-slot inputs while holding models and folds fixed. Record whether each sample flips, and separately log the writer model's per-row output log p(passage | \"Model: <author>\", ...) and the number of rows not reached before the deadline. Then compare three pipelines—vote only, vote plus writer model, and vote plus GLM/Kimi review—checking whether each changed prediction fixes or spoils the base answer and how much extra time it costs. If the necessary labels are unavailable, measure prediction consistency only; do not treat public leaderboard scores as causal evidence."
-      }
+      },
+      "stale": false
     },
     {
       "kernelID": 156498123,
@@ -5510,10 +4910,10 @@
       "published": "2026-12-31T04:53:59.607Z",
       "evidence": {
         "kind": "public",
-        "rank": 176,
-        "teams": 12430,
+        "rank": 229,
+        "teams": 12492,
         "score": "0.796",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -5639,7 +5039,8 @@
       "exercise": {
         "zh": "在一个小样本上固定一组回复，分别用四槽和六槽上下文构造读者输入，记录每个回复的预测作者及票数变化；再只对预测不一致的样本运行一个似然或成对复核步骤，并统计复核前后实际改变的行数。",
         "en": "On a small sample of replies, construct four-slot and six-slot contexts for the readers, record each reply's predicted author and vote-count changes, then run one likelihood or pairwise review step only on the disagreements and count how many predictions actually change."
-      }
+      },
+      "stale": false
     },
     {
       "kernelID": 156526369,
@@ -5650,10 +5051,10 @@
       "published": "2026-12-31T07:15:46.167Z",
       "evidence": {
         "kind": "public",
-        "rank": 176,
-        "teams": 12430,
+        "rank": 229,
+        "teams": 12492,
         "score": "0.796",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -5801,145 +5202,578 @@
       "exercise": {
         "zh": "在离线环境中复现一次小规模对照：固定同一批问题，分别用 4 个和 6 个回复槽位构造四读者投票结果；再加入一个只处理接近候选的复核步骤，例如只对前两名分差最小的若干行运行 ATLAS 或 Kimi 对比。使用公开榜的平衡准确率评估两次运行，并记录每次复核实际改动的行数、被拒绝的快照数与超时状态；不要改动未进入计划队列的行。",
         "en": "Run a small offline comparison on the same fixed set of questions: build four-reader votes once with 4 response slots and once with 6 response slots; then add one close-call review step, for example running ATLAS or Kimi comparison only on rows whose top-two margin is smallest. Evaluate both runs with the public balanced accuracy, and log the number of rows actually changed, snapshots rejected, and timeout status; do not modify rows outside the planned queue."
-      }
+      },
+      "stale": false
     },
     {
-      "kernelID": 156547313,
-      "id": "k-390906454",
-      "competitionID": "playground-series-s6e12",
-      "originalTitle": "S6E12 | 0.84630 LB · V40 Rank Tilt",
-      "author": "Actuallyhrishi",
-      "published": "2026-12-31T09:01:04.437Z",
+      "kernelID": 156586954,
+      "id": "k-390977942",
+      "competitionID": "name-that-llm",
+      "originalTitle": "0.796 Writer Stage Fork",
+      "author": "junhao lin",
+      "published": "2026-12-31T12:25:13.447Z",
       "evidence": {
         "kind": "public",
-        "rank": 44,
-        "teams": 3484,
-        "score": "0.8463",
-        "checked": "2026-12-31T15:51:24Z"
+        "rank": 229,
+        "teams": 12492,
+        "score": "0.796",
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
           "title": "已核验的 Notebook · v1",
-          "url": "https://www.kaggle.com/code/actuallyhrishi/s6e12-0-84630-lb-v40-rank-tilt?scriptVersionId=390906454"
+          "url": "https://www.kaggle.com/code/junhaolin6/0-796-writer-stage-fork?scriptVersionId=390977942"
         },
         {
           "title": "公开排行榜",
-          "url": "https://www.kaggle.com/competitions/playground-series-s6e12/leaderboard"
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
         }
       ],
-      "title": "按排名微调多个检查点预测：从 V38 基线到 V40 倾斜",
-      "summary": "该笔记复现一个基于多个模型检查点预测的排名融合方案：将 V36、V38、V40 三个检查点按员工 ID 对齐并转换为排名，再在标准正态分位数上取 V36 与 V40 的中位数排序，以 V38 为参照做 2.5 倍外推，最后引入 V40 相对 V36 的分数差进行小幅倾斜。方法动机是 ROC AUC 只依赖排序，而多个检查点预测在细粒度排名上存在互补信息。作者通过固定 4 倍外推步长并叠加系数 0.25 的 V40 调整，将公开分数从 0.84629 提升到 0.84630，但作者也指出末位数字差异对私有排名证据很弱。",
-      "takeaway": "对仅依赖排序的指标，可先对齐多个检查点的预测排名，再以参照检查点做外推并用另一检查点的相对位置做小幅倾斜；但系数和倍数应视为调参结果，末位数字差异需谨慎解释。",
-      "steps": [
-        {
-          "title": "对齐三个检查点预测并转为排名",
-          "titleEN": "Align three checkpoint predictions and convert them to ranks",
-          "body": "从固定版本的 Kaggle 数据集下载 V36、V38、V40 三个 CSV，分别校验 SHA-256，并按员工 ID 排序。使用 float_precision=\"round_trip\" 读取预测值以保留相近分数的差异，确认每个文件有 n 个唯一 ID 且预测值位于 [0,1]。最后将每个预测列转换为从 0 开始的排名，得到 r36、r38、r40。",
-          "bodyEN": "Download the V36, V38, and V40 CSVs from fixed dataset versions, verify each SHA-256 checksum, and sort by employee ID. Read predictions with float_precision=\"round_trip\" to preserve differences among close scores, confirm each file has n unique IDs and values within [0,1], and convert each prediction column to zero-based ranks r36, r38, and r40.",
-          "reference": "Cell 5",
-          "why": "ROC AUC 只关心排序，因此将连续分数转为排名可以统一不同检查点的尺度，并让后续融合直接作用于排序。",
-          "whyEN": "ROC AUC depends only on ordering, so converting scores to ranks unifies scales across checkpoints and lets later blending operate directly on the ranking.",
-          "limit": "必须固定数据版本并校验哈希，否则下载内容变化会使排名复现失败；员工 ID 的数量和顺序也必须与 sample_submission 完全一致。",
-          "limitEN": "Dataset versions must be pinned and hashes checked, or changed downloads will break rank reproduction; employee IDs must also match sample_submission in count and order.",
-          "source": 0
-        },
-        {
-          "title": "用 V36 与 V40 的标准正态分位数构造中位数排序",
-          "titleEN": "Build a midpoint ordering from standard normal quantiles of V36 and V40",
-          "body": "将排名 r36 和 r40 映射为标准正态分位数 z，其中 z = ndtri((arange(n)+0.5)/n)。按 z[r36] + z[r40] 排序，并以 r36 作为并列时的次序依据，得到 midpoint 排名。随后读取 five_fits.npz 中 low、main、high、orig、flat 五个拟合的均值并排序，作为统一分数网格 grid，同时读取概率网格 probabilities。",
-          "bodyEN": "Map ranks r36 and r40 to standard normal quantiles z = ndtri((arange(n)+0.5)/n). Sort by z[r36] + z[r40], using r36 as the tie-breaker, to obtain the midpoint ranking. Then average and sort the five fits low, main, high, orig, and flat from five_fits.npz to form the shared score grid, and read the probability grid.",
-          "reference": "Cell 7",
-          "why": "中位数排序把 V36 与 V40 的排名贡献合并到同一正态尺度，再用外部分数网格恢复可排序的连续分数，供后续以 V38 为参照做外推。",
-          "whyEN": "The midpoint ordering combines V36 and V40 contributions on a common normal scale, and the external score grid restores sortable continuous scores for extrapolation relative to V38.",
-          "limit": "该步骤依赖 FU 的 five_fits.npz 作为分数网格；若缺少该文件或概率网格不是严格递增，断言会失败。",
-          "limitEN": "This step relies on FU’s five_fits.npz as the score grid; missing the file or a non-strictly-increasing probability grid will trigger assertions.",
-          "source": 0
-        },
-        {
-          "title": "以 V38 为参照复现 2.5 倍外推基线",
-          "titleEN": "Reproduce the 2.5× extrapolation baseline relative to V38",
-          "body": "计算 direction = grid[midpoint] - grid[r38]，即在网格上中位数排序相对 V38 的有符号位置差。将基线分数设为 grid[midpoint] + 2.5 * direction，再对其排序得到 baseline 排名，并断言其顺序哈希等于 51b601fcbfc13867a990ef92b693a171625a749cbda1ad4aa5e9b949cb16c610。",
-          "bodyEN": "Compute direction = grid[midpoint] - grid[r38], the signed position gap of the midpoint ordering relative to V38 on the grid. Set the baseline score to grid[midpoint] + 2.5 * direction, rank it to obtain baseline positions, and assert its ordering hash equals 51b601fcbfc13867a990ef92b693a171625a749cbda1ad4aa5e9b949cb16c610.",
-          "reference": "Cell 7",
-          "why": "该外推把中位数排序相对 V38 的方向再放大 2.5 倍，作为后续所有实验的统一基线，并在代码层面验证是否复现已知的 0.84629 提交。",
-          "whyEN": "This extrapolation amplifies the midpoint ordering’s direction away from V38 by 2.5×, providing a common baseline for all experiments and verifying reproduction of the known 0.84629 submission in code.",
-          "limit": "基线校验只证明排序哈希与提交文件一致，并不提供该外推在私有集上的泛化证据；外推步长 2.5 是作者沿用上游方案的选择。",
-          "limitEN": "The baseline assertion only proves the ordering matches the submitted file and gives no private-set generalization evidence; the 2.5× step is inherited from an upstream scheme.",
-          "source": 0
-        },
-        {
-          "title": "固定 4 倍步长并叠加 V40 倾斜",
-          "titleEN": "Fix a 4× step and add the V40 tilt",
-          "body": "将外推步长从 2.5 倍改为 4 倍，得到 step4 = grid[midpoint] + 4 * direction。保持该步长不变，在最终排序前加入倾斜项 tilted = step4 + 0.25 * (grid[r40] - grid[r36])，其中系数 0.25 作用于 V40 与 V36 的分数差。分别对 step4 和 tilted 排名，计算 movement = final_rank - plain_rank，并统计中位绝对移动、95 分位移动以及在有差异行中沿 V40 方向移动的比例。",
-          "bodyEN": "Change the extrapolation step from 2.5× to 4×, giving step4 = grid[midpoint] + 4 * direction. Hold that step fixed and add the tilt tilted = step4 + 0.25 * (grid[r40] - grid[r36]) before the final sort, with coefficient 0.25 acting on the V40–V36 score gap. Rank step4 and tilted separately, compute movement = final_rank - plain_rank, and report median absolute move, 95th-percentile move, and the share moving in V40’s direction among non-tied comparisons.",
-          "reference": "Cell 9",
-          "why": "倾斜项在 V36 与 V40 一致时为零，只在不一致时给出有符号调整，从而把 V40 的相对位置信息注入 4 倍外推；作者报告该变体是五个变体中唯一提高显示分数的方案。",
-          "whyEN": "The tilt vanishes when V36 and V40 agree and applies a signed adjustment only when they disagree, injecting V40’s relative-position information into the 4× step; the author reports this variant as the only one that improves the displayed score among five variants.",
-          "limit": "即使行自身的倾斜为正也可能因其他行上升而排名下降；作者指出单行效应难以直接归因。系数 0.25 也是调参结果，作者未报告多次随机划分或私有集验证。",
-          "limitEN": "A row with a positive tilt can still move down if other rows rise more; the author notes individual effects are hard to attribute. The 0.25 coefficient is also a tuned choice, with no repeated random splits or private validation reported.",
-          "source": 0
-        },
-        {
-          "title": "比较五个变体并验证最终排序",
-          "titleEN": "Compare five variants and verify the final ordering",
-          "body": "构造另外两个对照：在标准正态分位数上做 4 倍外推的 normal，以及用 0.90 分位方向尺度阻尼的 damped。将 2.5× baseline、4× step、4× on normal quantiles、4× with V40 adjustment、5× with damping 五个方案的公开 AUC、相对基线的排名移动中位数和 95 分位列表比较。最终用 final_rank 从 probabilities 取值写入 submission.csv，并断言排序哈希与提交 60762411 一致。",
-          "bodyEN": "Construct two additional controls: normal, a 4× extrapolation on normal quantiles, and damped, which damps direction using its 0.90 quantile scale. Compare the five variants—2.5× baseline, 4× step, 4× on normal quantiles, 4× with V40 adjustment, and 5× with damping—by public AUC, median rank movement from baseline, and 95th percentile. Finally map final_rank onto probabilities, write submission.csv, and assert its ordering hash matches submission 60762411.",
-          "reference": "Cell 14",
-          "why": "五个变体共同显示 4 倍步长本身只追平基线，而 V40 倾斜是唯一带来显示分数变化的步骤；最后用哈希校验确保 CSV 排序与已评分提交一致。",
-          "whyEN": "The five variants together show that the 4× step alone only ties the baseline, while the V40 tilt is the only step that changes the displayed score; the final hash verifies that CSV ordering matches the scored submission.",
-          "limit": "公开 AUC 的差异只在最后一位，作者明确表示这对私有排名证据很弱；阻尼方案仅作为一个对照，未报告其优于其他方案，也未给出多次验证。",
-          "limitEN": "Public AUC differences occur only in the last digit, and the author explicitly calls this weak evidence for private ranking; the damped scheme is only a control, with no superiority demonstration or repeated validation reported.",
-          "source": 0
-        }
-      ],
+      "title": "0.796 Writer Stage Fork",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
       "tags": [
-        "rank blending",
-        "quantile normalization",
-        "checkpoint ensemble",
-        "ROC AUC"
+        "Notebook"
       ],
-      "fingerprint": "71c367e51b7a717bc01f820eb18b53a9bc52db73618ae87f134cb1e61e52c460",
+      "awaitingExplanation": true,
+      "fingerprint": "8f55ec0610428d8dddc7d5a5a5a9b7daf3074dfcc4c0d2f3081174f8229cfebc"
+    },
+    {
+      "kernelID": 156607388,
+      "id": "k-391015257",
+      "competitionID": "google-verifiable-quantum-circuit-compilation",
+      "originalTitle": "34.03365 Phase-Sharing Fork Check",
+      "author": "平野陽大",
+      "published": "2026-12-31T14:07:39.567Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 555,
+        "teams": 6185,
+        "score": "34.03365",
+        "checked": "2027-01-01T00:59:55Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/youdai0429/34-03365-phase-sharing-fork-check?scriptVersionId=391015257"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard"
+        }
+      ],
+      "title": "34.03365 Phase-Sharing Fork Check",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "ee71fff9786298e86d09ee2300f46627a8df3068bf35369de63d06adb837a9ff"
+    },
+    {
+      "kernelID": 156623113,
+      "id": "k-391041574",
+      "competitionID": "name-that-llm",
+      "originalTitle": "name-that-llm-champion-v2",
+      "author": "HaogeBob",
+      "published": "2026-12-31T15:17:22.207Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 859,
+        "teams": 12492,
+        "score": "0.791",
+        "checked": "2027-01-01T00:59:55Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/haogebob/name-that-llm-champion-v2?scriptVersionId=391041574"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "name-that-llm-champion-v2",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "286b0b8144646a91e1aa621233828b7be0d682f3a8b9fa48068e829f128804fd"
+    },
+    {
+      "kernelID": 156629215,
+      "id": "k-391052071",
+      "competitionID": "name-that-llm",
+      "originalTitle": "ntl v30 pruned writer guard",
+      "author": "Ajasbi Nyaupane",
+      "published": "2026-12-31T15:44:56.913Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 229,
+        "teams": 12492,
+        "score": "0.796",
+        "checked": "2027-01-01T00:59:55Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/ajasbinyaupane/ntl-v30-pruned-writer-guard?scriptVersionId=391052071"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "ntl v30 pruned writer guard",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "9c53ec16b604b5fd67b2d295d26b7a4f19b59342f2c4682032dab98225f01df6"
+    },
+    {
+      "kernelID": 156630109,
+      "id": "k-391053631",
+      "competitionID": "name-that-llm",
+      "originalTitle": "ntl champion v2 sibling",
+      "author": "Ajasbi Nyaupane",
+      "published": "2026-12-31T15:49:10.083Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 859,
+        "teams": 12492,
+        "score": "0.791",
+        "checked": "2027-01-01T00:59:55Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/ajasbinyaupane/ntl-champion-v2-sibling?scriptVersionId=391053631"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "ntl champion v2 sibling",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "286b0b8144646a91e1aa621233828b7be0d682f3a8b9fa48068e829f128804fd"
+    },
+    {
+      "kernelID": 156634767,
+      "id": "k-391061627",
+      "competitionID": "name-that-llm",
+      "originalTitle": "name-that-llm-champion-v5",
+      "author": "HaogeBob",
+      "published": "2026-12-31T16:11:02.297Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 762,
+        "teams": 12492,
+        "score": "0.794",
+        "checked": "2027-01-01T00:59:55Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/haogebob/name-that-llm-champion-v5?scriptVersionId=391061627"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "name-that-llm-champion-v5",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "aa96b4b83027ba4ce99a543de46baac4703f44a738239f6550ea0c161e13a66e"
+    },
+    {
+      "kernelID": 156639012,
+      "id": "k-391069213",
+      "competitionID": "name-that-llm",
+      "originalTitle": "ntl 0796 laneN1 mirror pruned",
+      "author": "Souvik_D_Biswas",
+      "published": "2026-12-31T16:32:07.933Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 229,
+        "teams": 12492,
+        "score": "0.796",
+        "checked": "2027-01-01T00:59:55Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/souvikdbiswas/ntl-0796-lanen1-mirror-pruned?scriptVersionId=391069213"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "ntl 0796 laneN1 mirror pruned",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "122566a72989080859d0418ee8dd5710d9017a59747e79020f43c0837b6c8381",
       "llmReview": {
-        "lastAttempt": "2026-12-31T15:51:24Z",
+        "lastAttempt": "2027-01-01T00:59:55Z",
         "screenedBy": {
           "provider": "deepseek",
           "model": "deepseek-v4-flash"
         },
-        "reason": "该笔记本公开了可复现的排序融合与检验方法：将多个检查点按ID对齐、转正态分位映射、构造以V38为参考的外推方向并加入V40差异项，同时给出SHA-256排序校验与多方案对比，能追踪融合与验证决策。",
+        "reason": "含可复用的可解释方法：基于留出似然差做逐类对校准（按长度加权的log似然比中心/斜率）并仅在第二名可竞争时触发二选一，还有受约束的同源兄弟类分配（线性指派）与语义分组+TF-IDF佐证的重复作者重分配，决策链条可追溯。",
+        "status": "selected"
+      }
+    },
+    {
+      "kernelID": 156641356,
+      "id": "k-391073486",
+      "competitionID": "name-that-llm",
+      "originalTitle": "NTL writer 796",
+      "author": "csvyyds",
+      "published": "2026-12-31T16:44:46.633Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 229,
+        "teams": 12492,
+        "score": "0.796",
+        "checked": "2027-01-01T00:59:55Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/csvyyds/ntl-writer-796?scriptVersionId=391073486"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "六个回复、四位读者的级联投票与上下文聚类",
+      "summary": "任务是根据一段生成文本判断其作者模型，属于多分类的“作者识别”问题。作者的主要难点不是单条文本分类，而是同一 prompt 下回复的上下文信息与类别分布偏差。方法上用 Qwen3-Embedding-8B 做相似回复聚类，把同一疑似 prompt 的回复分组后交给多个读者模型联合阅读并投票，再用 GLM、Kimi、ATLAS 等对接近的决策做二次核查。后续还加入了 Bi-Cluster 读者与语言模型似然特征作为额外证据，并按估计的作者混合比例调整预测。",
+      "takeaway": "先把疑似同一 prompt 的多条回复聚成组，让多个读者在上下文中投票，再用强模型只复核接近的决策；回复槽位数的增加比单纯增加读者更重要。",
+      "steps": [
+        {
+          "title": "用嵌入相似度把疑似同 prompt 的回复聚成组",
+          "titleEN": "Group likely same-prompt replies with embedding similarity",
+          "body": "对测试集中每条回复，作者用 Qwen3-Embedding-8B 计算嵌入，再按平均余弦相似度、0.70 阈值和 18 条上限合并相似组；当 Qwen 分组失败时退回到 TF-IDF 分组。分组结果不直接决定标签，而是为后续读者提供“可以与谁一起阅读”的候选同伴。即使关闭原生 Q8 投票，嵌入分组仍然保留。",
+          "bodyEN": "For each test reply, the author computes Qwen3-Embedding-8B embeddings, then merges similar groups by average cosine similarity with a 0.70 cutoff and an 18-reply cap; if Qwen grouping fails it falls back to TF-IDF groups. The grouping does not directly assign labels; it only supplies candidate companions for the readers. Even when native Q8 voting is disabled, the embedding groups are still used.",
+          "reference": "Cell 18",
+          "why": "同一 prompt 下的回复在词汇与风格上相关，把它们放在一起可以让读者比较“谁和谁更像同源”，而不是孤立地判断一条文本。",
+          "whyEN": "Replies to the same prompt are related in vocabulary and style; reading them together lets a reader compare which replies look same-source rather than judging one text in isolation.",
+          "limit": "相似度阈值 0.70 和上限 18 没有在原文中做阈值消融；若把不同 prompt 的错误合并，读者会被误导。",
+          "limitEN": "The 0.70 cutoff and 18 cap are not ablated in the text; if distinct prompts are wrongly merged, readers can be misled.",
+          "source": 0
+        },
+        {
+          "title": "把组切成读者能承受的槽位与 token 预算",
+          "titleEN": "Split groups into reader-sized slots and token budgets",
+          "body": "聚出的组可能超过一个读者一次能处理的大小，因此作者再把它切成最多 4 条回复的簇：前三位读者的 token 预算是 1,280，Gemma 为 1,900，且每条回复额外计入 12 token 开销。这样同一推断组里的两条回复可能落在不同簇，读者看到的是局部上下文而非完整组。",
+          "bodyEN": "A group can exceed what one reader can process, so the author splits it into clusters of at most 4 replies: the first three readers have a 1,280-token budget and Gemma has 1,900, with 12 tokens of overhead per reply. Two replies in the same inferred group may therefore land in different clusters, and the reader sees local rather than full context.",
+          "reference": "Cell 18",
+          "why": "上下文确实有用，但单次输入长度有限；按槽位和 token 预算切簇是在保留上下文与避免超长之间做的折中。",
+          "whyEN": "Context is useful but input length is limited; splitting by slot count and token budget trades context against avoiding over-length input.",
+          "limit": "同一个推断组会被切成多个簇，簇间信息无法共享；原文没有量化不同预算对分数的影响。",
+          "limitEN": "One inferred group is split across clusters and information is not shared between them; the text does not quantify the effect of different budgets.",
+          "source": 0
+        },
+        {
+          "title": "让多个读者在上下文中投票，并只复核接近的决策",
+          "titleEN": "Let multiple readers vote in context and recheck only close calls",
+          "body": "基础集成包括缓存的文本模型、DeBERTa 和 Qwen 27B NF4 reader；作者会在联合混合后按估计的作者混合比例做一次调整，这一步即便不改变第一名也可能改变第二名。接近的决策随后交给 GLM 和 Kimi 的似然证据、按类别标记的 reader、ATLAS 的候选对比较以及针对 Gemini 变体的最终 Flash 比较。判断第二次意见是否值得采用时，作者先数它推翻了哪些原本正确的答案。",
+          "bodyEN": "The base ensemble includes cached text models, DeBERTa and the Qwen 27B NF4 reader; after the joint blend the author applies an adjustment from the estimated author mix, which can change the runner-up even when the winner stays. Close decisions are then passed to GLM and Kimi likelihood evidence, a class-tagged reader, ATLAS candidate-pair comparison, and a final Flash comparison for Gemini variants. To judge whether a second opinion is worth taking, the author first counts which previously correct answers it overturns.",
+          "reference": "Cell 24",
+          "why": "不同模型的强项不同，二次核查如果对所有样本都做会浪费算力并引入噪声；只在接近决策上使用，能把强模型留给真正有分歧的样本。",
+          "whyEN": "Models have different strengths; applying the second opinion everywhere wastes compute and adds noise, while restricting it to close decisions reserves strong models for genuinely contested samples.",
+          "limit": "原文没有给出各二次核查步骤单独造成的平衡准确率增量，且指出 V70、V71 两个对照因超时未返回分数，无法拆分重加权与新增读者的贡献。",
+          "limitEN": "The text does not report separate balanced-accuracy gains for each second-opinion step, and it notes that V70 and V71 timed out, so reweighting vs new-reader contributions cannot be separated.",
+          "source": 0
+        },
+        {
+          "title": "增加回复槽位数，而不是优先增加第五位读者",
+          "titleEN": "Increase reply slots rather than prioritizing a fifth reader",
+          "body": "作者把四条回复槽位扩到六条：回复 16 在四槽时独自阅读，在六槽时与回复 1、4、7、10、13 并排而文本未改。同样的四读者系统，从四槽到六槽使平衡准确率提升 1.44 个百分点；而在 Siem Mebrahtu 的 2,700 条答案样本上增加 OLMo 读者只移动 0.11 个百分点。作者据此优先尝试更多回复而不是第五位读者。",
+          "bodyEN": "The author expands four reply slots to six: reply 16 reads alone in four slots and beside replies 1, 4, 7, 10 and 13 in six slots, with no text change. With the same four readers, moving from four to six slots improves balanced accuracy by 1.44 points, whereas adding an OLMo reader on Siem Mebrahtu's 2,700-answer sample moves it by only 0.11 points. The author therefore prioritizes more replies over a fifth reader.",
+          "reference": "Cell 12",
+          "why": "作者想判断上下文扩展和读者数量哪个更值得投入；结果显示槽位扩展的收益远大于新增读者。",
+          "whyEN": "The author wants to know whether more context or more readers is the better investment; the results say slot expansion gains much more than an extra reader.",
+          "limit": "这个对比来自 Siem Mebrahtu 的 2,700 条答案和五到十二条回复的样本，不是作者自有线上提交；两个绿色置信区间显示六槽增益高于零，但该对比并非严格同数据同设置。",
+          "limitEN": "This comparison comes from Siem Mebrahtu's 2,700-answer sample with five to twelve replies per prompt, not the author's own submission; two green intervals place the six-slot gain above zero, but the comparison is not strictly same-data same-setting.",
+          "source": 0
+        },
+        {
+          "title": "用 Bi-Cluster 读者的组内双向注意力补充证据",
+          "titleEN": "Add Bi-Cluster reader evidence with intra-cluster bidirectional attention",
+          "body": "Bi-Cluster 模块把同一推断 prompt 的多条文本拼成一条序列，每条带 [Response i] 与 [/Response] 标记；聚类内使用双向注意力而非因果掩码，位置在每个簇内从 0 开始。每条文本在读取层的 <eos> 状态和自身 token 均值状态各做一次 LayerNorm，按 [eos blocks..., mean blocks...] 拼接后乘以 block_scale，再用 plain 和 centered 两个线性头输出；centered 头在簇内减均值，适用于 2 条以上的簇。多个簇通过块对角注意力掩码打包进一次前向，作者在快速提交模式下只用 3 个 prompt 做冒烟检查，要求准确率至少 0.6。",
+          "bodyEN": "The Bi-Cluster module concatenates the passages of one inferred prompt into a single sequence, each tagged with [Response i] and [/Response]; attention is bidirectional inside a cluster instead of causal, with positions reset from 0 per cluster. Per passage and read layer, the state at its <eos> and the mean state of its own tokens are each LayerNormed, concatenated as [eos blocks..., mean blocks...] and scaled by block_scale; two linear heads then output plain and centered scores, where centered subtracts the cluster mean for clusters of 2+. Several clusters are packed into one forward via a block-diagonal attention mask; the author's fast-commit smoke check uses 3 prompts and requires accuracy at least 0.6.",
+          "reference": "Cell 30",
+          "why": "用双向注意力让同组文本互相“看到”再汇总，可以让模型学习组内比较关系，而不是逐条打分后简单平均。",
+          "whyEN": "Bidirectional attention lets grouped texts see each other before pooling, so the model can learn within-group comparisons instead of simply averaging per-text scores.",
+          "limit": "原文说明冒烟检查只是确认前向正确，没有报告 Bi-Cluster 单独带来的平衡准确率变化；且该模块依赖 meta.json 与公开 checkpoints，前向细节对复现非常敏感。",
+          "limitEN": "The text says the smoke check only verifies the forward; it does not report the balanced-accuracy gain of Bi-Cluster alone, and the module depends on meta.json and public checkpoints, making the forward sensitive to reproduce.",
+          "source": 0
+        },
+        {
+          "title": "从逐 token 打分构造似然与惊讶度特征",
+          "titleEN": "Build likelihood and surprisal features from per-token scores",
+          "body": "features.py 对每个 token 计算真实 token 的 log-prob lp、下一 token 分布的熵 H、m2 = E_p[logp^2] 和竞争 token 排名 rank（0 表示 top-1）。随后逐文本聚合 lp_mean、lp_std、六个分位数、lp_min、ent_mean、ent_std，以及 Fast-DetectGPT 的解析曲率 fdg=(lp+h).sum()/sqrt(var.sum())、z_mean、logrank_mean、top1/top5/top20/rank_ge100、前半后半 lp 均值、bpc 和 tok_per_char。Kimi 规划模块则用 PROBE_LAYER 69、PROBE_WEIGHT 0.08 和 2,699 条训练文本上拟合的宽特征来产生似然证据。",
+          "bodyEN": "features.py computes for each token the true-token log-prob lp, next-token entropy H, m2 = E_p[logp^2], and the rank of competing tokens (0 means top-1). It then aggregates per text lp_mean, lp_std, six quantiles, lp_min, ent_mean, ent_std, the Fast-DetectGPT analytic curvature fdg=(lp+h).sum()/sqrt(var.sum()), z_mean, logrank_mean, top1/top5/top20/rank_ge100, first/second-half lp means, bpc and tok_per_char. The Kimi planning module uses PROBE_LAYER 69, PROBE_WEIGHT 0.08 and wide features fitted on 2,699 training passages to produce likelihood evidence.",
+          "reference": "Cell 42",
+          "why": "作者想要的是与分类器不同来源的证据：语言模型对文本的似然和惊讶度可以区分风格接近的模型，尤其是 GPT 变体和 Gemini 变体。",
+          "whyEN": "The author wants evidence from a different source than the classifier: a language model's likelihood and surprisal on the text can separate stylistically close models, especially GPT and Gemini variants.",
+          "limit": "原文没有报告这些似然特征单独的准确率增量；Kimi 探针权重和层数是作者给定的设置，需要对应 checkpoint 才能复现。",
+          "limitEN": "The text does not report a standalone accuracy gain for these likelihood features; the Kimi probe weight and layer are author-chosen settings and require matching checkpoints.",
+          "source": 0
+        }
+      ],
+      "tags": [
+        "上下文聚类",
+        "多模型投票",
+        "似然特征",
+        "Bi-Cluster Reader",
+        "类别混合校正"
+      ],
+      "fingerprint": "fd6ca665d47e9c91c34f96536999655f36105836f1dcfb91698ce1a2cbb5498f",
+      "llmReview": {
+        "lastAttempt": "2027-01-01T00:59:55Z",
+        "screenedBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        },
+        "reason": "该笔记本给出了可检查的推理流程：基于Qwen嵌入按平均余弦相似度与18条上限聚合同一prompt的回复、超额时按token预算切分簇、Bi-Cluster读取器的前向构造与打包注意力、似然特征工程，以及融合/类混合校正与成对ATLAS裁决，读者可追踪每一步的推理与候选调整决策。",
         "status": "published",
         "writtenBy": {
           "provider": "deepseek",
           "model": "deepseek-v4-flash"
         }
       },
-      "titleEN": "Rank Tilt on Multiple Checkpoint Predictions: From V38 Baseline to V40 Tilt",
-      "summaryEN": "This notebook reconstructs a rank-blending scheme over multiple model checkpoint predictions: V36, V38, and V40 are aligned by employee ID and converted to ranks, then a midpoint ordering is formed on standard normal quantiles of V36 and V40. Using V38 as a reference, it extrapolates by a 2.5× step and finally adds a small tilt based on the V40–V36 score gap. The motivation is that ROC AUC depends only on ordering, and fine-grained rank differences across checkpoints may carry complementary information. By fixing a 4× extrapolation step and adding a 0.25-weighted V40 adjustment, the author lifts the public score from 0.84629 to 0.84630, while noting that last-digit differences are weak evidence for private ranking.",
-      "takeawayEN": "For ranking-only metrics, align checkpoint predictions, extrapolate from a reference checkpoint, and apply a small tilt using another checkpoint’s relative position; however, coefficients and multipliers are tuned choices, and last-digit score differences should be interpreted cautiously.",
+      "titleEN": "Six Replies, Four Readers: Cascaded Voting with Context Grouping",
+      "summaryEN": "The task is to identify which model wrote a given generated passage, a multi-class author-identification problem. The main difficulty is not single-text classification but exploiting context from replies to the same prompt and correcting class-distribution bias. The method clusters similar replies with Qwen3-Embedding-8B, groups likely same-prompt replies, and lets several reader models read them together and vote; GLM, Kimi, ATLAS and similar checks then revisit close decisions. Bi-Cluster readers and language-model likelihood features are added as extra evidence, with predictions adjusted by an estimated author mix.",
+      "takeawayEN": "First group likely same-prompt replies and let several readers vote in context, then spend stronger models only on close decisions; increasing reply slots matters more than merely adding another reader.",
       "findings": [
         {
-          "claim": "在固定 4 倍外推步长下，4× with V40 adjustment 的公开 AUC 为 0.84630，高于 2.5× baseline、4× step 和 4× on normal quantiles 的 0.84629，也高于 5× with damping 的 0.84628。",
-          "claimEN": "With a fixed 4× extrapolation step, the 4× with V40 adjustment variant reaches public AUC 0.84630, above 0.84629 for the 2.5× baseline, 4× step, and 4× on normal quantiles, and above 0.84628 for 5× with damping.",
-          "setup": "比较五个变体的公开 AUC：2.5× baseline、4× step、4× on normal quantiles、4× with V40 adjustment、5× with damping；它们共享同一组对齐的 V36/V38/V40 排名和分数网格。",
-          "setupEN": "Compare public AUC across five variants: 2.5× baseline, 4× step, 4× on normal quantiles, 4× with V40 adjustment, and 5× with damping, sharing the same aligned V36/V38/V40 ranks and score grid.",
-          "reference": "Cell 14",
+          "claim": "在四读者系统内，把回复槽位从四增加到六使平衡准确率提升 1.44 个百分点（五到十二条回复的样本），而增加 OLMo 读者只移动 0.11 个百分点。",
+          "claimEN": "Within the four-reader system, moving from four to six reply slots improves balanced accuracy by 1.44 points (five to twelve replies per prompt), while adding an OLMo reader moves it by only 0.11 points.",
+          "setup": "比较同一批四读者中，回复槽位从 4 扩到 6 与增加 OLMo 读者两种改动；样本为 Siem Mebrahtu 的 2,700 条答案，来源为公开讨论而非作者自有提交。",
+          "setupEN": "Compares expanding reply slots from 4 to 6 with adding an OLMo reader in the same four-reader setup; the sample is Siem Mebrahtu's 2,700 answers from a public discussion, not the author's own submission.",
+          "reference": "Cell 12",
           "source": 0,
-          "caveat": "差异仅在公开 AUC 的末位；作者明确表示该量级的差异对私有排名证据很弱，且未报告多折、随机种子或标准误。",
-          "caveatEN": "The difference is only in the last displayed digit of public AUC; the author explicitly says such a difference is weak evidence for private ranking, and no folds, seeds, or standard errors are reported."
+          "caveat": "该对比不是严格同数据同设置的线上对照，六槽增益的 95% 区间为 0.56 到 2.37，但未报告 OLMo 改动的区间。",
+          "caveatEN": "The comparison is not a strictly matched online control; the six-slot gain has a reported 95% interval of 0.56 to 2.37, but no interval is reported for the OLMo change."
         },
         {
-          "claim": "V40 倾斜相对 4 倍外推排名移动的中位绝对值为 93 位。",
-          "claimEN": "The V40 tilt moves the median test row by 93 places relative to the 4× extrapolation ranking.",
-          "setup": "在 299,867 行上比较 step4 与 tilted 的最终排名，计算 movement = final_rank - plain_rank 的中位绝对值。",
-          "setupEN": "Compare final ranks of step4 and tilted across 299,867 rows and compute the median absolute value of movement = final_rank - plain_rank.",
+          "claim": "V68 到 V73 的轨迹把公开分数从 0.768 推进到 0.773，其中 V71 和 V70 因超时没有返回分数。",
+          "claimEN": "The V68 to V73 trajectory moves the public score from 0.768 to 0.773, while V71 and V70 timed out and returned no score.",
+          "setup": "比较 V68（Phi-4 和 Qwen 设为 55/45、Kimi 探针 0.08）、V69（加入 Mistral Small 24B）、V71（按是否有同伴变化 native Q8）、V73（加入 Gemma 4 31B、重加权 Phi-4 和 Qwen、关闭 native Q8）的公开分数。",
+          "setupEN": "Compares public scores of V68 (Phi-4 and Qwen set to 55/45, Kimi probe 0.08), V69 (adding Mistral Small 24B), V71 (varying native Q8 by whether a reply had peers), and V73 (adding Gemma 4 31B, reweighting Phi-4 and Qwen, disabling native Q8).",
+          "reference": "Cell 12",
+          "source": 0,
+          "caveat": "V70 和 V71 超时无分数，作者明确说无法据此解释重加权带来了多少增益；只有单次公开榜单分数，无折数或种子信息。",
+          "caveatEN": "V70 and V71 timed out with no score, and the author explicitly says this prevents explaining how much gain came from reweighting; only single public leaderboard scores, no folds or seeds."
+        },
+        {
+          "claim": "ATLAS Pair Decisions 的代码在作者 0.781 运行基础上得到 0.785，与原始版本分数相同；Harshita Kumari 的类别平衡版本为 0.783。",
+          "claimEN": "The ATLAS Pair Decisions code yields 0.785 on top of the author's 0.781 run, the same as the original; Harshita Kumari's class-balance version scores 0.783.",
+          "setup": "比较作者将 Kimi 步骤放到类别平衡版本之上的 0.785 运行与 Harshita Kumari 的 0.783 运行，以及作者早先的 0.781 运行。",
+          "setupEN": "Compares the author's 0.785 run, which puts the Kimi step on top of the class-balance version, with Harshita Kumari's 0.783 run and the author's earlier 0.781 run.",
           "reference": "Cell 1",
           "source": 0,
-          "caveat": "该数值只描述公开测试行上的排名变动，不提供私有集或折叠验证信息。",
-          "caveatEN": "This value only describes rank movement on the public test rows and provides no private-set or fold validation information."
+          "caveat": "均为公开榜单单点分数，未给出验证折数或标准误；作者自述 0.785 与原始 ATLAS 运行分数相同。",
+          "caveatEN": "All are single public leaderboard scores with no folds or standard errors reported; the author states 0.785 matches the original ATLAS run."
         }
       ],
       "exercise": {
-        "zh": "用三个检查点预测文件复现该流程：按 ID 对齐并转为排名，构造 V36 与 V40 的标准正态分位数中位数排序，以 V38 为参照做 2.5 倍外推；随后固定 4 倍步长，分别加入系数 0.25 与 0 的 V40 差值项，并记录每个变体的公开 AUC 与相对基线的排名变动中位数。",
-        "en": "Reproduce the pipeline with three checkpoint prediction files: align by ID and convert to ranks, build the midpoint ordering on standard normal quantiles of V36 and V40, and extrapolate 2.5× from V38. Then fix a 4× step and compare adding a 0.25-weighted V40 gap term versus 0, recording public AUC and median rank movement relative to the baseline for each variant."
+        "zh": "在本地复现最小版本：用公开的 train.csv 抽取 200 条文本，用 Qwen3-Embedding-8B 计算余弦相似度并按 0.70 阈值做平均连接聚类、上限 18 条；比较“单条独立预测”和“同组最多 4 条一起输入读者”的混淆矩阵，重点看 Gemini 3.8 Flash 与 3.7 Flash 之间的互相误判是否下降。",
+        "en": "Build a minimal local version: sample 200 rows from the public train.csv, compute Qwen3-Embedding-8B cosine similarities, cluster with average linkage at a 0.70 cutoff and an 18-reply cap, then compare confusion matrices for independent per-reply prediction versus up-to-4-reply grouped reading, focusing on Gemini 3.8 Flash vs 3.7 Flash swaps."
+      }
+    },
+    {
+      "kernelID": 156643158,
+      "id": "k-391076721",
+      "competitionID": "name-that-llm",
+      "originalTitle": "ntl-796-writer-v1",
+      "author": "Ashish Divvela",
+      "published": "2026-12-31T16:54:08.247Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 691,
+        "teams": 12492,
+        "score": "0.795",
+        "checked": "2027-01-01T00:59:55Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/divvelaashish/ntl-796-writer-v1?scriptVersionId=391076721"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "ntl-796-writer-v1",
+      "summary": "本版本已通过公开榜成绩核验。",
+      "takeaway": "打开固定版本，对照输入、特征和提交代码。",
+      "steps": [],
+      "tags": [
+        "Notebook"
+      ],
+      "awaitingExplanation": true,
+      "fingerprint": "78e27af7764eacd4e3312965ffd0c4353027412f017d8c9d0f910f6227abfdf0",
+      "llmReview": {
+        "lastAttempt": "2027-01-01T00:59:55Z",
+        "screenedBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        },
+        "reason": "该笔记本包含可复用的具体方法：基于嵌入相似度的受限层次聚类来推断同题回复分组（含平均链接合并、规模上限与阈值细节），以及从逐 token 的对数概率/熵/秩构造似然特征（如 Fast-DetectGPT 式曲率、分位统计）用于伪似然分类。这些是可追溯的推理与特征工程步骤，而非单纯分数公告。",
+        "status": "selected"
+      }
+    },
+    {
+      "kernelID": 156648940,
+      "id": "k-391086655",
+      "competitionID": "name-that-llm",
+      "originalTitle": "ntl 0800 laneO2 postjoint45",
+      "author": "Souvik_D_Biswas",
+      "published": "2026-12-31T17:22:34.087Z",
+      "evidence": {
+        "kind": "public",
+        "rank": 907,
+        "teams": 12492,
+        "score": "0.789",
+        "checked": "2027-01-01T00:59:55Z"
+      },
+      "sources": [
+        {
+          "title": "已核验的 Notebook · v1",
+          "url": "https://www.kaggle.com/code/souvikdbiswas/ntl-0800-laneo2-postjoint45?scriptVersionId=391086655"
+        },
+        {
+          "title": "公开排行榜",
+          "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+        }
+      ],
+      "title": "多阶段集成推理：似然校准、二选一修正与提交校验",
+      "summary": "该笔记本在已有基线（作者报告其 Kaggle 得分为 0.783）之上，围绕 18 个语言模型类别的生成文本作者识别任务构建多阶段推理流水线。主要难点是类间文本分布接近、部分模型族高度相似，且单纯用平均对数似然打分容易出现易混淆类别的误判。作者先以高斯/线性投影组件做降维与收缩估计，再用多个双聚类读取器（Bicluster readers）的加权温度似然作为共享答案特征，并配合 OOF 校准的二选一规则、Kimi 有限投票以及受约束的重复作者分配逐步精修预测。整个流程强调通过资产哈希、ID/标签对齐和锁定检查来保证复杂集成步骤不会静默破坏已验证的提交结果。",
+      "takeaway": "对相近类别的文本作者识别，单分数似然往往不够；更稳妥的是把多个读取器的校准后似然作为特征，再用带候选门控和锁定检查的逐步修正规则更新预测，同时用哈希与对齐断言保护最终提交文件。",
+      "steps": [
+        {
+          "title": "用高斯投影与收缩估计构建共享答案特征基础",
+          "titleEN": "Build the shared-answer feature base with Gaussian projection and shrinkage",
+          "body": "作者在 gauss.py 中以 K=18 定义 18 类任务，默认使用 red='wpca'、d=256；特征先按列标准化，再按 prompt 分组计算组均值并做两路（two-way）消去，迭代 iters=5，并启用 repel=True。协方差收缩支持 ledoit_wolf_shrinkage 与 lam_floor=1e-4，n_exact=5，mix_from=10。该模块输出的对数边际似然与 log_softmax 结果成为后续集成步骤的基础分数。",
+          "bodyEN": "In gauss.py the author sets K=18 for the 18-class task and defaults to red='wpca', d=256; features are column-standardized, then prompt-group means are removed via a two-way procedure with iters=5 and repel=True. Covariance shrinkage uses ledoit_wolf_shrinkage with lam_floor=1e-4, n_exact=5, and mix_from=10. The module's log-marginal likelihoods and log_softmax outputs become the base scores for later ensemble steps.",
+          "reference": "Cell 5",
+          "why": "作者这样做的理由是把同一 prompt 下的共享答案信息和类别均值分离，避免不同请求风格被误当成作者差异，同时在较高维特征上控制协方差估计的不稳定。",
+          "whyEN": "The author separates shared answer information within the same prompt from class means so that request-style differences are not mistaken for author differences, while stabilizing covariance estimates in higher dimensions.",
+          "limit": "原文没有给出该投影/收缩设置单独带来的分数收益；参数取值与并发的并行机制依赖具体特征规模，直接换到其他数据时未必成立。",
+          "limitEN": "The original text does not report the standalone score gain from this projection/shrinkage setting; these parameter values and the concurrent mechanism depend on the feature scale and may not transfer to other data.",
+          "source": 0
+        },
+        {
+          "title": "组织多个双聚类读取器并统一权重与温度",
+          "titleEN": "Configure multiple bicluster readers with shared weights and temperatures",
+          "body": "ntl_stage_10.py 为 phi4、q14、mistral、gemma 四个底座各配置一个 bicl（双聚类）读取器，路径与检查点来自已发布的 v24 资产，权重统一为 w=0.209075，max_k=6。四个读取器的温度分别是 0.9482、1.0122、0.9844、0.9116。对较大的 mistral 与 gemma 使用 4-bit 副本，并设置 precopy=True；gemma 额外设置 gpu0_layers=26、max_cluster_tokens=1900、pack_tokens=2048。",
+          "bodyEN": "ntl_stage_10.py configures one bicl (bicluster) reader for each of four backbones—phi4, q14, mistral, and gemma—with paths and checkpoints from the published v24 assets, a shared weight w=0.209075, and max_k=6. The four reader temperatures are 0.9482, 1.0122, 0.9844, and 0.9116. The larger mistral and gemma use 4-bit copies with precopy=True; gemma additionally sets gpu0_layers=26, max_cluster_tokens=1900, and pack_tokens=2048.",
+          "reference": "Cell 9",
+          "why": "作者用多个不同底座的读取器提供互补的似然估计，并通过统一权重加各自温度来平衡不同读取器的尺度。",
+          "whyEN": "The author uses readers on multiple backbones to provide complementary likelihood estimates and balances their scales with a shared weight plus individual temperatures.",
+          "limit": "原文没有报告单个读取器或去掉某一读取器的消融分数；4-bit 量化与层数/打包设置是硬件约束下的选择，直接照搬可能改变似然尺度。",
+          "limitEN": "The original text does not report per-reader ablations or the effect of removing one reader; the 4-bit quantization and layer/packing settings are hardware-constrained choices whose direct reuse may alter likelihood scales.",
+          "source": 0
+        },
+        {
+          "title": "用哈希与对齐检查包住推理与修正结果",
+          "titleEN": "Guard inference and correction outputs with hash and alignment checks",
+          "body": "kimi_apply.py 的 apply_vote 在应用投票前校验请求与回复：检查 rows 索引范围、ids 与 frame.id 是否一致、labels 是否与标签列表一致，并要求改动行属于计划队列 q。它还会检查 contrast 的形状、布尔类型，以及是否只落在 matched 配对行上，最后禁止改变已锁定的非 kimi-k3 决策。atlas 和资产加载步骤同样用 sha256 校验 atlas_config.json、oof_all.parquet 与列表内容。",
+          "bodyEN": "In kimi_apply.py, apply_vote validates both request and reply before applying a vote: it checks row index bounds, that ids match frame.id, that labels match the label list, and that changed rows belong to the planned queue q. It also checks the contrast shape, boolean dtype, and that it only rests on matched pairs, and finally forbids changing locked decisions other than kimi-k3. The atlas and asset loading steps likewise verify atlas_config.json, oof_all.parquet, and list contents with sha256 checks.",
+          "reference": "Cell 38",
+          "why": "作者用这些检查防止多阶段流水线在并行或缓存文件错位时静默改写已经验证过的预测，从而让可选投票只在受控范围内生效。",
+          "whyEN": "The author uses these checks to prevent the multi-stage pipeline from silently rewriting already validated predictions when parallel execution or cached files are misaligned, so optional votes only act within a controlled scope.",
+          "limit": "这些断言只能证明文件与行对齐，并不能证明投票本身提高准确率；原文没有给出开启/关闭该投票的分数对照。",
+          "limitEN": "These assertions only prove file and row alignment, not that the vote itself improves accuracy; the original text gives no score comparison with the vote on versus off.",
+          "source": 0
+        },
+        {
+          "title": "依据 OOF 校准做二选一修正",
+          "titleEN": "Apply an OOF-calibrated pairwise correction rule",
+          "body": "atlas_rules.py 用训练段落的 OOF 似然为每一对候选作者估计等先验对数似然比。对一对类别 a、b，它计算 sqrt(n)*(LL_b-LL_a) 的均值与方差并得到 center 和 slope，规则中设 WEIGHT=0.44、MAX_GAP=1.75、CLIP=8.0。只有在第二候选类别有可能胜出时才使用这一比较，同时要求校准行非空、truth 与 lengths 形状匹配且每个类别至少 80 行。",
+          "bodyEN": "atlas_rules.py uses OOF likelihoods from training passages to estimate equal-prior log-likelihood ratios for every pair of candidate authors. For a pair a,b it computes the mean and variance of sqrt(n)*(LL_b-LL_a) to obtain center and slope, with WEIGHT=0.44, MAX_GAP=1.75, and CLIP=8.0 in the rule. The comparison is used only when the second-ranked class could reasonably win, and calibration requires non-empty rows, matching truth/length shapes, and at least 80 rows per class.",
+          "reference": "Cell 42",
+          "why": "作者把与长度相关的似然差校准成两两比较规则，并用最大间隔阈值限制只有接近的候选类别才进入二选一，避免把明显错误的类别换进来。",
+          "whyEN": "The author calibrates length-dependent likelihood differences into pairwise comparison rules and uses a maximum-gap threshold so that only close candidate classes enter the duel, avoiding replacement by clearly wrong classes.",
+          "limit": "原文没有给出 WEIGHT、MAX_GAP、CLIP 的敏感性实验或该规则单独的分数增益；至少 80 行/类的门槛也意味着类别规模较小时无法直接套用。",
+          "limitEN": "The original text gives no sensitivity experiments for WEIGHT, MAX_GAP, or CLIP and no standalone score gain for the rule; the minimum 80 rows per class also means it cannot be applied directly when class sizes are small.",
+          "source": 0
+        },
+        {
+          "title": "对重复作者做受约束的再分配与最终校验",
+          "titleEN": "Perform constrained reassignment of duplicate authors and final validation",
+          "body": "ntl_stage_53.py 在非 FAST_COMMIT 路径下先校验现有 submission，再从 refined_lp 取 softmax 概率，只在 y==base 且 y==p.argmax 的样本上做再分配。它用 TF-IDF（stop_words='english'，ngram_range=(1,2)，sublinear_tf=True）计算语义组内相似度，并仅考察 gpt、claude、gemini、glm 四个族，每组需满足 2<=len(_ix)<=18 且族内候选数受限。流程末尾还对 submission.parquet 计算 sha256 并写入证明 JSON，确保输出文件非空且可追溯。",
+          "bodyEN": "In the non-FAST_COMMIT path, ntl_stage_53.py first validates the existing submission, then takes softmax probabilities from refined_lp and reassigns only rows where y==base and y==p.argmax. It computes within-group similarity with TF-IDF (stop_words='english', ngram_range=(1,2), sublinear_tf=True) and considers only the gpt, claude, gemini, and glm families, requiring 2<=len(_ix)<=18 and bounded family candidate counts. At the end, the pipeline computes sha256 for submission.parquet and writes a proof JSON so the output file is non-empty and traceable.",
+          "reference": "Cell 50",
+          "why": "作者只在语义组内存在词汇佐证且候选受限时调整重复作者的分配，以减少族内重复预测；最终哈希证明则用于确认提交文件确实是本次运行产出的非空文件。",
+          "whyEN": "The author adjusts duplicate-author assignments only when lexical evidence exists within a semantic group and candidates are bounded, reducing within-family duplicate predictions; the final hash proof confirms that the submission file is a non-empty artifact of this run.",
+          "limit": "原文没有给出该受约束分配步骤的分数提升或与未做再分配的对比；TF-IDF 语义组与族过滤是启发式条件，换数据后候选组规模可能不再满足。",
+          "limitEN": "The original text does not report a score gain or a comparison against skipping this constrained reassignment; the TF-IDF semantic grouping and family filter are heuristic conditions, and candidate group sizes may no longer satisfy them on other data.",
+          "source": 0
+        }
+      ],
+      "tags": [
+        "多模型集成",
+        "对数似然校准",
+        "二选一决策规则",
+        "受约束分配",
+        "提交校验"
+      ],
+      "fingerprint": "31fb5c50081cf8ddbd1d9334d2e1260c7194972bb030991d55b7785e980fee1f",
+      "llmReview": {
+        "lastAttempt": "2027-01-01T00:59:55Z",
+        "screenedBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        },
+        "reason": "本笔记本包含多项可复用且可核查的建模方法：gauss.py 中的两向效应分解加 Ledoit-Wolf 收缩的线性判别式拟合（分别扣除 prompt 与类别均值）、atlas_rules.py 中基于 OOF 似然差与 token 长度标准化的成对对数似然比校准（fit_pairs 估计 center/slope 并按 MAX_GAP 门控），以及 ntl_stage_53 中基于 TF-IDF 相似度与 linear_sum_assignment 的约束式兄弟标签分配。这些方法可逐步复现，不是单纯的结果宣告。",
+        "status": "published",
+        "writtenBy": {
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash"
+        }
+      },
+      "titleEN": "Multi-stage Ensemble Inference: Likelihood Calibration, Duel Corrections, and Submission Validation",
+      "summaryEN": "Building on an existing baseline that the author reports scored 0.783 on Kaggle, this notebook implements a multi-stage inference pipeline for identifying the author model among 18 language-model classes from generated text. The core difficulty is that author distributions are close, some model families are highly similar, and plain average log-likelihood scoring tends to confuse easily mixed classes. The author first applies Gaussian/linear-projection components with shrinkage, then uses weighted-temperature likelihoods from several bicluster readers as shared-answer features, and finally refines predictions with OOF-calibrated pairwise decision rules, a bounded Kimi vote, and constrained assignment of duplicate authors. Throughout, asset hashes, ID/label alignment checks, and lock guards are used so that complex ensemble steps cannot silently corrupt an already validated submission.",
+      "takeawayEN": "For text-author identification with near-duplicate classes, a single likelihood score is often insufficient; a safer design uses calibrated likelihoods from multiple readers as features, then updates predictions through gated, lock-checked refinement rules while protecting the final submission with hash and alignment assertions.",
+      "findings": [],
+      "exercise": {
+        "zh": "在复现环境中只运行高斯投影拟合与一个 bicluster 读取器，记录 18 类预测；随后依次打开 atlas_rules 的二选一规则与 kimi_apply 投票，在固定随机种子下比较 Balanced Accuracy 的变化，并核对每次修正是否只发生在计划队列的候选行上。",
+        "en": "In a reproduction environment, run only the Gaussian projection fit and one bicluster reader, recording the 18-class predictions; then enable the atlas_rules pairwise rule and the kimi_apply vote in sequence, compare Balanced Accuracy under a fixed random seed, and verify that every correction occurs only on candidate rows in the planned queue."
       }
     },
     {
@@ -5952,9 +5786,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10132,
+        "teams": 10122,
         "score": "1",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6059,7 +5893,7 @@
         "rank": 11,
         "teams": 143,
         "score": "0.98035",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6094,7 +5928,7 @@
         "rank": 1,
         "teams": 831,
         "score": "1",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6197,9 +6031,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 4065,
+        "teams": 4061,
         "score": "0.00044",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6230,9 +6064,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 1418,
+        "teams": 1424,
         "score": "1",
-        "checked": "2026-12-31T00:43:03Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6253,7 +6087,7 @@
       "steps": [],
       "fingerprint": "d461ce662c1353325eb762997cad07a8837fe72e6e54d5d6af56b6fa89e20022",
       "awaitingExplanation": true,
-      "stale": true,
+      "stale": false,
       "kernelID": 15162783,
       "originalTitle": "Digit recognizer-v3.0"
     },
@@ -6267,9 +6101,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 4065,
+        "teams": 4061,
         "score": "0.00044",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6300,9 +6134,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10132,
+        "teams": 10122,
         "score": "1",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6339,7 +6173,7 @@
         "rank": 1,
         "teams": 831,
         "score": "1",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6372,9 +6206,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 4065,
+        "teams": 4061,
         "score": "0.00044",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6405,9 +6239,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10114,
+        "teams": 10122,
         "score": "1",
-        "checked": "2026-12-31T00:43:03Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6428,7 +6262,7 @@
       "steps": [],
       "fingerprint": "bbea7ff390bfbeb83906fa97d9a3e6e7b21519a70fcdd111138c5f82e80ec79f",
       "awaitingExplanation": true,
-      "stale": true,
+      "stale": false,
       "kernelID": 17658123,
       "originalTitle": "Extensive_EDA_plus_top2%"
     },
@@ -6442,9 +6276,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 4065,
+        "teams": 4061,
         "score": "0.00044",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6477,9 +6311,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 4065,
+        "teams": 4061,
         "score": "0.00044",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6512,9 +6346,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10132,
+        "teams": 10122,
         "score": "1",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6565,9 +6399,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 4065,
+        "teams": 4061,
         "score": "0.00044",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6598,9 +6432,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10114,
+        "teams": 10122,
         "score": "1",
-        "checked": "2026-12-31T00:43:03Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6621,7 +6455,7 @@
       "steps": [],
       "fingerprint": "e781b1deadc901cd72b31543192cec0a56d27c15031ee0eb4aec49180a473aa2",
       "awaitingExplanation": true,
-      "stale": true,
+      "stale": false,
       "kernelID": 20841679,
       "originalTitle": "Titanic Records"
     },
@@ -6635,9 +6469,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10132,
+        "teams": 10122,
         "score": "1",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6688,9 +6522,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10120,
+        "teams": 10122,
         "score": "1",
-        "checked": "2026-12-30T00:59:06Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6711,7 +6545,7 @@
       ],
       "awaitingExplanation": true,
       "fingerprint": "19181a57fb46f0a2ab06b1919dd64fca7a25bc8461329a29fa1e951767449533",
-      "stale": true
+      "stale": false
     },
     {
       "id": "k-78027906",
@@ -6721,9 +6555,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10114,
+        "teams": 10122,
         "score": "1",
-        "checked": "2026-12-31T00:43:03Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6744,7 +6578,7 @@
       "steps": [],
       "fingerprint": "ae0ace7ca26543c71822718f42952191deab8626de508f97c6fd8f0b00f631dc",
       "awaitingExplanation": true,
-      "stale": true,
+      "stale": false,
       "kernelID": 21526318,
       "originalTitle": "Titanic - Machine Learning from Disaster"
     },
@@ -6758,9 +6592,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 4065,
+        "teams": 4061,
         "score": "0.00044",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6795,7 +6629,7 @@
         "rank": 1,
         "teams": 831,
         "score": "1",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6861,9 +6695,9 @@
       "evidence": {
         "kind": "public",
         "rank": 1,
-        "teams": 10132,
+        "teams": 10122,
         "score": "1",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -6967,9 +6801,9 @@
       "evidence": {
         "kind": "public",
         "rank": 40,
-        "teams": 4065,
+        "teams": 4061,
         "score": "0.00044",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -10059,7 +9893,7 @@
         "rank": 3,
         "teams": 3543,
         "score": "87.22",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -10379,7 +10213,7 @@
         "rank": 1,
         "teams": 3543,
         "score": "91.25",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -10607,7 +10441,7 @@
         "rank": 1,
         "teams": 4923,
         "score": "72.56",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -10872,7 +10706,7 @@
         "rank": 2,
         "teams": 3543,
         "score": "90.00",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -11176,7 +11010,7 @@
         "rank": 3,
         "teams": 4923,
         "score": "59.30",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -11692,7 +11526,7 @@
         "rank": 2,
         "teams": 3768,
         "score": "0.95006",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -11899,7 +11733,7 @@
         "rank": 2,
         "teams": 4923,
         "score": "71.16",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -11944,7 +11778,7 @@
         "rank": 1,
         "teams": 7275,
         "score": "0.509",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -11989,7 +11823,7 @@
         "rank": 2,
         "teams": 7275,
         "score": "0.486",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -12032,7 +11866,7 @@
         "rank": 3,
         "teams": 7275,
         "score": "0.473",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -12255,7 +12089,7 @@
         "rank": 3,
         "teams": 7139,
         "score": "0.22",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
@@ -12567,7 +12401,7 @@
         "rank": 2,
         "teams": 7139,
         "score": "0.22",
-        "checked": "2026-12-31T15:51:24Z"
+        "checked": "2027-01-01T00:59:55Z"
       },
       "sources": [
         {
